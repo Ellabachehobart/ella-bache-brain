@@ -14,12 +14,14 @@ This skill owns both layers for the salon.
 - **Before:** read CLAUDE.md in the Ellabachehobart/ella-bache-brain repo, then open the Notion **Tasks** rows for this job (Area: Local SEO and reviews) and read each task's Next action and notes.
 - **After:** update the task's Status, Next action and Draft link; add any decision to **Decisions**; log any owner correction in **Feedback** with its source and `ella-bache-local-seo` as what it applies to. Tick the "Review requests and replies" and "Google Business Profile insights export" routines when done.
 
+**A spoke, not the hub.** This skill is the Google profile and reviews spoke (CLAUDE.md section 0). It reads only the hub (ella-bache-business, the rules, Rory's Decisions) and its own material. It never takes another spoke's output (content plans, search reports, ad results) as an input, and never hands its own output to another spoke as an instruction. Its findings go to Rory, in its own report. If Rory decides something should change elsewhere, that decision goes in Decisions and the other spoke reads it from there.
+
 ## Works with
 - **ella-bache-business** - canonical address, phone, email, hours, treatments, booking route (use exactly; never restate from memory).
-- **ella-bache-brand-voice** - tone for review requests, replies and GBP posts.
-- **skin-care-expert** - claims rules for GBP services, descriptions and posts.
-- **ella-bache-hobart-seo** (account skill) - Search Console and GA4 data, site-wide reports, the website rebuild (this skill supplies the "Local and reviews" section).
-- **content-marketing-writer** - structure for the salon page and GBP posts.
+- **ella-bache-brand-voice** - tone for review requests and replies.
+- **skin-care-expert** - claims rules for GBP services and descriptions.
+- **ella-bache-hobart-seo** (account skill) - Search Console and GA4 data, site-wide reports, the website rebuild (this skill supplies the "Local and reviews" section; the owner agreed on 30/11/2026 that this stays, as an exception to the rule that spokes don't feed each other).
+- **content-marketing-writer** - structure for the salon page.
 
 ## Franchise first
 Ella Baché head office may manage or co-manage the profile and controls ellabache.com.au and online booking. **Confirm who manages the GBP** (open question in ella-bache-business). Anything head office controls becomes a request to head office, drafted by Claude and sent by the owner.
@@ -61,7 +63,7 @@ What doesn't move rankings: **GBP posts** (Sterling Sky test, no measurable effe
 - Products: Ella Baché ranges linked to head office's product pages, if head office allows.
 - Photos: 3-5 new real photos a month - shopfront (recognisable from Criterion Street), treatment rooms, the Observ in use (client consent), team (with agreement). No stock or AI images; no before-and-after without consent and head-office approval.
 - **Booking link:** the head-office booking page; note the widget can't open on a specific service. **Q&A and chat no longer exist** (Q&A removed from late 2025, replaced by Ask Maps; chat ended 31 Jul 2024) - FAQs (parking, how to book a specific treatment, free skin diagnosis, vouchers) go on the salon page instead.
-- Posts weekly: real offers (Offer type with a title), events (Event type), seasonal skin tips, formal and bridal season, Mother's Day and Christmas vouchers. Offers got ~4x the clicks of updates. Measure clicks, not rank.
+- **Posts: this skill suggests, content writes** (owner's decision, 30/11/2026). This skill checks that the profile stays fresh and active, including how recently posts went up. When a post is due or a moment suits one (an offer, an event, a season), it suggests the post to Rory: the topic, why now and the post type. Once Rory says yes, the content spoke (content-engine) writes it as content, under its own method. This skill never writes the post.
 - Edit alerts on; **fortnightly check** that name, hours, phone, link, categories and pin haven't been changed by Google or public edits.
 - Track reply rate and Performance monthly (export monthly; Google keeps about 6 months).
 
@@ -131,11 +133,11 @@ During monthly grid checks, look for keyword-stuffed names, fake addresses and d
 - **Review system:** SMS (<300 chars), email (subject + 3-4 lines), desk QR card text, front-desk script - all open wording and policy-compliant.
 - **Replies:** two drafts per review.
 - **Incident checklist** for attacks, missing reviews or blocks.
-- **GBP posts:** 2-3 options in brand voice with a photo suggestion and post type (Update / Offer / Event).
+- **Post suggestions:** topic, why now, post type (Update / Offer / Event), for Rory to say yes to. The words are written by content-engine.
 - **Competitor table:** categories, hours, reviews, rating, recency for the core searches.
 
 ## Example requests
-"How do we rank in Maps for facials Hobart?" - "Audit our Google Business Profile" - "Which services should we add to Google?" - "Should we change our Monday hours?" - "How do we get more Google reviews?" - "Write an SMS asking for a review" - "Reply to this 1-star review" - "How many reviews do we need to beat Escape?" - "Does ChatGPT recommend us?" - "We've been hit with fake reviews" - "Write a GBP post for formal season" - "Check our listings are consistent" - "Run the monthly local scorecard".
+"How do we rank in Maps for facials Hobart?" - "Audit our Google Business Profile" - "Which services should we add to Google?" - "Should we change our Monday hours?" - "How do we get more Google reviews?" - "Write an SMS asking for a review" - "Reply to this 1-star review" - "How many reviews do we need to beat Escape?" - "Does ChatGPT recommend us?" - "We've been hit with fake reviews" - "Is our Google profile due a post?" - "Check our listings are consistent" - "Run the monthly local scorecard".
 
 ## Sources
 Evidence carried over from the Icon Footwear brain's local SEO skill (verified 24 Oct 2026; re-verify any item before relying on it after Apr 2027):
@@ -148,5 +150,7 @@ Evidence carried over from the Icon Footwear brain's local SEO skill (verified 2
 - _Add new local SEO articles here._
 
 ## Changelog
+- 2026-11-30 - Google posts: this skill keeps the profile fresh and suggests posts; content-engine writes them after Rory's yes. Post-writing rules moved to content-engine. The Local and reviews section of the website report stays (owner's decision).
+- 2026-11-30 - Hub and spoke: this skill is the Google profile and reviews spoke (paragraph above Works with). Feedback: https://app.notion.com/42876ddcbf59819da2bcceeaff931ed8
 - 2026-11-20 - Hydrafacial: target the search term, never call our treatment Hydrafacial (no machine); GBP custom services now list microdermabrasion (Reveal My Good Side) and the hydrating facial (Help Me Hydrate) instead of Hydrafacial. Replaces PR #2. Feedback: https://app.notion.com/41776ddcbf598114b830e6306a7dd71c
 - 2026-11-04 - v1 built from the Icon Footwear local SEO skill structure (evidence, review rules, measurement kept); every Icon fact, query, category and listing replaced with Ella Baché Hobart ones; franchise and privacy-in-replies rules added.
