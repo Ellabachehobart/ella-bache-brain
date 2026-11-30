@@ -14,6 +14,8 @@ This skill owns both layers for the salon.
 - **Before:** read CLAUDE.md in the Ellabachehobart/ella-bache-brain repo, then open the Notion **Tasks** rows for this job (Area: Local SEO and reviews) and read each task's Next action and notes.
 - **After:** update the task's Status, Next action and Draft link; add any decision to **Decisions**; log any owner correction in **Feedback** with its source and `ella-bache-local-seo` as what it applies to. Tick the "Review requests and replies" and "Google Business Profile insights export" routines when done.
 
+**A spoke, not the hub.** This skill is the Google profile and reviews spoke (CLAUDE.md section 0). It reads only the hub (ella-bache-business, the rules, Rory's Decisions) and its own material. It never takes another spoke's output (content plans, search reports, ad results) as an input, and never hands its own output to another spoke as an instruction. Its findings go to Rory, in its own report. If Rory decides something should change elsewhere, that decision goes in Decisions and the other spoke reads it from there.
+
 ## Works with
 - **ella-bache-business** - canonical address, phone, email, hours, treatments, booking route (use exactly; never restate from memory).
 - **ella-bache-brand-voice** - tone for review requests, replies and GBP posts.
@@ -148,5 +150,6 @@ Evidence carried over from the Icon Footwear brain's local SEO skill (verified 2
 - _Add new local SEO articles here._
 
 ## Changelog
+- 2026-11-30 - Hub and spoke: this skill is the Google profile and reviews spoke (paragraph above Works with). Feedback: https://app.notion.com/42876ddcbf59819da2bcceeaff931ed8
 - 2026-11-20 - Hydrafacial: target the search term, never call our treatment Hydrafacial (no machine); GBP custom services now list microdermabrasion (Reveal My Good Side) and the hydrating facial (Help Me Hydrate) instead of Hydrafacial. Replaces PR #2. Feedback: https://app.notion.com/41776ddcbf598114b830e6306a7dd71c
 - 2026-11-04 - v1 built from the Icon Footwear local SEO skill structure (evidence, review rules, measurement kept); every Icon fact, query, category and listing replaced with Ella Baché Hobart ones; franchise and privacy-in-replies rules added.

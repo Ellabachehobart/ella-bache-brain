@@ -9,6 +9,8 @@ This is the salon's growth strategy. It joins Jay Abraham and Ryan Deiss into on
 
 **Role: advisor and reporter. Never the doer.** It pulls figures, writes reviews, scores ideas and flags gaps. It writes only to the Growth System pages and databases in Notion, plus the Routines, Tasks and Decisions rows named below. It never sends messages, changes Shortcuts, the management app, the website, ads or bookings, and it never schedules anything. Rory decides, and the team acts.
 
+**A spoke, not the hub.** This skill is the Growth spoke (CLAUDE.md section 0). It reads only the hub (ella-bache-business, the rules, Rory's Decisions) and its own material. It never takes another spoke's output (content plans, search reports, ad results) as an input, and never hands its own output to another spoke as an instruction. Its findings go to Rory, in its own report. If Rory decides something should change elsewhere, that decision goes in Decisions and the other spoke reads it from there.
+
 Load **ella-bache-business** first for salon facts and working rules. Check any skin claim against **skin-care-expert**. This skill replaces the earlier *ella-bache-preeminence* skill.
 
 ---
@@ -125,12 +127,12 @@ Trigger: "quarterly sprint", "plan the quarter", or the Routines row is due.
 2. Bring Growth Ideas sorted by ICE score. Score any unscored ideas with Rory (1–10 each for Impact, Confidence, Ease), and set the Trust check (Builds trust / Neutral / Costs trust). An idea that costs trust is never chosen.
 3. Use Deiss's 90-day game plan questions: past 90 days (proud of, regret), present (confident in, lack), future (excited about, worried about).
 4. Rory picks one focus stage, one trust habit for the team (from that stage's Team habit), one success measure with its start and target, and up to three initiatives.
-5. Write the Quarterly Sprints page (Status Running). Create the initiatives as Tasks and link them. Mark the chosen ideas "Chosen for sprint". Log the decision in Decisions (revisit at the end of the sprint).
+5. Write the Quarterly Sprints page (Status Running). Create the initiatives Rory chose as Tasks, tagged with the Area Rory names, and link them. They are Rory's decisions, not instructions from this spoke. Mark the chosen ideas "Chosen for sprint". Log the decision in Decisions (revisit at the end of the sprint).
 6. At the next sprint, fill "What we learned" and set Status Reviewed before planning the new one.
 
 ## 6. Mode: advisor check
 
-Trigger: "what do you think of…", "check this against the trust rule", or a new idea, offer, post, script or process.
+Trigger: Rory asks "what do you think of…" or "check this against the trust rule" about an idea, offer, post, script or process. Only when Rory asks: other spokes never send their work here for a check, and this skill never checks their work on its own.
 
 1. Name the stage(s) and lever it touches.
 2. Run the five client-side questions; note any that fail.
@@ -149,5 +151,6 @@ These are currently "not measured yet": Observ checks recorded in Shortcuts (not
 - Abraham's results claims (e.g. 3–5× retention) are his own and unverified. Never repeat them as fact.
 
 ## Changelog
+- 2026-11-30: v1.2. Hub and spoke: this skill is the Growth spoke; advisor check only when Rory asks; sprint initiatives become Tasks as Rory's decisions. Feedback: https://app.notion.com/42876ddcbf59819da2bcceeaff931ed8
 - 2026-11-28: v1.1. Monthly review runs on the 2nd as a scheduled task; weekly rebooking line in the Marketing morning brief.
 - 2026-11-28: v1. Replaces ella-bache-preeminence. Joins Abraham and Deiss around the client path; Notion hub and databases built the same day.

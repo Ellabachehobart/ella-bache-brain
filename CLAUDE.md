@@ -8,6 +8,20 @@ Ella Baché Hobart (ellabachehobart.com.au, 7 Criterion Street, Hobart), an Ella
 
 Keep this file short. It is a map and a rulebook, not a journal.
 
+## 0. How it hangs together: the business is the hub
+
+The business is the hub. Each skill set is a spoke around it. The owner uses the spokes and carries insight between them; the spokes never do.
+
+- **The hub** is the business: verified facts (`ella-bache-business`), the rules every spoke obeys (brand voice, `skin-care-expert`, these rules), the owner's decisions (Notion **Decisions**), corrections (**Feedback**) and the work list (**Tasks**, **Projects**, **Routines**, **Areas**). Only the owner changes it, directly or by approving a pull request.
+- **The spokes:** Content (content-engine plugin), Growth (`ella-bache-growth-system`), Website and search (`ella-bache-hobart-seo`), Google profile and reviews (`ella-bache-local-seo`), Ads, Operations, Money. Each owns its own material and Notion pages.
+- **Rules between them:**
+  1. A spoke reads two things only: the hub and its own material.
+  2. No spoke feeds, directs or checks another. Never take another spoke's fields, stages, scores or ideas as an input or a gate. (A content piece has no client path field; a growth review never creates a content task.)
+  3. Findings go to the owner, in the spoke's own report, and stop there.
+  4. The owner decides. A decision that should change another spoke is recorded once in **Decisions** (or, if it is a lasting fact, in `ella-bache-business`), and every spoke reads it from there.
+  5. One fact, one place: prices, hours, team and voucher terms change only in the hub. Spokes point to them.
+  6. A spoke that needs something from another area asks the owner, not the other spoke.
+
 ## 1. At the start of every task
 
 1. Read this file.
@@ -23,8 +37,8 @@ Keep this file short. It is a map and a rulebook, not a journal.
 | How to write: hooks, headings, PEE structure, channel formats | `skills/content-marketing-writer` (pair with brand voice) |
 | Google Business Profile, reviews, Maps, local listings | `skills/ella-bache-local-seo` |
 | Website rebuild, page plans, Search Console and GA4 reports | `ella-bache-hobart-seo` (account skill, not yet in this repo) |
-| Instagram Reels, captions, calendars, audits | `ig-engine` plugin (account plugin; loads brand voice and skin-care-expert) |
-| Growth strategy: monthly growth review, quarterly sprint, trust check on ideas (Abraham + Deiss) | `skills/ella-bache-growth-system` (Notion hub: Growth System) |
+| Content on every channel: posts, Reels, captions, calendars, emails, the content method (brief, lens, F.I.B.S. cards) | `content-engine` plugin (account plugin, replaced ig-engine 28/11/2026; loads brand voice and skin-care-expert). Content spoke. |
+| Growth strategy: monthly growth review, quarterly sprint, trust check on ideas (Abraham + Deiss) | `skills/ella-bache-growth-system` (Notion page: Growth System). Growth spoke: advises and reports to the owner only. |
 | Structured data | `templates/schema/` plus the local SEO skill |
 
 ## 2. While working
@@ -81,7 +95,7 @@ templates/schema/    JSON-LD templates
 | Knowledge | [open](https://www.notion.so/615524e17ae4426f9e1bcc83f1b81e6a) | `collection://9e8dad79-711b-4a66-812c-ff7aa49f4e62` |
 | Decisions | [open](https://www.notion.so/6f8059cbd5f84586b4c25819941ef0e5) | `collection://430a175a-be34-46fd-9529-ed11dc7af403` |
 | Feedback | [open](https://www.notion.so/9e9e3ae43a7943bfb26169371f547631) | `collection://1c2c247b-aaf0-450f-9b1d-a6f23cd6dd2b` |
-| Content Calendar | [open](https://www.notion.so/1036c347514a4a9a81029c3bfb1026a5) | `collection://827804cc-1afa-4c33-88bc-1d18773a18e7` (the salon's own; not shared with Icon Footwear) |
+| Content Calendar | [open](https://www.notion.so/1036c347514a4a9a81029c3bfb1026a5) | `collection://827804cc-1afa-4c33-88bc-1d18773a18e7` (the salon's own; not shared with Icon Footwear). Content spoke; being replaced by the content spoke's own databases (see the Notion page "Backout record: hub and spoke restructure"). |
 
 Pages: Start Here `40e76ddcbf5981489cacda361418086e`; Morning briefings `40e76ddcbf598142b264f71e851cc00e`. Also in the workspace: Dashboard Ella Bache (weekly salon metrics).
 

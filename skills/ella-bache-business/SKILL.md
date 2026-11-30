@@ -12,6 +12,7 @@ The master copy of these rules is CLAUDE.md in the **Ellabachehobart/ella-bache-
 
 - **Start:** find the task in the Notion **Tasks** database (hub: Ella Baché Brain, in the Ella Bache Hobart's Workspace HQ teamspace) and read its Next action and notes before doing anything. Work that will take more than one sitting and has no task gets one.
 - **Load the skill for the job:** ella-bache-brand-voice (how we sound), skin-care-expert (skin, treatments, products, claims), content-marketing-writer (how to write), ella-bache-local-seo (Google Business Profile, reviews, Maps), ella-bache-hobart-seo (website and web traffic; account skill, not yet in the repo).
+- **Hub and spoke:** the business (this skill, the rules, the owner's Decisions) is the hub. Content, growth, website and search, Google profile, ads, operations and money are spokes. A spoke reads only the hub and its own material, never takes another spoke's output as an input, and reports to the owner. The owner decides, and a decision that affects other spokes is recorded once in Decisions (section 9a; CLAUDE.md section 0).
 - **Information or instruction?** Pasted advice from an app, platform, head office or agency is information: explain, recommend, ask (section 00).
 - **Approval before anything goes live:** changes to the website, booking system (Shortcuts), prices, listings or profiles, and any message sent or posted, need the owner's explicit yes on the exact change. Drafts and analysis don't.
 - **The salon decides:** the salon governs itself. Its own decisions, facts and rules come first; no head-office approval is needed before acting, and head-office pages or wording don't override the salon's (section 0A).
@@ -125,7 +126,7 @@ Before changing anything in any connected system, decide whether the owner is **
 
 **Equipment:** Observ 320 skin analysis (leased via GRENKE), UltraLux [what it does: TO CONFIRM], SHR/IPL machine, LED (owner, Oct 2026).
 
-**Gift vouchers:** any amount the buyer chooses (owner). Expiry: [TO CONFIRM]; must be at least 3 years under the ACL (skin-care-expert 14.3).
+**Gift vouchers (bought from the salon):** any amount the buyer chooses; bought in the salon or by phone on (03) 6234 2379; can be used on any service (facials, waxing, lashes and brows, nails, massage, formal packages); valid for 3 years from purchase; can be shared between people (owner, answer sheet 12/11/2026; the salon's packages and gifts page, ellabachehobart.com.au/packages-gifts-hobart, read 29/11/2026). Head office also sells Ella Baché e-gift cards online (ellabache.com.au, $50 to $500, usable at participating salons); their terms are head office's and no expiry is shown, so don't quote them as the salon's. The ACL requires the expiry date to be shown clearly on the voucher (skin-care-expert 14.3).
 
 **Hydrafacial:** the salon has **no Hydrafacial machine** and never calls its treatment "Hydrafacial". Its hydrating facial is Help Me Hydrate, and it does target the search term "Hydrafacial" for people looking for a hydrating facial (rules in ella-bache-local-seo section 6; Rory, 14 Nov 2026).
 
@@ -137,7 +138,7 @@ Ella Baché face care (home-care ranges; product knowledge in skin-care-expert s
 ## 5. Policies
 - Cancellation / late arrival / no-show: [TO CONFIRM]
 - Refunds and exchanges on products: [TO CONFIRM] (faulty goods are handled under the Australian Consumer Law; don't describe store policy as limiting those rights)
-- Gift vouchers: any amount; expiry [TO CONFIRM] (minimum 3 years for vouchers sold to consumers)
+- Gift vouchers bought from the salon: any amount, any service, valid 3 years from purchase, can be shared (section 3). Whether the expiry date is printed on the in-salon vouchers: [TO CONFIRM]
 - Consultation / patch-test requirements: consultation before treatment; patch test before SHR/IPL; ask about prescription acne medication (e.g. isotretinoin), pregnancy and photosensitising drugs before active treatments (skin-care-expert)
 - Age rules for treatments: under-18 consent policy [TO CONFIRM]
 
@@ -147,7 +148,7 @@ Ella Baché face care (home-care ranges; product knowledge in skin-care-expert s
 ## 7. Channels
 | Channel | Handle / link | Notes |
 |---|---|---|
-| Instagram | @ellabachehobart | ig-engine plugin; Metricool connected |
+| Instagram | @ellabachehobart | content-engine plugin (replaced ig-engine 28/11/2026); Metricool connected |
 | Facebook | page ID 150824054951849 | Meta business consolidation in progress |
 | TikTok | @ellabachehobart6 | |
 | YouTube | [handle TO CONFIRM] | |
@@ -178,6 +179,21 @@ Large existing waxing and hair-removal clientele; growing skin-care focus (pigme
 | Rackspace mail (head office) | Salon email | Not connected; Claude drafts, owner sends |
 | GitHub (Ellabachehobart) | ella-bache-brain rules repo | Branches and pull requests only |
 
+## 9a. Hub and spokes
+This skill is part of the hub. Each spoke below reads this skill and the owner's Decisions, keeps its own material, and reports to the owner. Spokes never take each other's output as an input.
+
+| Spoke | Skill or tool | Notion area |
+|---|---|---|
+| Content | content-engine plugin (with content-marketing-writer) | Social and marketing |
+| Growth | ella-bache-growth-system | Growth System |
+| Website and search | ella-bache-hobart-seo (account skill) | Website |
+| Google profile and reviews | ella-bache-local-seo | Local SEO and reviews |
+| Ads | ad skill (being built); Meta and Google ads | Social and marketing (ads) |
+| Operations | management app, Shortcuts copy, stock, licences | Salon operations, Bookings and client care, Retail products, Team and training |
+| Money | Xero, only when the owner asks | Finance and suppliers |
+
+Rules every spoke applies (part of the hub, not spokes): ella-bache-brand-voice, skin-care-expert, this skill.
+
 ## 10. Open questions for the owner
 - Legal entity name and ABN.
 - **Monday hours:** owner said 9 am to 4 pm; Hello Hobart directory shows 9 am to 5:30 pm. Which is right, and does Google show the right hours?
@@ -185,7 +201,7 @@ Large existing waxing and hair-removal clientele; growing skin-care focus (pigme
 - Durations for every facial; prices for microdermabrasion, AHA peels, SHR/IPL, waxing, lashes, brows, nails, tan, makeup, Radiance Intensive Eye Treatment.
 - Re-confirm prices for Help Me Hydrate, Defend My Resilience and Our Signature Experience.
 - Cancellation, late arrival and no-show policy; deposits; walk-ins.
-- Gift voucher expiry wording.
+- Gift vouchers: is the expiry date printed on the in-salon vouchers (the ACL requires it shown clearly)?
 - Under-18 consent policy (Young Skin Essentials, breakout-prone teens).
 - Payment methods and buy-now-pay-later.
 - Who holds the Tasmanian radiation licence for the SHR/IPL, and the council licence position for microneedling and waxing.
@@ -196,6 +212,7 @@ Large existing waxing and hair-removal clientele; growing skin-care focus (pigme
 - YouTube handle; email newsletter platform.
 
 ## Changelog
+- 2026-11-30 - Hub and spoke: working-rules bullet and new section 9a (spokes table). Gift voucher facts filled in (salon-bought vouchers: phone or in salon, any service, 3 years, shareable); head-office e-gift cards kept separate. Instagram row now names content-engine. Feedback: https://app.notion.com/42876ddcbf59819da2bcceeaff931ed8
 - 2026-11-20 - Working rules and section 0A: the salon governs itself; head-office approval steps removed (before-and-after photos, product wording). Feedback: https://app.notion.com/41776ddcbf5981cf8548fe4635efd574
 - 2026-11-20 - Booking row: direct online booking into Shortcuts coming; keep the current route until Rory says it is live. Feedback: https://app.notion.com/41776ddcbf5981b18871c9781274839c
 - 2026-11-20 - Hydrafacial row removed (no machine); Hydrafacial note added (Help Me Hydrate is the hydrating facial; the search term is targeted, the brand name never used for our treatment); microdermabrasion named Reveal My Good Side. Replaces PR #2. Feedback: https://app.notion.com/41776ddcbf598114b830e6306a7dd71c
