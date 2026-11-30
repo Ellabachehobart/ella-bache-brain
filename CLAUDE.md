@@ -21,6 +21,7 @@ The business is the hub. Each skill set is a spoke around it. The owner uses the
   4. The owner decides. A decision that should change another spoke is recorded once in **Decisions** (or, if it is a lasting fact, in `ella-bache-business`), and every spoke reads it from there.
   5. One fact, one place: prices, hours, team and voucher terms change only in the hub. Spokes point to them.
   6. A spoke that needs something from another area asks the owner, not the other spoke.
+- **Owner-agreed exceptions and boundaries (30/11/2026):** `ella-bache-local-seo` supplies the "Local and reviews" section of the website report (allowed). Google profile posts are content: local-seo keeps the profile fresh and may suggest a post; content-engine writes it once the owner says yes.
 
 ## 1. At the start of every task
 

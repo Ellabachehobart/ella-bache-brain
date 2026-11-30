@@ -184,10 +184,10 @@ This skill is part of the hub. Each spoke below reads this skill and the owner's
 
 | Spoke | Skill or tool | Notion area |
 |---|---|---|
-| Content | content-engine plugin (with content-marketing-writer) | Social and marketing |
+| Content (every channel, including Google profile posts) | content-engine plugin (with content-marketing-writer) | Social and marketing |
 | Growth | ella-bache-growth-system | Growth System |
 | Website and search | ella-bache-hobart-seo (account skill) | Website |
-| Google profile and reviews | ella-bache-local-seo | Local SEO and reviews |
+| Google profile and reviews (profile, reviews, listings; suggests posts) | ella-bache-local-seo | Local SEO and reviews |
 | Ads | ad skill (being built); Meta and Google ads | Social and marketing (ads) |
 | Operations | management app, Shortcuts copy, stock, licences | Salon operations, Bookings and client care, Retail products, Team and training |
 | Money | Xero, only when the owner asks | Finance and suppliers |
