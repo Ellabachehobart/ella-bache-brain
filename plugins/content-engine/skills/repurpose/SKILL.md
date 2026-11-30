@@ -64,7 +64,7 @@ Show the user the channel plan (channels, timing from the first post, and anythi
 Write each channel version natively from the brief, using that channel's rules in the playbook:
 - **Instagram:** hand off to the right `ig-*` sub-skill (reel, caption, carousel, story) so it gets the full score out of 100.
 - **Skin Journal blog:** use `ella-bache-hobart-seo` for keywords and structure and `content-marketing-writer` for the writing.
-- **Google Business Profile:** use `ella-bache-local-seo`.
+- **Google Business Profile:** this skill writes the post (content owns Google posts, owner's decision 30/11/2026); rules in `repurpose-playbook.md`, Google Business Profile. A post suggested by `ella-bache-local-seo` arrives here only after Rory's yes.
 - **Facebook:** hand off to the Facebook skills (`fb-post`, `fb-reel`, `fb-story`, `fb-event`; `fb-partner` for anything paid, gifted or a giveaway) so it gets Facebook's own rules and the Facebook Post Quality Score.
 - **TikTok:** hand off to the TikTok skills (`tt-video`, `tt-photo`, `tt-hook`; `tt-partner` for anything paid, gifted or a giveaway) so it gets TikTok's own rules and the TikTok Video Quality Score.
 - **LinkedIn:** hand off to the LinkedIn skills (`li-post`, `li-document`, `li-video`, `li-article`; `li-partner` for partners and endorsements) so it gets LinkedIn's own rules and the LinkedIn Post Quality Score. Ask Rory for the real detail each LinkedIn version needs.

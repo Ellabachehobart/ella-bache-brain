@@ -78,7 +78,7 @@ An educational article, often written for SEO through the `ella-bache-hobart-seo
 1. The blog post goes live first, after approval.
 2. Instagram carousel: one slide per section, ending with "Full guide on our Skin Journal" (link in bio).
 3. Facebook: a short summary with the link.
-4. Google profile: an update post with a "Learn more" link, written with the `ella-bache-local-seo` skill.
+4. Google profile: an update post with a "Learn more" link (rules in the Google Business Profile section below).
 5. Email: the lead story in the next newsletter.
 6. Video channels: a filming brief for one key point.
 
@@ -184,7 +184,11 @@ LinkedIn has its own full skill set: `li-post`, `li-hook`, `li-document`, `li-vi
 Hand the brief to `ella-bache-hobart-seo` for keyword choice and page structure, and use `content-marketing-writer` for the writing. 800 to 1,500 words, one main keyword, H2 sections, sources for skin science, internal links to the treatment pages, and a booking CTA. Publish within 14 days of the first post.
 
 ### Google Business Profile
-Hand the brief to `ella-bache-local-seo`, which owns the Google profile rules. Use update posts for education, offer posts for packages and event posts for dates. Keep them short with one photo and one button (Book, Call or Learn more). Don't put phone numbers in the post text.
+Google profile posts are content (owner's decision, 30/11/2026). `ella-bache-local-seo` keeps the profile fresh and may suggest a post (topic, why now, post type); once Rory says yes, this plugin writes it like any other piece: campaign (often one post), piece record, method check. The post-writing rules live here:
+- **Type:** Update for education and news; Offer for real offers, with a title (offers got about 4 times the clicks of updates in the salon's local SEO research, 24/10/2026); Event for dated events (skin diagnosis days, formal season, Mother's Day and Christmas vouchers).
+- **Shape:** short, one real photo (no stock or AI images), one button (Book, Call or Learn more) with a UTM link (utm_campaign gbp-post). Don't put phone numbers in the post text.
+- **Measure:** clicks and calls from the post, not rank (posts don't move Maps rankings).
+- Claims rules and brand voice as for every channel.
 
 ## What Never Changes Between Channels
 

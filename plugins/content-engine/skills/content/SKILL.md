@@ -118,7 +118,7 @@ the `skin-care-expert` skill and Australian rules first.
    - LinkedIn -> the `li-*` skills: post -> `li-post`; first line -> `li-hook`; document / PDF / carousel -> `li-document`; video -> `li-video`; article / newsletter -> `li-article`; results -> `li-analyze`; audit -> `li-audit`; calendar -> `li-calendar`; strategy -> `li-strategy`; competitors -> `li-competitor`; partner / endorsement / giveaway / boost / ads -> `li-partner`; comments / messages -> `li-comment`; Page setup / cover / about -> `li-page`
    - `youtube` / `email` / `newsletter` / `sms` / `text` / `blog` / `google` -> `repurpose` with that channel as the starting point (or the only channel), until each has its own skill set
    - A request that names "post" or "Reel" without a channel means Instagram (the `ig-*` skills); ask if unclear
-   - Website page and SEO work -> `ella-bache-hobart-seo`; Google Business Profile posts and reviews -> `ella-bache-local-seo`. The `repurpose` skill writes the post brief; those skills own the channel rules.
+   - Google Business Profile posts are content: `repurpose` writes them (rules in `repurpose-playbook.md`, Google Business Profile). The profile itself, reviews and review replies belong to `ella-bache-local-seo`, which may suggest a post to Rory; once he says yes, the post comes here. Website pages and SEO -> `ella-bache-hobart-seo`.
 
 ### Account Context (fixed, no detection needed)
 
