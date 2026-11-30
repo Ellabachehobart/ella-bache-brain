@@ -15,6 +15,14 @@ allowed-tools:
 
 > Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`.
 
+## Step 0: plan from approved campaigns (before anything else)
+
+A calendar places **pieces from approved campaigns' content maps** (Notion **Campaigns** and **Pieces**, listed in `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Section 11). It never invents pieces or fills slots from generic pillars or percentages.
+1. List the approved campaigns that run in the period and their content maps (piece, channel, audience job, objections, date).
+2. Place those pieces at this channel's best times. Check the balance of audience jobs across the period (Discovery, Branding, Conversion, Obsession) and the lens's burnout flags; flag gaps to Rory as "a campaign is needed for X", never by adding a stray post.
+3. Operational posts (hours, closures) go in as Operational pieces.
+4. Each slot links to its piece record; a piece is only scheduled after its record passes the method check and Rory has approved the exact words.
+
 ## Before you start
 
 1. Read `references/ella-bache-hobart.md` (brand voice, services, team, claims and disclosure rules, Australian calendar, approval rules).
@@ -22,7 +30,7 @@ allowed-tools:
 3. Load the `ella-bache-brand-voice` skill (Skill tool) and apply it: it is the salon's brand voice. Section 3 of `ella-bache-hobart.md` adds the social-media rules that sit on top of it (no emoji, no exclamation marks).
 4. Never invent prices, stock, product features, results or reviews: write `[TO CONFIRM]`.
 5. Australian English, DD/MM/YYYY dates, Hobart times, southern-hemisphere seasons, no em dashes.
-6. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`. Campaigns and seasons start with `backward-design-content` (the brief and the four-R targets). Take narrators and series from `content-storytelling-character-arc` (characters, chords, universe and gravity; the salon's settings are in `method-settings-ella-bache.md` Section 6), and balance the four audience jobs (discovery, relationship, sale, loyalty) across the plan. Watch the lens's burnout flags.
+6. **Content method:** Step 0 above. It runs before this list.
 
 
 # IG Calendar -- Editorial content calendar generation
@@ -70,15 +78,8 @@ Before generating the calendar, validate the target content mix:
 | Single Image | 10-15% | 0-1 | 1 |
 | Stories | Daily | 1-3 sequences | 1-3 sequences |
 
-### Content Pillar Targets
-| Pillar | Target % | Description |
-|--------|----------|-------------|
-| Educational | 40% | Tips, how-tos, myth-busting, science |
-| Personal / Behind-the-Scenes | 25% | Day-in-the-life, struggles, wins |
-| Community / Engagement | 20% | Polls, Q&A, user stories, challenges |
-| Promotional | 15% | Products, programs, affiliate, launches |
-
-If the user's requirements would violate these targets, flag it and suggest adjustments.
+### Audience job balance (replaces the old generic pillar percentages)
+Pieces come only from approved campaigns' content maps (Step 0). Check the period's balance of audience jobs across all campaigns: Discovery, Branding, Conversion, Obsession (content-method.md Section 2). If one job is missing or one takes over, flag it to Rory as "a campaign is needed for X"; never add a stray post to fix the balance. The formats above are a guide for how pieces are made, not slots to fill.
 
 ## Phase 3: Calendar Generation
 
@@ -89,7 +90,8 @@ Build the calendar with these fields per post:
 | Date | Posting date (day of week + date) |
 | Time | Optimal posting time (from baseline data) |
 | Format | Reel, Carousel, Single Image, or Story |
-| Pillar | Educational, Personal, Community, Promotional |
+| Campaign and audience job | The approved campaign the piece belongs to, and its audience job (or Operational) |
+| Piece record | Link to the piece record; scheduled only after the method check passes and Rory approves the words |
 | Topic | Specific topic description |
 | Hook Category | From hook-library.md (contrarian, numbered list, question, etc.) |
 | CTA Type | Save, Share, Comment, DM, Follow, or Link |

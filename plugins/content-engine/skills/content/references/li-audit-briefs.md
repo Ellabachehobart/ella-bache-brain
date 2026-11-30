@@ -29,7 +29,7 @@ If the Page has fewer than 4 posts, run a **setup audit**: score only LI-A4 (Pag
 - Enquiries, applications, partnership conversations (ask Rory).
 
 ## LI-A6 Compliance (weight 10%)
-- Run `score_linkedin.py` on every post; list every BLOCK and HIGH item with dates.
+- Run `score_linkedin.py` with `--audit` on every post; list every BLOCK and HIGH item with dates.
 - Giveaways, undisclosed endorsements, tags without agreement, financial figures, claims.
 
 ## Weights

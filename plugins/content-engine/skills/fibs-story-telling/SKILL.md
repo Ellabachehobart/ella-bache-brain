@@ -21,6 +21,10 @@ The method stays the same when the facts underneath change. Follow the robustnes
 - If a tool or source fails, use its substitute and record that. The card step still happens.
 - Labels: [CHECK] / [OWNER] / [UNVERIFIED] for facts to confirm; ⟦ILLUSTRATIVE⟧ for invented example detail; real snapshot data carries its source and date.
 
+## Where this card's inputs come from (5.0.0)
+
+This card runs at the **campaign** layer (content-method.md Section 1), from the campaign record in Notion **Campaigns**: the brief, the lens full pass, the Card A sheet (Research Library, dated) and the ranked objections. It writes its output back to the campaign record so every piece record can cite it. It reads only the hub and the content spoke's own material, never the Growth System or another spoke's reports.
+
 ## When to use
 - Someone wants a sales story, founder or origin story, customer story, "about us" story, a story-led email or video script, or a filled F.I.B.S. Story Template.
 - After Cards A and B. If those don't exist, run them first, or ask for at least: the Avatar, their greatest fear and biggest dream, the enemy, and the secret or method (the Card B Hook and Method).

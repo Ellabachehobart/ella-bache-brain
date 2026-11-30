@@ -21,9 +21,13 @@ The method stays the same when the facts underneath change. Follow the robustnes
 - If a tool or source fails, use its substitute and record that. The card step still happens.
 - Labels: [CHECK] / [OWNER] / [UNVERIFIED] for facts to confirm; ⟦ILLUSTRATIVE⟧ for invented example detail; real snapshot data carries its source and date.
 
+## Where this card's inputs come from (5.0.0)
+
+This card runs at the **campaign** layer (content-method.md Section 1), from the campaign record in Notion **Campaigns**: the brief, the lens full pass, the Card A sheet (Research Library, dated) and the ranked objections. It writes its output back to the campaign record so every piece record can cite it. It reads only the hub and the content spoke's own material, never the Growth System or another spoke's reports.
+
 ## When to use
 - Someone wants a headline, sub-headline, ad opening, email subject and opener, landing-page top section, or a filled F.I.B.S. Headline Template.
-- After Card A. **Do not start without a Card A sheet.** If there isn't one, run Card A first (fibs-offer-research). If the user insists on skipping it, ask for the minimum: who the buyer is, their greatest fear, their biggest dream, their top 3 objections, and where they'll see the message. Mark the result "written without research".
+- After Card A. **Do not start without a Card A sheet.** If there isn't one, run Card A first (fibs-offer-research). There is no shortcut: the method check (content-method.md Section 4) blocks any piece without a dated Card A sheet. If Card A can't be fully researched, run it anyway and mark the gaps NOT FOUND with the reason.
 
 ## What Card B takes from Card A
 | Card B needs | Taken from Card A |

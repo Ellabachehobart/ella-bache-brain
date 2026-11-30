@@ -5,6 +5,10 @@ description: "Plan, write, audit and respond to Ella Baché Hobart's content so 
 
 # Online Objection Handling
 
+## Where this card's inputs come from (5.0.0)
+
+This card runs at the **campaign** layer (content-method.md Section 1), from the campaign record in Notion **Campaigns**: the brief, the lens full pass, the Card A sheet (Research Library, dated) and the ranked objections. It writes its output back to the campaign record so every piece record can cite it. It reads only the hub and the content spoke's own material, never the Growth System or another spoke's reports.
+
 ## What this skill is for
 
 In a shop, a customer says "it's too expensive" and the salesperson answers. Online, the customer says nothing and leaves. A website can't hear, can't tell which objection a visitor has and can't follow up. It can only answer the objections it predicted, in the place they come up, with proof the shopper can check.

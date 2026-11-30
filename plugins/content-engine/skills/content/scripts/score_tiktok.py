@@ -31,6 +31,7 @@ Usage:
   echo "caption" | python3 score_tiktok.py -
 """
 import argparse
+import method_gate
 import json
 import re
 import sys
@@ -352,7 +353,9 @@ def main():
     ap.add_argument("--photo", action="store_true", help="Photo post (title up to 90, description up to 4,000)")
     ap.add_argument("--verified", action="store_true", help="The account is a Verified Business Account (profile link shows)")
     ap.add_argument("--format", choices=["json", "text"], default="text")
+    method_gate.add_arguments(ap)
     a = ap.parse_args()
+    method_gate.enforce(a, "TG0")
     text = sys.stdin.read() if a.target == "-" else open(a.target, encoding="utf-8").read()
     r = check(text, a.photo, a.verified)
     if a.format == "json":

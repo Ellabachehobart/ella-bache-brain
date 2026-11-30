@@ -31,7 +31,7 @@ allowed-tools:
 ## Phase 1: Collect
 
 1. Metricool (brand 7970288): the `tt-analyze` Phase 1 fields for the last 12 months (or since 25/10/2026, when the account was connected).
-2. Run `score_tiktok.py` on every caption (one file per video); collect gate failures and issues.
+2. Run `score_tiktok.py` with `--audit` on every caption (one file per video); collect gate failures and issues.
 3. Profile checklist (`tt-profile-and-conversion.md` Section 2): ask Rory, in one message, for what Metricool can't show: account type (Business or personal), verification status, current bio and display name (a screenshot is fine), comment filter settings, whether the disclosure setting was used on promotions, any Promote spend.
 4. If there are fewer than 6 videos, switch to a setup audit (`tt-audit-briefs.md` intro).
 

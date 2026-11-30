@@ -1,5 +1,9 @@
 # LinkedIn Post Quality Score (0 to 100)
 
+## Gate LG0: the method check (checked first, blocks everything)
+
+A draft is scored only with a piece record that passes `scripts/check_method.py` (`references/piece-record.md`, `content-method.md` Section 4). `score_linkedin.py --record <record>` runs the check itself and stops with LG0 BLOCKED if it fails or no record is given. Published posts reviewed in an audit are scored with `--audit`; those scores are labelled AUDIT ONLY and never used to deliver a draft.
+
 The LinkedIn equivalent of the Instagram, Facebook and TikTok scores. Every LinkedIn deliverable (post, document, video, article, comment reply set) is scored before delivery. The categories follow what LinkedIn publishes (`li-ranking.md`): knowledge or advice, a real perspective, professional conversation, time spent reading, and no bait. Source codes refer to `li-sources.md`.
 
 The script `scripts/score_linkedin.py` checks what can be checked mechanically (bait wording, giveaways, buzzwords, generic AI phrasing, claims words, hashtags, length and the first 140 characters, emoji, em dashes, financial figures, Instagram leftovers). The rest is judged against this rubric. Use both.

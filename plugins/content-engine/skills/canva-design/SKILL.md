@@ -9,11 +9,15 @@ This skill is the **Design** step of the content method. It runs after the words
 
 Built from the Canva connector's own tool descriptions (read 28/11/2026) and the lessons in the Small Business plugin's Canva workflow, adapted for the salon. Sizes come from this plugin's channel spec files, not from this skill.
 
+## Step 0: only approved words
+
+Designs are made only for pieces whose record passes `scripts/check_method.py` and whose exact words Rory has approved (Approval 2 in `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 1). No record or no approval: stop and say so.
+
 ## Before you start
 
 1. Read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` (Sections 3, 5 and 6: social rules, claims and disclosure, approval).
 2. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) for any wording that appears on the design; it is the salon's only brand voice. No emoji, no exclamation marks.
-3. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`. This skill is step 7b (Design): after Rory approves the words, before scheduling.
+3. **Content method:** Step 0 above. This skill is step 12 (Design): after Rory approves the words, before scheduling.
 4. Have the **approved post** in hand: channel, format, the approved on-image text (word for word), the caption, and the date it is planned for. If the words aren't approved yet, stop and send the work back to the channel skill.
 5. Load the Canva tools in one ToolSearch call: `create-design`, `get-create-design-async-job`, `list-brand-kits`, `search-brand-templates`, `autofill-design`, `read-design`, `edit-design`, `resize-design`, `get-export-formats`, `export-design`, `get-assets`, `upload-asset-from-url`.
 

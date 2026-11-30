@@ -1,6 +1,6 @@
 ---
 name: backward-design-content
-description: "Plan and measure Ella Baché Hobart content by where it lives, using the four Rs (reach, reaction, response, results) on the booking path and the in-salon path, working backwards from outcomes, whatever the starting base. The first step of the content method: writes the content brief for any campaign, season, launch or calendar (quick mode for one piece) and holds the one four-R scorecard every channel reports into. Use for \"content brief\", \"plan a campaign\", \"what should we make\", \"is our content working\"."
+description: "Plan and measure Ella Baché Hobart content by where it lives, using the four Rs (reach, reaction, response, results) on the booking path and the in-salon path, working backwards from outcomes, whatever the starting base. The first step of the content method: writes the content brief for any campaign, season, launch or calendar (every piece belongs to a campaign; no quick mode) and holds the one four-R scorecard every channel reports into. Use for \"content brief\", \"plan a campaign\", \"what should we make\", \"is our content working\"."
 ---
 
 # Backward Design for Content: the Four Rs
@@ -28,7 +28,9 @@ Source: Purna Virji, "Create High-Impact Content Using Backward Design", Moz Whi
 ## How to behave while using it
 - The output is a brief built by this process. Don't drift into solving the product's problems or quizzing the owner about one product beyond what the brief needs.
 - **No content until outcomes, audience actions and baselines are in place.** If something only the owner knows is missing, ask.
-- **Quick mode for a single piece** (one post, email or page update, not a campaign): set the piece's home, path, main R, one measure and one baseline (or "no baseline: first run"), then go ahead. Use the full process for campaigns, seasons, launches and calendars.
+- **No quick mode (5.0.0).** Every piece belongs to a campaign with a full brief; the ongoing series (skin education, client questions, meet the therapist, client stories, Skin Journal) are campaigns with a brief refreshed each quarter. A single piece takes its home, path, main R, measure and baseline from its campaign's content map into its piece record (`content/references/piece-record.md`). Operational notices (hours, closures, replies) don't need a brief.
+- **Content is a spoke.** The brief reads only the hub (`ella-bache-business`, Rory's Decisions) and the content spoke's own material. Don't take growth-system stages, levers or reviews, SEO reports or ad results in as inputs; if Rory has decided a priority because of them, cite the Decisions entry.
+- **The content map is the contract.** Step 4's map gives every piece its channel, audience job (Discovery, Branding, Conversion, Obsession) and the objections it must answer. Every offer is Conversion. The campaign goes to Rory for Approval 1 (Notion **Campaigns**, Status Approved, Approved on) before any piece is written.
 - Every figure has its source and date range stated, or is labelled as an estimate, default or target. If two sources disagree, show both and ask.
 - If a tool, page or file can't be opened, say so and stop. Never say a tool or data source isn't available without checking first.
 

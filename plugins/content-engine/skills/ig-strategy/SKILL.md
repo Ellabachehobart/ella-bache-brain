@@ -18,6 +18,10 @@ allowed-tools:
 
 > Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`.
 
+## Step 0: where pillars come from (before anything else)
+
+Content pillars, audiences and narrators come from the content foundations (Notion page **Content strategy (foundations)**, `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Sections 6, 9 and 11), never invented per channel. This skill decides how this channel serves those foundations: formats, rhythm, what the platform rewards. It reads only the hub (`ella-bache-business`, Decisions) and the content spoke's own material; it never takes the Growth System, SEO reports or ad results as inputs (content-method.md Section 0). Anything new it suggests (a pillar, an audience) goes to Rory as a proposal for the foundations.
+
 ## Before you start
 
 1. Read `references/ella-bache-hobart.md` (brand voice, services, team, claims and disclosure rules, Australian calendar, approval rules).
@@ -25,7 +29,7 @@ allowed-tools:
 3. Load the `ella-bache-brand-voice` skill (Skill tool) and apply it: it is the salon's brand voice. Section 3 of `ella-bache-hobart.md` adds the social-media rules that sit on top of it (no emoji, no exclamation marks).
 4. Never invent prices, stock, product features, results or reviews: write `[TO CONFIRM]`.
 5. Australian English, DD/MM/YYYY dates, Hobart times, southern-hemisphere seasons, no em dashes.
-6. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`. Campaigns and seasons start with `backward-design-content` (the brief and the four-R targets). Take narrators and series from `content-storytelling-character-arc` (characters, chords, universe and gravity; the salon's settings are in `method-settings-ella-bache.md` Section 6), and balance the four audience jobs (discovery, relationship, sale, loyalty) across the plan. Watch the lens's burnout flags.
+6. **Content method:** Step 0 above. It runs before this list.
 
 
 # IG Strategy -- Content strategy and positioning analysis

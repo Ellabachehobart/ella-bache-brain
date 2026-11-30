@@ -12,13 +12,17 @@ allowed-tools:
 
 > Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`. Scripts live in `${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/`.
 
+## Step 0: where pillars come from (before anything else)
+
+Content pillars, audiences and narrators come from the content foundations (Notion page **Content strategy (foundations)**, `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Sections 6, 9 and 11), never invented per channel. This skill decides how this channel serves those foundations: formats, rhythm, what the platform rewards. It reads only the hub (`ella-bache-business`, Decisions) and the content spoke's own material; it never takes the Growth System, SEO reports or ad results as inputs (content-method.md Section 0). Anything new it suggests (a pillar, an audience) goes to Rory as a proposal for the foundations.
+
 ## Before you start
 
 1. Read `references/ella-bache-hobart.md`, `references/tt-ranking.md`, `references/tt-account-baseline.md`, `references/tt-content-rules.md`, `references/tt-profile-and-conversion.md` and `references/tt-partners-and-promotions.md`.
 2. Refresh the numbers with `tt-analyze` Phase 1 if more than a month has passed since the baseline.
 3. Keep TikTok's published facts and "our reading" separate.
 4. Australian English, no em dashes. Build up slowly: one clear next step beats a long list.
-5. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`. Campaigns and seasons start with `backward-design-content` (the brief and the four-R targets). Take narrators and series from `content-storytelling-character-arc` (characters, chords, universe and gravity; the salon's settings are in `method-settings-ella-bache.md` Section 6), and balance the four audience jobs (discovery, relationship, sale, loyalty) across the plan. Watch the lens's burnout flags.
+5. **Content method:** Step 0 above. It runs before this list.
 6. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
 
 # TT Strategy

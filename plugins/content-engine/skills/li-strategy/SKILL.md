@@ -12,12 +12,16 @@ allowed-tools:
 
 > Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`. Scripts live in `${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/`.
 
+## Step 0: where pillars come from (before anything else)
+
+Content pillars, audiences and narrators come from the content foundations (Notion page **Content strategy (foundations)**, `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Sections 6, 9 and 11), never invented per channel. This skill decides how this channel serves those foundations: formats, rhythm, what the platform rewards. It reads only the hub (`ella-bache-business`, Decisions) and the content spoke's own material; it never takes the Growth System, SEO reports or ad results as inputs (content-method.md Section 0). Anything new it suggests (a pillar, an audience) goes to Rory as a proposal for the foundations.
+
 ## Before you start
 
 1. Read `references/ella-bache-hobart.md`, `references/li-ranking.md`, `references/li-content-rules.md`, `references/li-account-baseline.md`, `references/li-page-and-conversion.md`, `references/li-partners-and-rules.md`.
 2. Refresh numbers with `li-analyze` Phase 1 if the baseline is over a month old.
 3. Keep LinkedIn's published facts and "our reading" separate. Build up slowly: one clear next step.
-4. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`. Campaigns and seasons start with `backward-design-content` (the brief and the four-R targets). Take narrators and series from `content-storytelling-character-arc` (characters, chords, universe and gravity; the salon's settings are in `method-settings-ella-bache.md` Section 6), and balance the four audience jobs (discovery, relationship, sale, loyalty) across the plan. Watch the lens's burnout flags.
+4. **Content method:** Step 0 above. It runs before this list.
 5. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
 
 # LI Strategy

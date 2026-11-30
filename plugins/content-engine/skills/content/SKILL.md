@@ -41,13 +41,17 @@ the `skin-care-expert` skill and Australian rules first.
 4. Never invent prices, stock, product features, results or reviews: write `[TO CONFIRM]`.
 5. Australian English, DD/MM/YYYY, Hobart times, southern-hemisphere seasons, no em dashes.
 6. Live numbers come from Metricool; nothing is scheduled, published or boosted without the user's approval.
-7. For a campaign, series, offer, website page, email or story-led piece, read `references/content-method.md` first and follow its order. For a single quick post, use its quick mode.
+7. Read `references/content-method.md` for **every** piece and follow its order. Content is a spoke: it reads only the hub (`ella-bache-business`, the rules, Notion Decisions) and its own material, never the Growth System or another spoke's reports (Section 0).
+8. **Route before any channel skill opens** (content-method.md Section 2): is it operational; which approved campaign is it part of; what audience job does it do. No approved campaign means build the campaign first (brief, lens, Card A, objections, Cards B to D, content map) and get Rory's yes on it. There is no quick mode. An old draft or pasted idea is research for Card A, never the starting text.
+9. Every piece gets a piece record (`references/piece-record.md`) and must pass `scripts/check_method.py` before any wording; every scoring script refuses to score without it (gate 0).
 
 ## Quick Reference
 
 | Command | What it does |
 |---------|-------------|
-| `/content brief <campaign or topic>` | Content brief and four-R targets (`backward-design-content`; quick mode for one piece) |
+| `/content campaign <offer, season or series>` | Build or open the campaign: brief, lens, Card A, objections, Cards B to D, content map, then Rory's yes (Approval 1) |
+| `/content piece <campaign> <piece>` | Fill the piece record from an approved campaign and run the method check, then hand to the channel skill |
+| `/content brief <campaign or topic>` | Content brief and four-R targets (`backward-design-content`, full brief) |
 | `/content lens <piece or series>` | Who tells it, which side, arc, shape, audience job, ship check (`content-storytelling-character-arc`) |
 | `/content research <topic>` | Card A: client fears, dreams, words, questions, reviews, competitors, cast (`fibs-offer-research`) |
 | `/content headline <topic>` | Card B: callout, promise, sub-headline, deck copy (`fibs-headline-writing`) |
@@ -90,6 +94,7 @@ the `skin-care-expert` skill and Australian rules first.
 
 ### Command Routing
 
+0. **The method gate comes first, for every command that produces wording** (posts, Reels, hooks, captions, stories, carousels, emails, SMS, pages, partner posts, repurposing): ask the three routing questions in `references/content-method.md` Section 2 before routing below. If there's no approved campaign, route to `backward-design-content` to build it, then the lens, Card A, the objection skill and Cards B to D, and stop for Rory's yes. Only then route to the channel skill, which runs its own Step 0 (piece record, method check). Analysis, audits, competitor research and profile setup don't write wording and route straight through.
 1. Parse the user's command to determine the sub-skill
 2. If no sub-command given, ask which action they need
 3. Route to the appropriate sub-skill:
@@ -146,6 +151,7 @@ Hard rules. Content that violates any gate is blocked from delivery:
 
 | # | Gate | Threshold |
 |---|------|-----------|
+| G0 | Method check | NEVER score or deliver a draft without a piece record that passes `scripts/check_method.py` (`score_content.py --record`) |
 | G1 | Score before delivery | NEVER deliver content without a Content Quality Score |
 | G2 | Em dashes | NEVER use em dashes (U+2014) in any output |
 | G3 | Paid/gifted disclosure | "Ad" or "Gifted" in the first line for paid, gifted or partner content (Australian rules); not needed for the salon's own services and Ella Baché products |
@@ -202,7 +208,8 @@ Sub-skills referencing `references/*.md` resolve to this path.
 | Reference | Content | Used by |
 |-----------|---------|---------|
 | `references/ella-bache-hobart.md` | Brand voice, services, team, Australian claims and disclosure rules, calendar, approval rules | ALL sub-skills (load first) |
-| `references/content-method.md` | The one map of the content method: order, how much each piece needs, who owns each topic, how overlaps were resolved, which rules win | All content, strategy, calendar, comment and analyze skills; the method skills |
+| `references/content-method.md` | The one map of the content method: where content sits (a spoke), the order, routing, who owns each topic, the gates, which rules win |
+| `references/piece-record.md` | The piece record every piece fills before wording; read by `scripts/check_method.py` and gate 0 of every score | All content, strategy, calendar, comment and analyze skills; the method skills |
 | `references/method-settings-ella-bache.md` | Salon settings for the seven method skills: tools, path translation, targets, characters, levers, where the method gives way, the ten salon objections | backward-design-content, content-storytelling-character-arc, fibs-*, online-objection-handling |
 | `references/algorithm-2026.md` | Algorithm signals, ranking factors, distribution mechanics | All sub-skills |
 | `references/format-specs.md` | Technical specs per format (Reel, Story, Carousel, Feed) with safe zones | ig-reel, ig-story, ig-carousel |

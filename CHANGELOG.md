@@ -2,6 +2,7 @@
 
 One line per change to the rules or a skill, newest first. Link the Notion Feedback item that prompted it, if there was one.
 
+- 30/11/2026: content-engine 5.0.0 added to the repo (plugins/content-engine; first commit is 4.4.0 unchanged, so the diff shows every change). The method can't be skipped: campaign first, piece record and method check before any wording, gate 0 in every score, content reads only the hub. Feedback: https://www.notion.so/42676ddcbf59819fb8f3f418978fd456 and https://www.notion.so/42876ddcbf59819da2bcceeaff931ed8
 - 2026-11-28: New skill ella-bache-growth-system (Abraham's Strategy of Preeminence joined with Deiss's Customer Value Journey and Scalable OS rhythm), replacing the draft ella-bache-preeminence; CLAUDE.md skill table row added. Notion hub "Growth System" built the same day. Owner request in chat.
 - 2026-11-20: CLAUDE.md section 2 and the repeat in ella-bache-business: the salon governs itself; "Franchise rules come first" replaced by "The salon decides"; head-office approval steps removed from ella-bache-business and ella-bache-brand-voice. [Feedback](https://app.notion.com/41776ddcbf5981cf8548fe4635efd574)
 - 2026-11-20: ella-bache-brand-voice: the salon's own voice rules win over head office's brand guide. [Feedback](https://app.notion.com/41776ddcbf5981c7a920df4cef2f0c51)

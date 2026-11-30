@@ -31,7 +31,7 @@ allowed-tools:
 ## Phase 1: Collect
 
 1. Metricool: the `li-analyze` Phase 1 fields since 06/10/2026 (Page created).
-2. `score_linkedin.py` on every post.
+2. `score_linkedin.py` with `--audit` on every post.
 3. Page checklist (`li-page-and-conversion.md` Section 1): ask Rory in one message for what Metricool can't show (logo, cover, Overview, button, admins, invitation credits used, whether Rory and Katie post as themselves). A screenshot is fine.
 4. Fewer than 4 posts: setup audit (`li-audit-briefs.md`).
 

@@ -53,7 +53,7 @@ No default targets are set for the salon. Icon's (+20% on last year) do not carr
 
 ## 6. The salon's characters (lens Question 1)
 
-Confirmed chords go here, with the date and who confirmed them. Never assign one. Until confirmed, each is [TO CONFIRM] and the lens's quick pass asks Rory.
+Confirmed chords go here, with the date and who confirmed them. Never assign one. Until confirmed, each is [TO CONFIRM]: the campaign's full lens pass asks Rory, and a piece narrated by an unconfirmed narrator can't go to Rory (the method check blocks it).
 
 | Narrator | Role | Chord (core / balance / inverse) | Confirmed |
 |---|---|---|---|
@@ -121,3 +121,18 @@ Starting examples to test with Card A evidence (all ⟦ILLUSTRATIVE⟧ until fou
 The first real Ella Baché run (Our Signature Experience, 28/11/2026) is saved as `worked-example-ella-bache.md` in each method skill's `references/` folder: backward-design-content, content-storytelling-character-arc, online-objection-handling and all four F.I.B.S. cards. These are the standard to match. They are drafts until Rory says yes; the open [CHECK], ASSUMPTION and NOT FOUND items in them are listed for him. Card C is a skeleton until a real narrator is interviewed.
 
 The Icon Footwear examples (`worked-example-icon-footwear.md`, cork footbeds, 27/11/2026) stay beside them as older references from another business. None of their facts, prices, policies or wording apply to the salon. When a stronger salon run is approved, it replaces the salon example (with Rory's yes).
+
+
+## 11. Where the content spoke lives in Notion (5.0.0, 30/11/2026)
+
+Page **Content (spoke)** under the Ella Baché Brain. The content spoke reads only this page, the hub (`ella-bache-business`, Decisions, Feedback, Tasks) and nothing from the Growth System or other spokes.
+
+| What | Notion data source | Holds |
+|---|---|---|
+| Content strategy (foundations) | page 42876ddc-bf59-813a-b529-f5b7b9ffa1e9 | Content statement, audiences, narrators and chords, objections, series. DRAFT until Rory confirms each line |
+| Research Library | `collection://42876ddc-bf59-81ba-b959-000bf3782eb8` | Card A sheets, one per topic and audience, with the date researched |
+| Campaigns | `collection://42876ddc-bf59-8155-8847-000bc18a3df2` | Brief, lens, objections, Cards B to D, content map, Status, Approved on; linked to Research and to Decisions |
+| Pieces | `collection://42876ddc-bf59-81be-8f81-000bb71a8bcf` | One per piece: campaign, audience job, the piece record, Method ready, Status |
+| Channel versions | `collection://42876ddc-bf59-811a-9d1f-000b62733ac8` | One per channel per piece: words, date, Metricool status |
+
+Until Rory OKs the switch, the old Content Calendar (`collection://827804cc-1afa-4c33-88bc-1d18773a18e7`) stays live for the Marketing morning brief.

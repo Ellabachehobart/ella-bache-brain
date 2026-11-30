@@ -14,11 +14,19 @@ allowed-tools:
 
 > Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`. Scripts live in `${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/`.
 
+## Step 0: plan from approved campaigns (before anything else)
+
+A calendar places **pieces from approved campaigns' content maps** (Notion **Campaigns** and **Pieces**, listed in `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Section 11). It never invents pieces or fills slots from generic pillars or percentages.
+1. List the approved campaigns that run in the period and their content maps (piece, channel, audience job, objections, date).
+2. Place those pieces at this channel's best times. Check the balance of audience jobs across the period (Discovery, Branding, Conversion, Obsession) and the lens's burnout flags; flag gaps to Rory as "a campaign is needed for X", never by adding a stray post.
+3. Operational posts (hours, closures) go in as Operational pieces.
+4. Each slot links to its piece record; a piece is only scheduled after its record passes the method check and Rory has approved the exact words.
+
 ## Before you start
 
 1. Read `references/ella-bache-hobart.md` (Sections 4 and 6), `references/li-account-baseline.md` (Sections 5 and 6), `references/li-content-rules.md`, `references/li-partners-and-rules.md`, and `references/repurpose-playbook.md` if the calendar spans channels.
 2. Australian English, DD/MM/YYYY, no em dashes, no emoji. Nothing scheduled without Rory's yes.
-3. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`. Campaigns and seasons start with `backward-design-content` (the brief and the four-R targets). Take narrators and series from `content-storytelling-character-arc` (characters, chords, universe and gravity; the salon's settings are in `method-settings-ella-bache.md` Section 6), and balance the four audience jobs (discovery, relationship, sale, loyalty) across the plan. Watch the lens's burnout flags.
+3. **Content method:** Step 0 above. It runs before this list.
 4. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
 
 # LI Calendar
@@ -28,6 +36,9 @@ allowed-tools:
 One Page post a week [L4]. Rory and Katie post as themselves only if they want to (their choice; suggest one a fortnight at most to start).
 
 ## Phase 2: Mix (starting split, plugin guidance to test)
+
+_Content-engine 5.0.0: this split is a check on the balance of pieces placed from approved campaigns' content maps (Step 0), never a source of new slots. A gap goes to Rory as "a campaign is needed for X"._
+
 
 | Type | Share | Reader |
 |---|---|---|

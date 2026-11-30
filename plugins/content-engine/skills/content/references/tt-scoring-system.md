@@ -1,5 +1,9 @@
 # TikTok Video Quality Score (0 to 100)
 
+## Gate TG0: the method check (checked first, blocks everything)
+
+A draft is scored only with a piece record that passes `scripts/check_method.py` (`references/piece-record.md`, `content-method.md` Section 4). `score_tiktok.py --record <record>` runs the check itself and stops with TG0 BLOCKED if it fails or no record is given. Published posts reviewed in an audit are scored with `--audit`; those scores are labelled AUDIT ONLY and never used to deliver a draft.
+
 The TikTok equivalent of `scoring-system.md` (Instagram) and `fb-scoring-system.md` (Facebook). Every TikTok deliverable (video, photo post) is scored before delivery. The categories follow what TikTok publishes about For You (`tt-ranking.md`): finishing, watch time, skips, shares, follows and comments, plus TikTok's own eligibility rules. Source codes refer to `tt-sources.md`.
 
 The script `scripts/score_tiktok.py` checks what can be checked mechanically in the caption and on-screen text (engagement tricks, claims words, "laser", fast-result promises, music and watermark notes, hashtags, length, emoji, em dashes, Instagram leftovers, disclosure note). Everything else is judged against this rubric. Use both.

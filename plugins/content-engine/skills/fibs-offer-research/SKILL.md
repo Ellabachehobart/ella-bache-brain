@@ -25,6 +25,10 @@ These skills describe **how to do the work**, so the method still works when the
 - **Tools and sources change.** The source map shows each source's status *as last checked*. At the start of each run, quickly re-test the sources the run needs. If one fails, use the listed substitute, record that, and carry on. The card step still happens.
 - **Labels make it reusable:** FOUND / ASSUMPTION / NOT FOUND on research; [CHECK] / [OWNER] / [UNVERIFIED] on facts to confirm; ⟦ILLUSTRATIVE⟧ on invented example detail. Real snapshot data is labelled with its source and date.
 
+## Where this card's inputs come from (5.0.0)
+
+This card runs at the **campaign** layer (content-method.md Section 1), from the campaign record in Notion **Campaigns**: the brief, the lens full pass, and the lens full pass. It saves the sheet, dated, in the Research Library and links it to the campaign. It treats any old draft, pasted caption or head-office post as listening or competitor material, never as the starting text. It writes its output back to the campaign record so every piece record can cite it. It reads only the hub and the content spoke's own material, never the Growth System or another spoke's reports.
+
 ## When to use
 - Someone wants to sell, launch or promote a product, service or offer and needs to understand the buyer first.
 - Someone asks for a F.I.B.S. research sheet, a buyer avatar, or "research my market/customer".
@@ -89,7 +93,7 @@ This is a separate skill (online-objection-handling). It adds a branch here and 
 
 ## Four Rs frame: plan and measure
 This is a separate skill (backward-design-content). It adds a branch here and overrides nothing in the card.
-- **For a campaign, season or launch, start with backward design** (outcome, baselines on both paths, weakest R, content map). For a single piece, its quick mode is enough.
+- **For a campaign, season or launch, start with backward design** (outcome, baselines on both paths, weakest R, content map). Every piece belongs to a campaign; a single piece reuses its campaign's Card A sheet (Notion **Research Library**) if it is under 90 days old and for the same audience, otherwise re-check it first.
 - **Pull once, use twice.** The reports pulled for the baselines (Search Console, GA4, Shortcuts, Metricool, reviews) are the same ones Card A mines for words, questions and fears. Reuse them and record the date range once.
 - **Main R:** Card A doesn't move an R itself; it supplies the evidence every R depends on.
 - **Loop back:** what people said during check-ins (comments, enquiries, staff questions) comes back into the Empathy Map (Listening).

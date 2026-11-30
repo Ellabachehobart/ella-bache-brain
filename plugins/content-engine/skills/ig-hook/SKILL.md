@@ -13,6 +13,10 @@ allowed-tools:
 
 > Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`.
 
+## Step 0: the method gate (before anything else, every time)
+
+Hooks and first lines are written **from Card B** of an approved campaign, for a piece whose record passes the method check (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Sections 2 and 4, `${CLAUDE_PLUGIN_ROOT}/skills/content/references/piece-record.md`, `scripts/check_method.py`). Card B's Callout, Main Promise and Hook say *what* the opening must say; this skill decides *how* it works on this platform and scores it. Use Card A's Vocabulary and Burning Questions word for word where they fit. No approved campaign or no Card B: stop and say so; offer to build them. Never write hooks from a blank page or from an old caption.
+
 ## Before you start
 
 1. Read `references/ella-bache-hobart.md` (brand voice, services, team, claims and disclosure rules, Australian calendar, approval rules).
@@ -20,7 +24,7 @@ allowed-tools:
 3. Load the `ella-bache-brand-voice` skill (Skill tool) and apply it: it is the salon's brand voice. Section 3 of `ella-bache-hobart.md` adds the social-media rules that sit on top of it (no emoji, no exclamation marks).
 4. Never invent prices, stock, product features, results or reviews: write `[TO CONFIRM]`.
 5. Australian English, DD/MM/YYYY dates, Hobart times, southern-hemisphere seasons, no em dashes.
-6. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`. If Card B (`fibs-headline-writing`) has been run for this topic, its Callout, Main Promise and Hook say *what* the opening must say; this skill decides *how* it works on this platform and scores it. Use Card A's Vocabulary and Burning Questions word for word where they fit.
+6. **Content method:** Step 0 above. It runs before this list.
 
 
 # IG Hook Generator -- First 3 Seconds That Stop the Scroll

@@ -13,6 +13,7 @@ Usage:
   echo "post text" | python3 score_facebook.py - [--link-post]
 """
 import argparse
+import method_gate
 import json
 import re
 import sys
@@ -213,7 +214,9 @@ def main():
     ap.add_argument("target", help="Text file with the post, or - for stdin")
     ap.add_argument("--link-post", action="store_true", help="The post is a link post (a link is expected)")
     ap.add_argument("--format", choices=["json", "text"], default="text")
+    method_gate.add_arguments(ap)
     a = ap.parse_args()
+    method_gate.enforce(a, "FG0")
     text = sys.stdin.read() if a.target == "-" else open(a.target, encoding="utf-8").read()
     r = check(text, a.link_post)
     if a.format == "json":

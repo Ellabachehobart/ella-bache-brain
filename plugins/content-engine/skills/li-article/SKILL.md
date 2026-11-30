@@ -10,6 +10,16 @@ allowed-tools:
 
 > Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`. Scripts live in `${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/`.
 
+## Step 0: the method gate (before anything else, every time)
+
+This skill writes channel wording, so it is step 10 of the content method (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`). It never starts from a blank page or an old draft.
+
+1. **Routing.** Answer the three questions in content-method.md Section 2: is it operational; which approved campaign is it part of; what audience job does it do. No approved campaign: stop, say so, and offer to build the campaign (brief, lens, Card A, objections, Cards B to D, content map) for Rory's yes. Any offer is Conversion.
+2. **Piece record.** Fill `${CLAUDE_PLUGIN_ROOT}/skills/content/references/piece-record.md` from the campaign, its cards and its content map. An existing draft, pasted caption or head-office post goes into Card A as research; `starting_text` is always `none`.
+3. **Method check.** Run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/check_method.py <record>`. BLOCKED means stop and fix the record or the campaign. Write nothing until it says PASS.
+4. **Write from the cards.** Card B says what the opening must say (this skill makes it work on the platform); Card A gives the clients' own words and questions; Card C gives the story, only from a real narrator who agreed; Card D gives the close for Conversion pieces. Answer every objection in `objections_answered`.
+5. **Score with the record.** The scoring script takes `--record <record>`; it refuses without a passing check (gate 0). Deliver the record with the draft, and tick Method ready on the piece in Notion **Pieces**.
+
 ## Before you start
 
 1. Read `references/ella-bache-hobart.md`.
@@ -19,7 +29,7 @@ allowed-tools:
 5. Australian English, DD/MM/YYYY, no em dashes, no emoji.
 6. Draft only: nothing is posted or scheduled without Rory's approval. Posts as Rory or Katie are theirs to send.
 7. Read `references/li-format-specs.md` Section 6, `references/li-content-rules.md`, `references/li-ranking.md` Section 3, `references/li-account-baseline.md` Section 3.
-8. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` (where this skill sits, how much of the method the piece needs). If a content brief (backward design quick mode), a Card A research sheet or a Card C story already exists for this topic, use it and don't redo the research. Section 2 of that file says how much of the method this piece needs (a single post is quick mode; a Reel or video adds Card A and Card C's 7-beat spine; Card D only for sales pieces). This skill's own rules, gates and score still decide the finished piece.
+8. **Content method:** Step 0 above (routing, piece record, method check). It runs before this list.
 
 
 # LI Article
@@ -40,7 +50,7 @@ Title (specific), the reader, the real experience it's built on, 3 to 5 sections
 
 ## Phase 4: Share post
 
-A short `li-post` to share the article: the first line, why it's worth reading, the link. Run `score_linkedin.py` on both the share post and the article text.
+A short `li-post` to share the article: the first line, why it's worth reading, the link. Run `score_linkedin.py --record <piece-record>` on both the share post and the article text.
 
 ## Phase 5: Deliver
 

@@ -30,7 +30,7 @@ If the account has fewer than 6 videos, run the audit as a **setup audit**: scor
 - Followers gained and lost (TKEV16, TKEV17).
 
 ## TT-A6 Compliance (weight 10%)
-- Run `score_tiktok.py` on every caption; list every BLOCK and HIGH item with the video date.
+- Run `score_tiktok.py` with `--audit` on every caption; list every BLOCK and HIGH item with the video date.
 - Disclosure setting on promotions (ask Rory; Metricool doesn't show it).
 - Filming rules [T5], microneedling [T3], creator posts in prohibited categories [T7].
 - Any boosts or ads (ask), against `tt-partners-and-promotions.md` Section 3.

@@ -39,6 +39,7 @@ Optional dependencies (graceful degradation):
 """
 
 import argparse
+import method_gate
 import json
 import re
 import sys
@@ -1206,11 +1207,13 @@ Examples:
     parser.add_argument("--category",
                         choices=["hook", "content", "caption", "format", "algorithm"],
                         help="Show detailed breakdown for a single category")
+    method_gate.add_arguments(parser)
     return parser
 
 
 def main(args: argparse.Namespace) -> None:
     """Main entry point."""
+    method_gate.enforce(args, "G0")
     _print_dependency_notice()
 
     target = Path(args.target)

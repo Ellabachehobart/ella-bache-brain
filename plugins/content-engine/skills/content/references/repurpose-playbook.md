@@ -6,7 +6,7 @@ Content can start on any channel. Instagram is the usual starting point, but not
 
 ## The Four Steps (every piece of content)
 
-1. **Core message brief.** Before writing for any channel, write the brief below. Every channel version is built from this brief, not from another channel's caption. This brief is `backward-design-content`'s quick mode for one idea (see `content-method.md`): if a campaign brief already exists, copy its lines in; if a Card A research sheet exists for the topic, take the facts, client words and questions from it.
+1. **Core message brief.** Before writing for any channel, check the idea belongs to an approved campaign (content-method.md Section 2), then write the brief below. Every channel version is built from this brief, not from another channel's caption. This brief is the per-idea summary of an approved campaign's brief and content map (content-method.md Section 3); it never replaces the campaign. Each channel version gets its own piece record and method check.
 2. **Check once.** Run the claims check on the brief with the `skin-care-expert` skill (no promised results, no invented prices or reviews, deep active acne points to a doctor). Channel versions inherit this check, but any new claim added in a version must be checked too.
 3. **Choose the channels.** Use the starting-point scenarios and the "what can feed what" table below. Single channel is a valid answer.
 4. **Write each version natively** using the channel rules, then hand everything to the user as drafts. Nothing is scheduled, sent or published until the user approves that exact version.

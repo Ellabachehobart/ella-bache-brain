@@ -31,7 +31,7 @@ allowed-tools:
 ## Phase 1: Collect
 
 1. Metricool (brand 7970288): the `fb-analyze` Phase 1 field sets for the last 12 months (feed posts, reels, trend, audience, best times).
-2. Save the post texts and run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/score_facebook.py` on each post with text (one file per post); collect gate failures and issues.
+2. Save the post texts and run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/score_facebook.py` with `--audit` on each post with text (one file per post); collect gate failures and issues.
 3. Page checklist (`fb-page-and-conversion.md` Section 2): Metricool can't see Page settings. Ask Rory, in one message, for what you can't check: current action button, whether recommendations are on and the rating, whether an instant reply is on, profanity filter and blocked words, Instagram auto-sharing on or off, cover and profile photos (a screenshot is fine), Meta Business Suite response rate and time. Anything he skips is "not checked".
 4. Note whether any big posts were boosted (ask; Metricool may not show it).
 

@@ -10,6 +10,10 @@ allowed-tools:
 
 > Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`. Scripts live in `${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/`.
 
+## Step 0: replies are operational pieces
+
+Replies to comments, messages and reviews are the **operational path** (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 2): no campaign, but the hub still applies (verified facts, brand voice, claims rules, Rory's approval). For a batch of replies, one piece record with `audience_job: Operational` and `campaign: OPERATIONAL` covers the batch. Each doubt about booking is named with `online-objection-handling` Respond mode and logged back to Card A. A reply that turns into an offer or a promotion is not operational: it needs an approved campaign.
+
 ## Before you start
 
 1. Read `references/tt-community.md` (all), `references/comment-responder.md` (categories and escalation), `references/ella-bache-hobart.md` Sections 3 and 5.
@@ -34,7 +38,7 @@ Use the reply-type table in `tt-community.md` Section 2: question, price, bookin
 - Video replies: for questions several people ask. Give the hook, 3 script beats and the on-screen text, then hand to `tt-video` for a full script and score.
 - Medical and complaints: escalation wording from `comment-responder.md`; tell Rory.
 - Pin suggestion: the one reply most viewers need (price or booking) [T19].
-- Run any reply that mentions a service through `score_tiktok.py` for claims words.
+- Run any reply that mentions a service through `score_tiktok.py --record <operational record>` for claims words.
 
 ## Phase 4: Settings (only if asked or something is going wrong)
 

@@ -10,6 +10,10 @@ allowed-tools:
 
 > Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`. Scripts live in `${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/`.
 
+## Step 0: replies are operational pieces
+
+Replies to comments, messages and reviews are the **operational path** (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 2): no campaign, but the hub still applies (verified facts, brand voice, claims rules, Rory's approval). For a batch of replies, one piece record with `audience_job: Operational` and `campaign: OPERATIONAL` covers the batch. Each doubt about booking is named with `online-objection-handling` Respond mode and logged back to Card A. A reply that turns into an offer or a promotion is not operational: it needs an approved campaign.
+
 ## Before you start
 
 1. Read `references/li-community.md` (all), `references/comment-responder.md` (escalation), `references/ella-bache-hobart.md` Sections 3 and 5.
@@ -28,7 +32,7 @@ Rory pastes comments, messages, or the posts he'd like the Page to comment on.
 - On the salon's posts: by type (`li-community.md` Section 2).
 - On other posts: add a real detail or question; never restate the post [L5]; no pitch; never on competitors' posts (`li-community.md` Section 3).
 - Messages: next step and tell Rory (Section 4).
-- Each draft written for that comment; no repeated templates [L2, L5]. Check any service mention with `score_linkedin.py`.
+- Each draft written for that comment; no repeated templates [L2, L5]. Check any service mention with `score_linkedin.py --record <operational record>`.
 
 ## Phase 3: Deliver
 

@@ -28,7 +28,7 @@ The frameworks and examples come from studying writer and creator Nik Goodner (@
 
 ## How other skills use this lens
 
-**Quick pass (one post, caption or email):** before drafting, answer the six questions in one line each. Then write. It takes a minute and stops content from going generic.
+**Quick pass (one post, caption or email, inside an approved campaign):** before drafting, answer the six questions in one line each and write them into the piece record (`lens_who` to `lens_ship`). They must agree with the campaign's full pass: the audience job must match the content map. The quick pass is never a substitute for the campaign's full pass.
 
 **Full pass (a calendar, series, campaign or season):** run Questions 1-3 once for the whole plan, then Questions 4-6 for each piece. Do the health check in Question 6 on the plan as a whole.
 

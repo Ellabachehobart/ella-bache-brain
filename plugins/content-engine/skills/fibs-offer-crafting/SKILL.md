@@ -21,6 +21,11 @@ The method stays the same when the facts underneath change. Follow the robustnes
 - If a tool or source fails, use its substitute and record that. The card step still happens.
 - Labels: [CHECK] / [OWNER] / [UNVERIFIED] for facts to confirm; ⟦ILLUSTRATIVE⟧ for invented example detail; real snapshot data carries its source and date.
 
+## Where this card's inputs come from (5.0.0)
+
+This card runs at the **campaign** layer (content-method.md Section 1), from the campaign record in Notion **Campaigns**: the brief, the lens full pass, the Card A sheet (Research Library, dated) and the ranked objections. It writes its output back to the campaign record so every piece record can cite it. It reads only the hub and the content spoke's own material, never the Growth System or another spoke's reports.
+Every offer, voucher, package or promotion is a Conversion piece and needs this card, however short the piece is.
+
 ## When to use
 - Someone wants the offer, close, sales page bottom half, pricing section, call to action, P.S., or a filled F.I.B.S. Offer Crafting Formula sheet.
 - After Cards A, B and C. If they don't exist, run them first, or ask for at least: the Avatar, the villain and how we win (Card A Cast File), the Lesson Learned (Card C), the product, its real price, and the business's real policies.

@@ -13,6 +13,16 @@ allowed-tools:
 
 > Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`. Scripts live in `${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/`.
 
+## Step 0: the method gate (before anything else, every time)
+
+This skill writes channel wording, so it is step 10 of the content method (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`). It never starts from a blank page or an old draft.
+
+1. **Routing.** Answer the three questions in content-method.md Section 2: is it operational; which approved campaign is it part of; what audience job does it do. No approved campaign: stop, say so, and offer to build the campaign (brief, lens, Card A, objections, Cards B to D, content map) for Rory's yes. Any offer is Conversion.
+2. **Piece record.** Fill `${CLAUDE_PLUGIN_ROOT}/skills/content/references/piece-record.md` from the campaign, its cards and its content map. An existing draft, pasted caption or head-office post goes into Card A as research; `starting_text` is always `none`.
+3. **Method check.** Run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/check_method.py <record>`. BLOCKED means stop and fix the record or the campaign. Write nothing until it says PASS.
+4. **Write from the cards.** Card B says what the opening must say (this skill makes it work on the platform); Card A gives the clients' own words and questions; Card C gives the story, only from a real narrator who agreed; Card D gives the close for Conversion pieces. Answer every objection in `objections_answered`.
+5. **Score with the record.** The scoring script takes `--record <record>`; it refuses without a passing check (gate 0). Deliver the record with the draft, and tick Method ready on the piece in Notion **Pieces**.
+
 ## Before you start
 
 1. Read `references/ella-bache-hobart.md` (voice, services, team, claims and disclosure rules, calendar, approval rules).
@@ -22,7 +32,7 @@ allowed-tools:
 5. Never invent prices, stock, features, results or reviews: `[TO CONFIRM]`.
 6. Australian English, DD/MM/YYYY, Hobart times, no em dashes, no emoji.
 7. Nothing is scheduled or published without Rory's approval of the exact reel, text, date and time.
-8. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` (where this skill sits, how much of the method the piece needs). If a content brief (backward design quick mode), a Card A research sheet or a Card C story already exists for this topic, use it and don't redo the research. Section 2 of that file says how much of the method this piece needs (a single post is quick mode; a Reel or video adds Card A and Card C's 7-beat spine; Card D only for sales pieces). This skill's own rules, gates and score still decide the finished piece.
+8. **Content method:** Step 0 above (routing, piece record, method check). It runs before this list.
 9. **Design:** once Rory approves the words, the image, slides, cover or document is made with `canva-design` (Ella Bache brand kit, the salon's own photos, this channel's sizes and safe zones). This skill writes the on-image text; `canva-design` never changes it.
 
 # FB Reel: a Facebook-native reel package
@@ -70,7 +80,7 @@ Follow `fb-content-rules.md` Section 2: first line states the point; 40 to 120 w
 
 ## Phase 6: Score
 
-1. Run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/score_facebook.py <text-file>` on the post text (and on the spoken script) and record the result.
+1. Run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/score_facebook.py <text-file> --record <piece-record>` on the post text (and on the spoken script) and record the result.
 2. Score the full Facebook Post Quality Score (`fb-scoring-system.md`). Any gate failure blocks delivery. Under 80: fix the weakest category and re-score.
 
 ## Phase 7: Deliver

@@ -1,5 +1,9 @@
 # Facebook Post Quality Score (0 to 100)
 
+## Gate FG0: the method check (checked first, blocks everything)
+
+A draft is scored only with a piece record that passes `scripts/check_method.py` (`references/piece-record.md`, `content-method.md` Section 4). `score_facebook.py --record <record>` runs the check itself and stops with FG0 BLOCKED if it fails or no record is given. Published posts reviewed in an audit are scored with `--audit`; those scores are labelled AUDIT ONLY and never used to deliver a draft.
+
 The Facebook equivalent of `scoring-system.md`. Every Facebook deliverable (post, reel, story set, event) is scored before delivery. The categories follow what Meta publishes about Facebook ranking (`fb-ranking.md`), not Instagram's save-and-send model. Source codes refer to `fb-sources.md`.
 
 The script `scripts/score_facebook.py` checks the parts that can be checked mechanically (bait wording, clickbait, hashtags, links, capitals, emoji, em dashes, claims words, Instagram leftovers, length). Everything else is scored by judgement against this rubric. Use both.

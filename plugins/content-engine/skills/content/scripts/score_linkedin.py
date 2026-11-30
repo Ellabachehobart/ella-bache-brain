@@ -14,6 +14,7 @@ Usage:
   echo "post text" | python3 score_linkedin.py -
 """
 import argparse
+import method_gate
 import json
 import re
 import sys
@@ -227,7 +228,9 @@ def main():
     ap.add_argument("--with-image", action="store_true", help="The post includes an image or video")
     ap.add_argument("--document", action="store_true", help="Document post (short text is fine)")
     ap.add_argument("--format", choices=["json", "text"], default="text")
+    method_gate.add_arguments(ap)
     a = ap.parse_args()
+    method_gate.enforce(a, "LG0")
     text = sys.stdin.read() if a.target == "-" else open(a.target, encoding="utf-8").read()
     r = check(text, a.with_image, a.document)
     if a.format == "json":

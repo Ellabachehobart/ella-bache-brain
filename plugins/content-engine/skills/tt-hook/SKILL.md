@@ -9,12 +9,16 @@ allowed-tools:
 
 > Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`. Scripts live in `${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/`.
 
+## Step 0: the method gate (before anything else, every time)
+
+Hooks and first lines are written **from Card B** of an approved campaign, for a piece whose record passes the method check (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Sections 2 and 4, `${CLAUDE_PLUGIN_ROOT}/skills/content/references/piece-record.md`, `scripts/check_method.py`). Card B's Callout, Main Promise and Hook say *what* the opening must say; this skill decides *how* it works on this platform and scores it. Use Card A's Vocabulary and Burning Questions word for word where they fit. No approved campaign or no Card B: stop and say so; offer to build them. Never write hooks from a blank page or from an old caption.
+
 ## Before you start
 
 1. Read `references/tt-ranking.md` Sections 1 to 4, `references/tt-content-rules.md` Sections 2 to 4, 6 and 9, and the Hook category in `references/tt-scoring-system.md`.
 2. Load `skin-care-expert` for any skin fact in a hook.
 3. Australian English, no em dashes, no emoji.
-4. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`. If Card B (`fibs-headline-writing`) has been run for this topic, its Callout, Main Promise and Hook say *what* the opening must say; this skill decides *how* it works on this platform and scores it. Use Card A's Vocabulary and Burning Questions word for word where they fit.
+4. **Content method:** Step 0 above. It runs before this list.
 5. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
 
 # TT Hook: the first 2 seconds
