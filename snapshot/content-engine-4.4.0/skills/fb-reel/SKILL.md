@@ -1,0 +1,91 @@
+---
+name: fb-reel
+description: "Complete Facebook Reel production for Ella Baché Hobart's Facebook Page: hook variants, timed script, Facebook post text (no Instagram leftovers), cover, route check (Metricool 3 to 90 s, 9:16, or longer posted in the app), and the Facebook Post Quality Score. Built on Meta's published Reels ranking (watch time, completion, originality). Use for \"Facebook reel\", \"FB video\", \"video for Facebook\"."
+allowed-tools:
+- Read
+- Write
+- Edit
+- Bash
+- Grep
+- Glob
+- Skill
+---
+
+> Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`. Scripts live in `${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/`.
+
+## Before you start
+
+1. Read `references/ella-bache-hobart.md` (voice, services, team, claims and disclosure rules, calendar, approval rules).
+2. Read `references/fb-ranking.md` Sections 4 and 6, `references/fb-format-specs.md` Sections 1, 2 and 7, `references/fb-content-rules.md`, `references/fb-scoring-system.md`.
+3. Load the `skin-care-expert` skill for every skin, ingredient, product or treatment fact.
+4. Load the `ella-bache-brand-voice` skill (Skill tool) and apply it: it is the salon's brand voice. Section 3 of `ella-bache-hobart.md` adds the social-media rules that sit on top of it (no emoji, no exclamation marks).
+5. Never invent prices, stock, features, results or reviews: `[TO CONFIRM]`.
+6. Australian English, DD/MM/YYYY, Hobart times, no em dashes, no emoji.
+7. Nothing is scheduled or published without Rory's approval of the exact reel, text, date and time.
+8. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` (where this skill sits, how much of the method the piece needs). If a content brief (backward design quick mode), a Card A research sheet or a Card C story already exists for this topic, use it and don't redo the research. Section 2 of that file says how much of the method this piece needs (a single post is quick mode; a Reel or video adds Card A and Card C's 7-beat spine; Card D only for sales pieces). This skill's own rules, gates and score still decide the finished piece.
+9. **Design:** once Rory approves the words, the image, slides, cover or document is made with `canva-design` (Ella Bache brand kit, the salon's own photos, this channel's sizes and safe zones). This skill writes the on-image text; `canva-design` never changes it.
+
+# FB Reel: a Facebook-native reel package
+
+## Phase 1: Source and route
+
+1. **New reel or an existing Instagram reel?** If the salon already made it for Instagram, keep the video (the salon's own content can go on any of its profiles [S12]) and do Phases 4 to 7 only. If it's head-office or someone else's video, stop: re-uploading content the salon wasn't involved in creating is deprioritised [S13]. Plan a salon-filmed version instead.
+2. **Route:** through Metricool (scheduled) = 9:16, 1080 x 1920, 3 to 90 seconds [S14]. Longer than 90 seconds = posted by hand in the Facebook app [S15]. Default target 15 to 60 seconds.
+3. **Goal and length** [S10]:
+
+| Goal | Length |
+|---|---|
+| Reach people who don't follow the Page (myth-bust, one tip) | 10 to 30 s |
+| Engage followers (client story, treatment walk-through, meet the therapist) | 30 to 90 s |
+| Long explainer (rare) | Over 90 s, app only |
+
+4. If the topic is vague, ask Rory one question.
+
+## Phase 2: Hooks
+
+Use `fb-hook` rules. Generate 3 variants (spoken line, on-screen text, first frame). Facebook-specific: the hook must state the point, not withhold it (clickbait [S7]); no "Like if...", "Comment YES", "Tag a friend" in speech or on screen (engagement bait in video audio is demoted [S30]).
+
+## Phase 3: Script
+
+| Segment | Time (30 s reel) | Purpose |
+|---|---|---|
+| Hook | 0 to 3 s | The point and who it's for |
+| Why it matters | 3 to 10 s | The problem the viewer recognises |
+| The useful part | 10 to 24 s | Specific steps, checked with `skin-care-expert` |
+| Payoff and action | 24 to 30 s | One takeaway; "Call (03) 6234 2379" or "Message us" |
+
+Rules: one person speaking to camera (a therapist who has agreed); short spoken sentences; mark on-screen text separately; no filler opener; no title card in the first 3 seconds; text inside X 70 to 1010, Y 150 to 1570 (`fb-format-specs.md` Section 2). Watch-time and completion by others are named Reels predictions [S3]: cut anything that doesn't earn its seconds.
+
+## Phase 4: Facebook post text
+
+Follow `fb-content-rules.md` Section 2: first line states the point; 40 to 120 words; one bait-free CTA; phone number if booking is the goal; 0 to 3 hashtags; no link; no emoji; no "link in bio" or Instagram keyword CTA. If adapting an Instagram reel, rewrite the text, don't paste the caption.
+
+## Phase 5: Cover and production notes
+
+- Cover: a clear frame of the therapist or result with 3 to 5 words, chosen at upload [S15].
+- Export: MP4, H.264, 1080 x 1920, fixed frame rate, AAC 48 kHz [S14]. No watermarks from other apps [S12].
+- Music: licensed audio only; a copyright match can restrict the reel [S14].
+- Location: tag 7 Criterion Street, Hobart [S14].
+- Consent: every client and therapist shown has agreed; before-and-after needs written consent and head-office approval.
+
+## Phase 6: Score
+
+1. Run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/score_facebook.py <text-file>` on the post text (and on the spoken script) and record the result.
+2. Score the full Facebook Post Quality Score (`fb-scoring-system.md`). Any gate failure blocks delivery. Under 80: fix the weakest category and re-score.
+
+## Phase 7: Deliver
+
+```
+## Facebook Reel: [topic]
+Route: [Metricool, 3 to 90 s | Facebook app, long]   Length: [s]   Goal: [reach | engage]
+Source: [new salon footage | salon's Instagram reel of DD/MM/YYYY]
+
+### Hooks (3)
+### Script (timed: spoken, on-screen, visual)
+### Facebook post text
+### Cover
+### Production notes
+### Facebook Post Quality Score (with script check)
+### Suggested time: [from fb-account-baseline.md Section 7]
+Approval: draft only. Nothing is scheduled until Rory approves; then it goes to Metricool for review.
+```

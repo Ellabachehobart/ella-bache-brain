@@ -1,0 +1,67 @@
+---
+name: fb-story
+description: "Plan Facebook Page Stories for Ella Baché Hobart: 3 to 5 cards, on-screen text, stickers, music, and a reason to reply by Messenger, built on Meta's Facebook Stories ranking (exits, skips, replies). Page stories are public for 24 hours. Use for \"Facebook story\", \"FB story\", \"Page story\"."
+allowed-tools:
+- Read
+- Write
+- Skill
+---
+
+> Reference files named `references/*.md` live in the main content skill: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/`.
+
+## Before you start
+
+1. Read `references/ella-bache-hobart.md`, `references/fb-ranking.md` Section 5, `references/fb-format-specs.md` Section 3.
+2. Load the `skin-care-expert` skill for any skin fact.
+3. Australian English, no em dashes, no emoji, no promises; consent for anyone shown.
+4. **Content method:** read `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` (where this skill sits, how much of the method the piece needs). If a content brief (backward design quick mode), a Card A research sheet or a Card C story already exists for this topic, use it and don't redo the research. Section 2 of that file says how much of the method this piece needs (a single post is quick mode; a Reel or video adds Card A and Card C's 7-beat spine; Card D only for sales pieces). This skill's own rules, gates and score still decide the finished piece.
+5. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
+6. **Design:** once Rory approves the words, the image, slides, cover or document is made with `canva-design` (Ella Bache brand kit, the salon's own photos, this channel's sizes and safe zones). This skill writes the on-image text; `canva-design` never changes it.
+
+# FB Story: Page stories
+
+## Facts that shape every Facebook story
+
+- Page stories are public, last 24 hours, show at the top of followers' Feeds; you can't hide them from particular people [S17].
+- Ranking predicts how many cards people watch, whether they exit ("X") or skip, whether they react, and whether they reply by Messenger; past messaging with the Page raises the chance of a reply [S4].
+- Stickers and music are available [S17]. Insights stay in Meta Business Suite for 28 days [S17].
+- Size 9:16, 1080 x 1920; video under 60 seconds per card [S14].
+
+## Phase 1: Type
+
+| Type | Use |
+|---|---|
+| Behind the scenes | Treatment room set-up, a product being used, the team |
+| Skin tip in 3 cards | Problem, step, invite to message |
+| Booking gap | "Two spots left Thursday afternoon" (only if true) |
+| Question | "What's your skin question this week? Reply and we'll answer." |
+| Event reminder | Countdown to a Facebook event (link to the event) |
+| Share of a Page post | Put today's post in the story to give it a second look |
+
+## Phase 2: Cards
+
+- 3 to 5 cards. Card 1 says what this is. Last card asks for one thing (reply, call, RSVP).
+- Short on-screen text inside the safe zone (X 70 to 1010, Y 150 to 1570).
+- One idea per card. Fast to read.
+- Reply prompts ask for a real question or experience, never a set word.
+
+## Phase 3: Check
+
+- [ ] Every fact checked; no promises
+- [ ] Consent for anyone shown or named
+- [ ] No emoji, no em dashes
+- [ ] Booking details correct (phone, which online category)
+- [ ] 3 to 5 cards; nothing important near the edges
+
+## Phase 4: Deliver
+
+```
+## Facebook story: [topic, DD/MM/YYYY]
+Type: [...]   Cards: [n]   Reply prompt: [...]
+Card 1: on-screen "[...]" | visual [...] | sticker [...]
+Card 2: ...
+Music: [licensed track or none]
+Approval: draft only.
+```
+
+If Rory cross-shares stories between Instagram and Facebook through Accounts Centre (this research confirmed the setting for feed posts [S27], not for stories), check the story has no Instagram-only stickers or wording first.
