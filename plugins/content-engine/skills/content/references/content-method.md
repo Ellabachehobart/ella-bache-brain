@@ -17,12 +17,14 @@ Notion home: page **Content (spoke)** in the Ella Baché Brain (`method-settings
 
 ## 1. The order (never skipped, never reordered)
 
+**A campaign can be one post.** "Campaign" means the thinking behind the words (who it's for, what we'll say, which objections it answers), not the size. A one-post campaign is normal and fine: its brief is short, its content map has one line, and Rory gives **one yes on the campaign and the exact words together**. A campaign with two or more pieces gets the yes on the campaign first, then on each piece's words.
+
 Content runs in three layers. A layer can only use what the layer above it has. **No channel wording is written until its piece record passes the method check (Section 4).**
 
 | Layer | Step | What happens | Owner skill | Output |
 |---|---|---|---|---|
 | Foundations (once a quarter) | F | Content statement, the audiences content speaks to, narrators and chords, the ten objections, the research library | Notion page "Content strategy (foundations)"; `method-settings-ella-bache.md` Sections 6 and 9; `fibs-offer-research` | Confirmed foundations (Rory's yes) |
-| Campaign (per offer, season or series) | 1. Plan | Outcome, the audience, four-R baselines, the situation, the weakest R | `backward-design-content` (full brief) | Campaign brief |
+| Campaign (one post or many) | 1. Plan | Outcome, the audience, four-R baselines, the situation, the weakest R | `backward-design-content` (full brief) | Campaign brief |
 | | 2. Shape | Narrator and which side of them, arc, shape, audience job per piece, ship and burnout check | `content-storytelling-character-arc` (full pass) | Lens brief |
 | | 3. Research | Client fears, dreams, own words, burning questions, reviews, competitors, cast, empathy map, objection tags | `fibs-offer-research` (Card A), reusing the Research Library sheet if it is under 90 days old and for the same audience | Card A sheet |
 | | 4. Objections | Rank the ten objections for this campaign; decide who can fix each (copy, site-wide, business lever, visibility) | `online-objection-handling` | Ranked list and placement |
@@ -42,7 +44,7 @@ Content runs in three layers. A layer can only use what the layer above it has. 
 ## 2. Routing: three questions, asked in this order before any channel skill opens
 
 1. **Is it operational?** Opening hours, closures, a comment, message or review reply, a booking message. If yes: the operational path (below). Nothing else counts as operational.
-2. **Which campaign is it part of?** Approved: go to the piece layer. Drafted but not approved: finish it and ask for Approval 1. None: build the campaign first. The ongoing series (skin education, client questions, meet the therapist, client stories, Skin Journal) are campaigns too, each with a brief refreshed each quarter, so a single post always has a home.
+2. **Which campaign is it part of?** Approved: go to the piece layer. Drafted but not approved: finish it and ask for Approval 1. None: build the campaign first; if it's a single post, that is a one-post campaign, and the campaign and the words go to Rory together. The ongoing series (skin education, client questions, meet the therapist, client stories, Skin Journal) are campaigns too, each with a brief refreshed each quarter, so a single post always has a home.
 3. **What job does the piece do?** The job decides the cards, never the length of the piece:
 
 | Audience job | Typical pieces | Cards | Usually must answer |

@@ -1,5 +1,6 @@
 piece: Gift voucher post 1, Instagram
 campaign: Christmas gift vouchers 2026
+campaign_pieces: 3
 campaign_approved_on: 01/12/2026
 campaign_link: https://www.notion.so/example
 audience: lapsed clients (Growth System client path stage 4)

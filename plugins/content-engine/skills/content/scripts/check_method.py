@@ -18,7 +18,7 @@ import sys
 from datetime import date, datetime
 
 REQUIRED = [
-    "piece", "campaign", "campaign_approved_on", "campaign_link", "audience",
+    "piece", "campaign", "campaign_pieces", "campaign_approved_on", "campaign_link", "audience",
     "audience_job", "narrator", "channels", "card_a", "card_a_researched_on",
     "objections_answered", "card_b", "card_c", "card_d", "lens_who",
     "lens_world", "lens_arc", "lens_shape", "lens_job", "lens_ship",
@@ -26,7 +26,7 @@ REQUIRED = [
 ]
 JOBS = {"discovery", "branding", "conversion", "obsession", "operational"}
 MAY_BE_MISSING = {"card_c", "baseline", "narrator"}
-OPERATIONAL_NA = {"campaign_approved_on", "campaign_link", "card_a",
+OPERATIONAL_NA = {"campaign_pieces", "campaign_approved_on", "campaign_link", "card_a",
                   "card_a_researched_on", "card_b", "map_job", "map_objections"}
 CARD_A_MAX_DAYS = 90
 MISSING_MARKERS = ("not found", "[to confirm]", "to confirm")
@@ -101,9 +101,12 @@ def check_record(text, today=None):
     if f["starting_text"].strip().lower() != "none":
         problems.append("starting_text: must be 'none'. An old draft or pasted idea goes into Card A as research, never in as the starting text")
 
+    one_post = numbers(f["campaign_pieces"]) == {1} and "with the words" in f["campaign_approved_on"].lower()
     if not operational:
         approved = parse_date(f["campaign_approved_on"])
-        if not approved:
+        if one_post:
+            pass  # one-post campaign: Rory approves the campaign and the words together
+        elif not approved:
             problems.append("campaign_approved_on: no DD/MM/YYYY date: the campaign needs Rory's approval before any piece is written")
         elif approved > today:
             problems.append("campaign_approved_on: date is in the future")

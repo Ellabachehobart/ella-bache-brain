@@ -1,5 +1,6 @@
 piece: Christmas closing hours
 campaign: OPERATIONAL
+campaign_pieces: n/a (operational)
 campaign_approved_on: n/a (operational)
 campaign_link: n/a (operational)
 audience: all clients
