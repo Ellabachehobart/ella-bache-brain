@@ -17,7 +17,13 @@ Notion home: page **Content (spoke)** in the Ella Baché Brain (`method-settings
 
 ## 1. The order (never skipped, never reordered)
 
-**A campaign can be one post.** "Campaign" means the thinking behind the words (who it's for, what we'll say, which objections it answers), not the size. A one-post campaign is normal and fine: its brief is short, its content map has one line, and Rory gives **one yes on the campaign and the exact words together**. A campaign with two or more pieces gets the yes on the campaign first, then on each piece's words.
+**A campaign can be one post.** "Campaign" means the thinking behind the words (who it's for, what we'll say, which objections it answers), not the size. A one-post campaign is normal and fine: its brief is short and its content map has one line. **Every campaign, one post or many, gets two approvals, one after the other: the plan first, then the words.** There is no single combined tick.
+
+- **The plan (Approval 1)** is the campaign page: brief, lens, Cards A to D, objections and map, plus *suggested* words and a rough image layout (wireframe), both labelled SKETCH. A "Notes and answers" box sits at the top. Anything not confirmed in the salon facts is marked [TO CONFIRM], never stated as fact in the sketch. The brief shows only the plan tick until the plan is approved.
+- **Before any final words**, re-read the whole plan: every comment (open and resolved), the Notes and answers box and any edits. Reply to each comment, update the plan, then resolve it.
+- **The words (Approval 2)** go on the piece page, written from the approved plan, for the approver's yes or changes.
+
+In plans, pieces, briefs and new skill text, say "the approver", "the owner" or "the team", not a person's name.
 
 Content runs in three layers. A layer can only use what the layer above it has. **No channel wording is written until its piece record passes the method check (Section 4).**
 
@@ -30,10 +36,11 @@ Content runs in three layers. A layer can only use what the layer above it has. 
 | | 4. Objections | Rank the ten objections for this campaign; decide who can fix each (copy, site-wide, business lever, visibility) | `online-objection-handling` | Ranked list and placement |
 | | 5. Message | Headline and promise options (Card B), true story (Card C, only with a real narrator who agrees), close (Card D, for every Conversion piece) | `fibs-headline-writing`, `fibs-story-telling`, `fibs-offer-crafting` | Cards B to D |
 | | 6. Map | Every piece: channel, audience job, objections it answers, date | `backward-design-content` Step 4 | Content map |
-| | **Approval 1** | **Rory's yes on the campaign: who it's for, what we'll say, the map** | Campaigns database, Status Approved, Approved on | Approved campaign |
+| | **Approval 1** | **The approver's yes on the plan: who it's for, what we'll say, the map, the SKETCH words and wireframe** | Campaigns database, Status Approved, Approved on | Approved campaign |
 | Piece (per post, email, page) | 7. Record | A piece record inherited from the campaign (Section 4) | `references/piece-record.md` | Piece record |
 | | 8. Lens quick pass | Six one-line answers, checked against the campaign | `content-storytelling-character-arc` | Six lines in the record |
 | | 9. Method check | `scripts/check_method.py` on the record. Fails = stop | The script | PASS |
+| | 9a. Re-read | Every plan comment (open and resolved), the Notes and answers box and edits; reply, update the plan, resolve | The channel skill | Plan up to date |
 | | 10. Write | The channel version, written **from the cards**: Card B says what the opening must say, the hook skill makes it work on the platform; Card A's own words; Card D's close for Conversion | The channel skill (`ig-*`, `fb-*`, `tt-*`, `li-*`, `repurpose`) | Draft |
 | | 11. Check | Channel score (gate 0 re-runs the method check), claims, card checklists | Channel scoring file and script | Scored draft |
 | | **Approval 2** | **Rory's yes on the exact words** | Pieces database, Status Approved | Approved words |
@@ -44,7 +51,7 @@ Content runs in three layers. A layer can only use what the layer above it has. 
 ## 2. Routing: three questions, asked in this order before any channel skill opens
 
 1. **Is it operational?** Opening hours, closures, a comment, message or review reply, a booking message. If yes: the operational path (below). Nothing else counts as operational.
-2. **Which campaign is it part of?** Approved: go to the piece layer. Drafted but not approved: finish it and ask for Approval 1. None: build the campaign first; if it's a single post, that is a one-post campaign, and the campaign and the words go to Rory together. The ongoing series (skin education, client questions, meet the therapist, client stories, Skin Journal) are campaigns too, each with a brief refreshed each quarter, so a single post always has a home.
+2. **Which campaign is it part of?** Approved: go to the piece layer. Drafted but not approved: finish it and ask for Approval 1. None: build the campaign first; if it's a single post, that is a one-post campaign, and it still gets the plan approved before any final words (Section 1). The ongoing series (skin education, client questions, meet the therapist, client stories, Skin Journal) are campaigns too, each with a brief refreshed each quarter, so a single post always has a home.
 3. **What job does the piece do?** The job decides the cards, never the length of the piece:
 
 | Audience job | Typical pieces | Cards | Usually must answer |

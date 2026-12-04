@@ -48,6 +48,7 @@ The business is the hub. Each skill set is a spoke around it. The owner uses the
 - **Approval before anything goes live.** Changes to the website, booking system (Shortcuts), prices, listings, profiles, ads, or any message sent or posted need an explicit yes on the exact change. Drafts and analysis don't.
 - **The salon decides.** The salon governs itself: its own decisions, facts and rules come first, and it does not need head office's (Ella Baché Australia's) approval before acting. Don't add head-office approval steps, and don't treat head-office pages or wording as overriding the salon's. Head office's own website, ellabache.com.au, is theirs to change; suggestions there are requests. Where rules are unclear, ask the owner.
 - **Facts from one place.** Business facts come only from `ella-bache-business`. Never restate them from memory. If a fact looks out of date, check the live site and flag it.
+- **Research reads sources in full.** When asked to research, read the full text of each relevant article, not search snippets. If a fetch fails, read it another way (for example the browser). Report how many were read in full, note each URL and date read, and say where sources disagree.
 - **No invented data.** Numbers come from a connected tool (Shortcuts copy, Xero, Metricool, GA4 and Search Console via GenieSeo, Meta Ads) with the date range stated, or are labelled as estimates.
 - **Skin claims are checked.** Anything about what a treatment or product does goes through `skin-care-expert` (section 14 for Australian law) before it is published.
 - **Australian English, AUD,** and the brand voice for anything customer-facing.
@@ -64,6 +65,7 @@ The business is the hub. Each skill set is a spoke around it. The owner uses the
 
 - Never commit straight to `main`. Work on a branch and open a pull request; the owner approves and merges.
 - Sections 1 to 3 are repeated, in short, at the top of `skills/ella-bache-business` for chats without the repo. Change both in the same pull request.
+- **Skill work is thorough, never a light version called done.** Every platform or legal fact comes from the official source, read in full, with the URL and date noted in the skill; where sources disagree or none exists, say so instead of guessing. Before reporting, check every file against its sources and list what is verified, what is uncertain and what is not done yet.
 - One pull request can carry up to five Feedback items. Each change gets a line in `CHANGELOG.md` linking its Feedback item, and the skill's own changelog.
 - After merging, rerun a sample of the affected job to confirm the fix, then set the Feedback item to **Tested**.
 - Skills here are the source of truth. After a merge, the updated skill is re-uploaded to the Claude account so it loads automatically.

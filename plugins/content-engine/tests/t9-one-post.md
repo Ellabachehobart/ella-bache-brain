@@ -1,7 +1,7 @@
 piece: Gift voucher post 1, Instagram
 campaign: Christmas gift vouchers 2026
 campaign_pieces: 1
-campaign_approved_on: with the words (one-post campaign)
+campaign_approved_on: 01/12/2026
 campaign_link: https://www.notion.so/example
 audience: People buying a Christmas gift for a woman in their life who already likes skin care
 audience_job: Conversion
