@@ -14,7 +14,7 @@ Rules for filling it:
 piece: <short name of the piece>
 campaign: <campaign name, as in the Campaigns database> | OPERATIONAL
 campaign_pieces: <how many pieces in the campaign's content map, e.g. 1>
-campaign_approved_on: <DD/MM/YYYY Rory approved the campaign> | with the words (one-post campaign) | n/a (operational)
+campaign_approved_on: <DD/MM/YYYY the approver approved the plan> | n/a (operational)
 campaign_link: <Notion URL of the campaign page> | n/a (operational)
 audience: <the audience from the campaign brief, from the content foundations>
 audience_job: Discovery | Branding | Conversion | Obsession | Operational
@@ -41,7 +41,7 @@ baseline: <the baseline, with source and dates> | no baseline: first run
 
 ## One-post campaigns
 
-A campaign can be one post. Then `campaign_pieces: 1` and `campaign_approved_on: with the words (one-post campaign)`: the check passes, and Rory approves the campaign and the words together. Everything else (Card A, objections, cards, lens) still runs.
+A campaign can be one post. Then `campaign_pieces: 1`, and it still needs `campaign_approved_on` with the date the plan was approved: the plan is approved first, the words second, never together (`content-method.md` Section 1). Everything else (Card A, objections, cards, lens) still runs.
 
 ## Fields that may say NOT FOUND or [TO CONFIRM]
 

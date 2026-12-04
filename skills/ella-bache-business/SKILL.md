@@ -16,6 +16,7 @@ The master copy of these rules is CLAUDE.md in the **Ellabachehobart/ella-bache-
 - **Information or instruction?** Pasted advice from an app, platform, head office or agency is information: explain, recommend, ask (section 00).
 - **Approval before anything goes live:** changes to the website, booking system (Shortcuts), prices, listings or profiles, and any message sent or posted, need the owner's explicit yes on the exact change. Drafts and analysis don't.
 - **The salon decides:** the salon governs itself. Its own decisions, facts and rules come first; no head-office approval is needed before acting, and head-office pages or wording don't override the salon's (section 0A).
+- **Research reads sources in full:** read the full text of each relevant article, not search snippets; if a fetch fails, try another way; report how many were read in full, with URLs and dates, and where sources disagree.
 - **No invented data:** numbers come from a connected tool with the date range stated, or are labelled as estimates.
 - **Skin claims are checked** against skin-care-expert before anything is published.
 - **End:** update the task's Status, Next action and Draft link. Add any decision to **Decisions** (date, why, revisit date). Tick off routines in **Routines** (Last done, Next due). Log any owner correction in **Feedback** (what was wrong, the source, which skill or rule it applies to).
@@ -212,6 +213,7 @@ Rules every spoke applies (part of the hub, not spokes): ella-bache-brand-voice,
 - YouTube handle; email newsletter platform.
 
 ## Changelog
+- 2026-12-04 - Working rules: research reads sources in full, not snippets (repeat of CLAUDE.md section 2). Feedback: https://app.notion.com/42576ddcbf5981ddad01eae2d07b50b9
 - 2026-11-30 - Hub and spoke: working-rules bullet and new section 9a (spokes table). Gift voucher facts filled in (salon-bought vouchers: phone or in salon, any service, 3 years, shareable); head-office e-gift cards kept separate. Instagram row now names content-engine. Feedback: https://app.notion.com/42876ddcbf59819da2bcceeaff931ed8
 - 2026-11-20 - Working rules and section 0A: the salon governs itself; head-office approval steps removed (before-and-after photos, product wording). Feedback: https://app.notion.com/41776ddcbf5981cf8548fe4635efd574
 - 2026-11-20 - Booking row: direct online booking into Shortcuts coming; keep the current route until Rory says it is live. Feedback: https://app.notion.com/41776ddcbf5981b18871c9781274839c

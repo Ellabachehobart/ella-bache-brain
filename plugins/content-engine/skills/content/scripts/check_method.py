@@ -101,13 +101,12 @@ def check_record(text, today=None):
     if f["starting_text"].strip().lower() != "none":
         problems.append("starting_text: must be 'none'. An old draft or pasted idea goes into Card A as research, never in as the starting text")
 
-    one_post = numbers(f["campaign_pieces"]) == {1} and "with the words" in f["campaign_approved_on"].lower()
     if not operational:
         approved = parse_date(f["campaign_approved_on"])
-        if one_post:
-            pass  # one-post campaign: Rory approves the campaign and the words together
+        if "with the words" in f["campaign_approved_on"].lower():
+            problems.append("campaign_approved_on: no combined tick. Even a one-post campaign needs the plan approved (a DD/MM/YYYY date) before the words are written")
         elif not approved:
-            problems.append("campaign_approved_on: no DD/MM/YYYY date: the campaign needs Rory's approval before any piece is written")
+            problems.append("campaign_approved_on: no DD/MM/YYYY date: the plan needs the approver's yes before any piece is written")
         elif approved > today:
             problems.append("campaign_approved_on: date is in the future")
         researched = parse_date(f["card_a_researched_on"])

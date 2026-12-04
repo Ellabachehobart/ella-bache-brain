@@ -1,6 +1,6 @@
 {
   "name": "content-engine",
-  "version": "5.0.0",
+  "version": "5.1.0",
   "description": "Content engine for Ella Baché Hobart. Full skill sets for Instagram (ig-*), Facebook (fb-*), TikTok (tt-*) and LinkedIn (li-*), one content method across every channel, run in order and enforced (campaign first, a piece record and method check before any wording, gate 0 in every score) (backward design, the story lens, F.I.B.S. Cards A to D, objection handling), repurposing between channels, and a Canva design step using the salon's brand kit. Uses the salon's own brand voice skill, skin-care-expert and Australian rules, with live Metricool data. Replaces ig-engine. Based on claude-ig by NicoJunk (MIT).",
   "author": {
     "name": "NicoJunk (adapted for Ella Baché Hobart)"
