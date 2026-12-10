@@ -1,6 +1,6 @@
 # Worked example: Ella Baché Hobart, Our Signature Experience (Card A)
 
-> **Status: first salon run, 28/11/2026. Draft until Rory says yes.** This is the salon's own standard for a finished Card A sheet. It replaces the Icon Footwear example as the one to match (the Icon file stays beside it as an older reference from another business). The facts are real snapshots with dates: re-check them on every run. Items marked [CHECK], ASSUMPTION or NOT FOUND are open until Rory answers. The full run (brief, lens, Cards A to D) is in the Claude doc "Signature Facial: content method run (draft)".
+> **Status: first salon run, 28/11/2026. Draft until the approver says yes.** This is the salon's own standard for a finished Card A sheet. It replaces the Icon Footwear example as the one to match (the Icon file stays beside it as an older reference from another business). The facts are real snapshots with dates: re-check them on every run. Items marked [CHECK], ASSUMPTION or NOT FOUND are open until the approver answers. The full run (brief, lens, Cards A to D) is in the Claude doc "Signature Facial: content method run (draft)".
 
 ## Inputs
 - Offer: Our Signature Experience, 60 min, $135 (ellabachehobart.com.au/facials-hobart, 28/11/2026; the business file flags the price "to re-confirm") [CHECK].
@@ -62,7 +62,7 @@ HIGH $199 White Sage 60 min spa facial and White Sage Welcome (80 min,
      KEPT: an older listing shows Escape Classic at $189
      (threebestrated.com.au); Ella Bache page metadata shows AUD 100
      (network RRP, not shown to visitors). Working figure: $135, the salon's
-     own page. [CHECK] with Rory.
+     own page. [CHECK] with the owner.
 
 AVATAR
 SEX F (FOUND: 82% of Instagram followers, Metricool 26/10/2026)
@@ -118,7 +118,7 @@ GUIDE ("Blacky")  [REAL PERSON: a therapist or Katie, named with permission]
                   Secret: the Signature isn't one fixed recipe; the diagnosis
                   decides exfoliant, mask and massage on the day.
                   Trust: Tasmanian-born team; 976 My Local Salon reviews; Observ.
-                  Chord: [TO CONFIRM with Rory]
+                  Chord: [TO CONFIRM with the owner]
 LOVE INTEREST     her own skin, understood for the first time (only if true)
 ```
 
@@ -164,6 +164,6 @@ Google reviews; Shortcuts Signature booking counts; therapists' in-person answer
 - Red Balloon product pages give product-level reviews of network treatments (other salons): good for Likes and Dislikes, labelled as "other salons".
 - OpenSEO needs a project and credits before it can pull Google reviews; ask first.
 - Escape's first-time facial landing page would not open from here; its main site did.
-- My Local Salon's public page shows only 6 reviews; the rest need Rory or Shortcuts.
+- My Local Salon's public page shows only 6 reviews; the rest need the owner or Shortcuts.
 
 **Handoff:** Ready for Card B.

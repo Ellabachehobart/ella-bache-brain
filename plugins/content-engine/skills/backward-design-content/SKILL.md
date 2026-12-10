@@ -28,9 +28,11 @@ Source: Purna Virji, "Create High-Impact Content Using Backward Design", Moz Whi
 ## How to behave while using it
 - The output is a brief built by this process. Don't drift into solving the product's problems or quizzing the owner about one product beyond what the brief needs.
 - **No content until outcomes, audience actions and baselines are in place.** If something only the owner knows is missing, ask.
+- **All four Rs at the brief, no single "weakest R" (5.2.0).** Every R gets a measure, an expected band, notes and a fix chosen in advance; success is defined before anything is made. Fields, options, bands and the baseline ladder: `references/four-r-brief.md`.
 - **No quick mode (5.0.0).** Every piece belongs to a campaign with a full brief; the ongoing series (skin education, client questions, meet the therapist, client stories, Skin Journal) are campaigns with a brief refreshed each quarter. A single piece takes its home, path, main R, measure and baseline from its campaign's content map into its piece record (`content/references/piece-record.md`). Operational notices (hours, closures, replies) don't need a brief.
-- **Content is a spoke.** The brief reads only the hub (`ella-bache-business`, Rory's Decisions) and the content spoke's own material. Don't take growth-system stages, levers or reviews, SEO reports or ad results in as inputs; if Rory has decided a priority because of them, cite the Decisions entry.
-- **The content map is the contract.** Step 4's map gives every piece its channel, audience job (Discovery, Branding, Conversion, Obsession) and the objections it must answer. Every offer is Conversion. The campaign goes to Rory for Approval 1 (Notion **Campaigns**, Status Approved, Approved on) before any piece is written.
+- **Content is a spoke.** The brief reads only the hub (`ella-bache-business`, the owner's Decisions) and the content spoke's own material. Don't take growth-system stages, levers or reviews, SEO reports or ad results in as inputs; if the owner has decided a priority because of them, cite the Decisions entry.
+- **Stage 1 keeps every option (5.1.0).** In the campaign's research and brainstorm stage, the brief keeps every outcome or angle worth testing (`BR1` …) and Step 4 is an **idea map**: every possible piece, in any channel or format (post, Reel, TikTok, carousel, article, PR, blog, email, images, video), each coded `I1` … with its audience job (Discovery, Branding, Conversion, Obsession) and the objections it could answer. Every offer is Conversion. Problems are FLAGS beside the idea, not cuts. Rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/brainstorm-and-handover.md`.
+- **The approved cluster list is the contract.** The handover goes to the approver for Approval 1 (Notion **Campaigns**, Status Approved, Approved on); then `content-cluster-board` groups the options, and the approver's yes on the cluster list (Approval 1b) makes it the campaign's content map: every piece made in production takes its channel, audience job and objections from it.
 - Every figure has its source and date range stated, or is labelled as an estimate, default or target. If two sources disagree, show both and ask.
 - If a tool, page or file can't be opened, say so and stop. Never say a tool or data source isn't available without checking first.
 
@@ -77,7 +79,7 @@ Rules:
 2. **Define the product set.** List every product that counts as the subject (search the product system by name and check spelling variants). Mark each include or exclude with a reason (for example, an item that shares the range name but is a different category, or an accessory sold alongside it). Ask the owner to confirm the list. All figures use the confirmed list.
 3. **Check what data exists.** For each R and path, list the tool that supplies it and how far its history goes back. Where there is no history or no tool, write "no baseline: first run" rather than skipping it.
 4. **Pull complete reports.** Make sure no rows are cut off (set the row limit above the number of groups returned). If a report can't be pulled in full, label totals "at least".
-5. **Baseline each R on each path** for the same period last year and the most recent comparable period:
+5. **Baseline each R on each path (5.2.0: two layers and a ladder).** At the brief, baseline **Response and Results** (salon-level counts). **Reach and Reaction** get a band only; their numbers are set per channel when the content map chooses channels. For every baseline take the first rung of the ladder that exists (same thing before, nearest match, salon or channel usual, first run) and record which rung. Full rules: `references/four-r-brief.md` Sections 2 and 3. Where history exists, use the same period last year and the most recent comparable period:
    - Reach: visits, page-level search impressions, social reach, local listing views.
    - Reaction: engagement on comparable content and pages.
    - Response: add-to-carts, clicks, local listing actions.
@@ -88,7 +90,16 @@ Rules:
 9. **Check the data itself.** Are online orders recorded as online? How many cancelled or returned orders, and does that count cover only this subject or the whole business? Are dates aligned across sources?
 
 ## Step 1. Read the situation through the four Rs
-For each path, decide which situation it is in, then find the **weakest R**. The situation decides where the effort goes and how targets are set. One subject can be in different situations on each path.
+For each path, decide which situation it is in, then record **every R**, not just one (5.2.0). The situation decides where the effort goes and how targets are set. One subject can be in different situations on each path.
+
+For each of Reach, Reaction, Response and Results, record from the drop-down lists in `references/four-r-brief.md` (the same fields as the Notion Campaigns page):
+- **Measure:** how it will be measured.
+- **Baseline and its kind** (Response and Results now; Reach and Reaction per channel later).
+- **Expected band:** First run / Below / About / Above our usual / Our best yet, with the reason in **Notes**.
+- **If weak:** the fix chosen now, so a weak result has a ready answer.
+- For Results, **Traced by:** how bookings or sales will be linked to the campaign. "Not set yet" blocks Approval 1.
+
+Use the table below to inform each R's notes and band.
 
 | Situation | What it looks like | Four-R questions to answer | Target approach | Content focus |
 |---|---|---|---|---|
@@ -98,12 +109,12 @@ For each path, decide which situation it is in, then find the **weakest R**. The
 | **High or mature base** | Already strong, near what stock or demand allows | Reach: saturated? New people or the same ones (new vs returning, local vs wider, brand-search share)? Reaction: is the message going stale? Response: room in average order value, add-ons, repeat purchase? Results: is growth coming from discounts? Will stock run out before demand? Would these sales have happened anyway? | Defaults, plus measures for margin, full-price sell-through, new-customer share and repeat rate. Compare featured with similar unfeatured products. | Fresh angles and new audiences; protect full price; add-ons and repeat; stock to meet demand on both paths |
 | **Declining** | Falling compared with last year | Like-for-like first: did continuing products fall, or did the range change? Which R dropped first? Reach (rankings, social reach, local views)? Reaction? Response (conversion, stock, variants)? Results only (price, discounting, product)? Use store-wide measures to check whether fewer people are coming or the same people aren't buying this. | Recover to baseline first, then the default target | Fix the R that dropped first; content only if that R is a content problem |
 
-Work through the Rs in order for each path: a failure at an early R explains failures further down, so the earliest weak R is where effort goes first.
+Work through the Rs in order for each path. Where the evidence already shows an R is weak (a low or declining base), say so in that R's notes and plan ideas for it; but every R is still planned, measured and given a fix.
 
 **Separate content work from work content can't do.** Listing products online, stock and variants, pricing, website changes, shopping feeds and supplier timing are often the real lever. List them as dependencies with an owner and an approval.
 
 ## Step 2. Business outcome and targets
-- One target per path, with dates, only when Rory sets one (Part 2: there are no default targets for the salon). Until then write "baseline, no target set", or use staged milestones for a new or low base.
+- One target per path, with dates, only when the owner sets one (Part 2: there are no default targets for the salon). Until then write "baseline, no target set", or use staged milestones for a new or low base.
 - Add the extra measures the situation calls for (milestones for a low base; margin, full-price share, new-customer share and repeat rate for a high base; like-for-like recovery for a decline).
 
 ## Step 3. Audience outcome per path
@@ -124,12 +135,12 @@ Content serving both paths gets two separate CTAs, each with its own tracked lin
 Start from the existing-content list in Step 0. For each new or updated piece, set:
 - **Home** and whether it's evergreen or campaign.
 - **Path** it serves (online, in store, or both with a lead).
-- **Main R** it is there to move, chosen to fix the weakest R from Step 1.
-- **Measure, baseline and target** for that R.
+- **Main R** it leans on most, taken from the Step 1 reading.
+- **Measure, baseline and target** for that R (for Reach and Reaction, set when the channel version is created; see `references/four-r-brief.md` Section 2).
 - **Audience, message and objections** it answers. Ask staff what customers ask.
 - **Products featured:** only products confirmed available on that path.
 
-If no piece of content targets the weakest R, the plan is wrong. Change it.
+Every R with an expected band of "Above our usual", "Our best yet" or "First run" needs at least one idea aimed at it. If one has none, the plan is wrong: add ideas that do (at stage 1, flag the gap and add, don't cut the others).
 
 ## Step 5. Plan by timing
 **Before a season or launch:** content must be live before demand starts. Work back from that date. When the exact products or stock aren't known yet, split the content into two layers:
@@ -158,8 +169,17 @@ Date written:
                         In store: Reach __ | Reaction __ | Response __ | Results __
                         Like-for-like: <continuing products> vs <new / dropped products>
 4. Availability:        <listed online / stock by path / oversold, hidden or draft / one path only>
-5. Situation:           Online: <new/low | gap | growing | high | declining>, weakest R: __
-                        In store: <...>, weakest R: __
+5. Situation:           Online: <new/low | gap | growing | high | declining>
+                        In store: <...>
+5a. The four Rs:        (one block per R; fields and options: references/four-r-brief.md)
+    Reach     measure __ | expected band __ | notes __ | if weak __
+              (baseline and target per channel, set in Channel versions)
+    Reaction  measure __ | expected band __ | notes __ | if weak __
+              (baseline and target per channel, set in Channel versions)
+    Response  measure __ | baseline __ (kind __) | expected band __ | target __
+              | notes __ | if weak __
+    Results   measure __ | traced by __ | baseline __ (kind __) | expected band __
+              | target __ | notes __ | if weak __
 6. Business outcome:    Online: <target + dates>   In store: <target + dates>
                         Extra measures: <milestones / margin / full-price / new vs repeat / like-for-like>
 7. Leading path:        <and why>  (both always covered)
@@ -177,7 +197,7 @@ Date written:
 ```
 
 ## Step 7. Measure, check and adjust with the four Rs
-Keep a four-R scorecard for each path, and for each piece by its home.
+Keep a four-R scorecard for each path, and for each piece by its home. At each check, set each R's **actual band** against its expected band (Reach and Reaction from the channel versions, rolled up; Response and Results once, for the whole campaign), record the numbers, and apply the "if weak" fix chosen at the brief to the earliest R that came in below its band. Save every actual: it is the next campaign's baseline.
 
 | What a problem looks like | Fix |
 |---|---|
@@ -195,13 +215,13 @@ Fix the earliest broken R first.
 - On a **decline**, report like-for-like separately from range changes.
 
 **Check-ins:**
-- **Mid-point (or fortnightly when in season):** pull the scorecard, find the earliest weak R on each path, propose a fix. Changes to live content or listings need the owner's yes.
+- **Mid-point (or fortnightly when in season):** pull the scorecard, set the bands, find the earliest R below its expected band on each path, propose the fix chosen at the brief. Changes to live content or listings need the owner's yes.
 - **Final review:** compare with targets and baselines for every R on both paths; record what worked and the situation for next time in the task record; log decisions.
 
 ## Reviewing existing content
 1. Identify its home, path, intended action and main R. If it had none, that is the first finding.
 2. Pull its four Rs for a stated period (rolling for evergreen, its window for campaign).
-3. Find the earliest weak R and recommend the matching fix.
+3. Set each R's band against its usual, find the earliest R below its usual and recommend the matching fix (`references/four-r-brief.md` Section 6).
 4. Recommend keep, update, merge or retire.
 
 ## Output checklist
@@ -211,10 +231,12 @@ Fix the earliest broken R first.
 - [ ] Reports complete (or totals labelled "at least"); baselines for every R on both paths, with sources and dates.
 - [ ] Availability checked on both paths; like-for-like separated from range changes.
 - [ ] Existing content listed and mapped to the four Rs.
-- [ ] Situation and weakest R named for each path.
+- [ ] Situation named for each path, and all four Rs recorded: measure, expected band with notes, and the fix if weak.
+- [ ] Response and Results baselined at the brief with their rung (kind); Reach and Reaction left as bands for the channel versions.
+- [ ] Results "traced by" set (not "Not set yet").
 - [ ] Targets set (owner's or labelled defaults), plus the extra measures the situation needs.
 - [ ] Every piece has a home, a path, a main R, products available on that path, a measure, a baseline and a target.
-- [ ] At least one piece targets the weakest R on each path.
+- [ ] Every R expected above our usual, at our best yet, or on a first run has at least one idea aimed at it.
 - [ ] Non-content dependencies listed with owners and approvals.
 - [ ] Timing set: layers and triggers before a season or launch, or the in-season path.
 - [ ] Separate CTAs and tracked links per path.
@@ -229,9 +251,9 @@ Fix the earliest broken R first.
 This skill is the **frame around the others**: it sets what content is for before it's made, and reads whether it worked afterwards. It **adds branches and overrides nothing**. The F.I.B.S. cards stay the method for writing; brand voice and the law still decide how copy reads.
 
 **Order of the full system**
-1. **Plan** with this skill (Steps 0–4): outcome, four-R baselines on both paths, situation, weakest R, content map.
+1. **Plan** with this skill (Steps 0–4): outcome, situation, all four Rs (measure, band, baseline where salon-level, fix if weak), idea map (stage 1).
 2. **Shape** each piece: content-storytelling-character-arc (audience job, narrator's character, season arc) and online-objection-handling (ranked objections, where answers live).
-3. **Make** with the F.I.B.S. cards: fibs-offer-research (A), fibs-headline-writing (B), fibs-story-telling (C), fibs-offer-crafting (D), then the channel skill for each version (`ig-*`, `fb-*`, `tt-*`, `li-*`, or `repurpose` for YouTube, email, SMS, the blog and Google profile). The content map says which cards each piece needs:
+3. **Brainstorm, cluster, then make** with the F.I.B.S. cards (stage 1 keeps every option; stage 2, `content-cluster-board`, groups them; production makes pieces from the approved clusters): fibs-offer-research (A), fibs-headline-writing (B), fibs-story-telling (C), fibs-offer-crafting (D), then the channel skill for each version (`ig-*`, `fb-*`, `tt-*`, `li-*`, or `repurpose` for YouTube, email, SMS, the blog and Google profile). The content map says which cards each piece needs:
    - Reach or Reaction pieces (social, blog, local listing post): Cards A–C; stop before the offer.
    - Response or Results pieces (product, collection or landing page, campaign email): Cards A–D, with the objection skill placing the answers.
 4. **Check:** the channel's own score and script (Instagram, Facebook, TikTok, LinkedIn), the lens's ship check and the objection skill's checklist.
@@ -260,8 +282,8 @@ This skill is the **frame around the others**: it sets what content is for befor
 All settings for the salon are in `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md`. Use it for:
 - Related skills to load (Section 1) and the Notion task record (Section 2).
 - What product, variant, path, availability and results mean for a salon (Section 3).
-- Which tool supplies each measure (Section 4). Financial figures only if Rory asks at the time.
-- Targets (Section 5): none set by default; staged milestones and "baseline, no target set" until Rory gives one.
+- Which tool supplies each measure (Section 4). Financial figures only if the owner asks at the time.
+- Targets (Section 5): none set by default; staged milestones and "baseline, no target set" until the approver gives one.
 - Known business levers (Section 7) for Step 1's "work content can't do".
 - The rules where the method gives way (Section 8).
 
@@ -271,4 +293,4 @@ All settings for the salon are in `${CLAUDE_PLUGIN_ROOT}/skills/content/referenc
 - Booking path: the phone (03) 6234 2379, the website page for the treatment (ellabachehobart.com.au, with UTM), or the online booking widget with the category to look under.
 - In-salon path: 7 Criterion Street, Hobart, opening hours (`ella-bache-business` Section 2), what to expect at the visit.
 
-**Approval:** nothing goes live (content, listings, booking settings, messages) without Rory's yes on the exact change.
+**Approval:** nothing goes live (content, listings, booking settings, messages) without the approver's yes on the exact change.

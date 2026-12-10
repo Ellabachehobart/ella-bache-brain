@@ -25,8 +25,8 @@ Used by `fb-audit`. Each brief is given to one general-purpose agent together wi
 - Timing vs Facebook best times (`fb-account-baseline.md` Section 7).
 
 ## FB-A5 Community and responsiveness (weight 10%)
-- Comments answered (ask Rory or check the posts; Metricool has no reply data).
-- Messages: response rate and time from Meta Business Suite if Rory shares them; badge status [S24].
+- Comments answered (ask the owner or check the posts; Metricool has no reply data).
+- Messages: response rate and time from Meta Business Suite if the owner shares them; badge status [S24].
 - Recommendations: on or off, count, rating, replies [S20].
 - Moderation settings: profanity filter, blocked words [S23].
 
@@ -37,7 +37,7 @@ Used by `fb-audit`. Each brief is given to one general-purpose agent together wi
 - Page checklist (`fb-page-and-conversion.md` Section 2): each item pass or fail.
 
 ## Competitors
-Metricool has no Facebook competitors set up (27/11/2026). If Rory adds Escape and White Sage (and confirms their Facebook Pages), add an FB-A7 competitor dimension at 10% and reduce FB-A2 and FB-A1 by 5% each. Until then, competitor research for Facebook is a separate `fb-competitor` run.
+Metricool has no Facebook competitors set up (27/11/2026). If the owner adds Escape and White Sage (and confirms their Facebook Pages), add an FB-A7 competitor dimension at 10% and reduce FB-A2 and FB-A1 by 5% each. Until then, competitor research for Facebook is a separate `fb-competitor` run.
 
 ## Facebook Health Score
 

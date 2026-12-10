@@ -15,8 +15,8 @@ allowed-tools:
 
 This skill writes channel wording, so it is step 10 of the content method (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`). It never starts from a blank page or an old draft.
 
-1. **Routing.** Answer the three questions in content-method.md Section 2: is it operational; which approved campaign is it part of; what audience job does it do. No approved campaign: stop, say so, and offer to build the campaign (brief, lens, Card A, objections, Cards B to D, content map) for Rory's yes. Any offer is Conversion.
-2. **Piece record.** Fill `${CLAUDE_PLUGIN_ROOT}/skills/content/references/piece-record.md` from the campaign, its cards and its content map. An existing draft, pasted caption or head-office post goes into Card A as research; `starting_text` is always `none`.
+1. **Routing.** Answer the three questions in content-method.md Section 2: is it operational; which approved campaign is it part of; what audience job does it do. No approved campaign: stop, say so, and offer to build the campaign: stage 1 (brief, lens, Card A, objections, Cards B to D, idea map, handover) and stage 2 (clusters), each with the approver's yes (content-method.md Section 1). Any offer is Conversion.
+2. **Piece record.** Fill `${CLAUDE_PLUGIN_ROOT}/skills/content/references/piece-record.md` from the campaign, its approved cluster list (the content map) and the stage 1 codes the piece uses. An existing draft, pasted caption or head-office post goes into Card A as research; `starting_text` is always `none`.
 3. **Method check.** Run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/check_method.py <record>`. BLOCKED means stop and fix the record or the campaign. Write nothing until it says PASS.
 4. **Write from the cards.** Card B says what the opening must say (this skill makes it work on the platform); Card A gives the clients' own words and questions; Card C gives the story, only from a real narrator who agreed; Card D gives the close for Conversion pieces. Answer every objection in `objections_answered`.
 5. **Score with the record.** The scoring script takes `--record <record>`; it refuses without a passing check (gate 0). Deliver the record with the draft, and tick Method ready on the piece in Notion **Pieces**.
@@ -29,7 +29,7 @@ This skill writes channel wording, so it is step 10 of the content method (`${CL
 4. Never invent prices, stock, product features, results or reviews: write `[TO CONFIRM]`.
 5. Australian English, DD/MM/YYYY dates, Hobart times, southern-hemisphere seasons, no em dashes, no emoji in social posts or SMS.
 6. **Content method:** Step 0 above (routing, piece record, method check). It runs before this list.
-7. **Design:** once Rory approves the words, the image, slides, cover or document is made with `canva-design` (Ella Bache brand kit, the salon's own photos, this channel's sizes and safe zones). This skill writes the on-image text; `canva-design` never changes it.
+7. **Design:** once the approver approves the words, the image, slides, cover or document is made with `canva-design` (Ella Bache brand kit, the salon's own photos, this channel's sizes and safe zones). This skill writes the on-image text; `canva-design` never changes it.
 
 # Repurpose: one idea, any starting point
 
@@ -64,10 +64,10 @@ Show the user the channel plan (channels, timing from the first post, and anythi
 Write each channel version natively from the brief, using that channel's rules in the playbook:
 - **Instagram:** hand off to the right `ig-*` sub-skill (reel, caption, carousel, story) so it gets the full score out of 100.
 - **Skin Journal blog:** use `ella-bache-hobart-seo` for keywords and structure and `content-marketing-writer` for the writing.
-- **Google Business Profile:** this skill writes the post (content owns Google posts, owner's decision 30/11/2026); rules in `repurpose-playbook.md`, Google Business Profile. A post suggested by `ella-bache-local-seo` arrives here only after Rory's yes.
+- **Google Business Profile:** this skill writes the post (content owns Google posts, owner's decision 30/11/2026); rules in `repurpose-playbook.md`, Google Business Profile. A post suggested by `ella-bache-local-seo` arrives here only after the approver's yes.
 - **Facebook:** hand off to the Facebook skills (`fb-post`, `fb-reel`, `fb-story`, `fb-event`; `fb-partner` for anything paid, gifted or a giveaway) so it gets Facebook's own rules and the Facebook Post Quality Score.
 - **TikTok:** hand off to the TikTok skills (`tt-video`, `tt-photo`, `tt-hook`; `tt-partner` for anything paid, gifted or a giveaway) so it gets TikTok's own rules and the TikTok Video Quality Score.
-- **LinkedIn:** hand off to the LinkedIn skills (`li-post`, `li-document`, `li-video`, `li-article`; `li-partner` for partners and endorsements) so it gets LinkedIn's own rules and the LinkedIn Post Quality Score. Ask Rory for the real detail each LinkedIn version needs.
+- **LinkedIn:** hand off to the LinkedIn skills (`li-post`, `li-document`, `li-video`, `li-article`; `li-partner` for partners and endorsements) so it gets LinkedIn's own rules and the LinkedIn Post Quality Score. Ask the owner for the real detail each LinkedIn version needs.
 - **YouTube Shorts, email, SMS:** write here, using the playbook rules (their own skill sets are still to come).
 
 ## Phase 5: Check

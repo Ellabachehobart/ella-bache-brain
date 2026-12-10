@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ella Baché Hobart – homepage concept</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap">
+<style>
+:root{--bg:#fff;--ink:#001e37;--muted:#4a5a6a;--panel:#e8ded1;--line:#d9d2c8;--btn-bg:#001e37;--btn-ink:#fff;--soft:#f7f3ee;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#001e37;--ink:#fff;--muted:#b9c4cf;--panel:#0a2f4d;--line:#1e4566;--btn-bg:#fff;--btn-ink:#001e37;--soft:#06294a}}
+:root[data-theme="dark"]{--bg:#001e37;--ink:#fff;--muted:#b9c4cf;--panel:#0a2f4d;--line:#1e4566;--btn-bg:#fff;--btn-ink:#001e37;--soft:#06294a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Jost,system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.note{background:var(--panel);font-size:13px;padding:8px 20px;text-align:center}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.logo{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:600;text-decoration:none}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--btn-bg);color:var(--btn-ink);padding:10px 20px;border-radius:999px;text-decoration:none;font-weight:500}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.cta{display:flex;gap:10px;align-items:center}
+.hero{background:var(--panel);padding:48px 0}
+.hero .wrap{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:center}
+.hero h1{font-size:clamp(38px,5.5vw,60px);max-width:14ch}
+.hero p{max-width:50ch;color:var(--muted);font-size:18px;margin:16px 0 24px}
+.hero .cta{flex-wrap:wrap}
+.pick{background:var(--bg);border-radius:16px;padding:22px}
+.pick h2{font-size:26px;margin-bottom:12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{font:inherit;color:var(--ink);background:transparent;border:1.5px solid var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer}
+.opt[aria-pressed="true"]{background:var(--btn-bg);color:var(--btn-ink)}
+.ans{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);min-height:110px}
+.ans p{margin:0 0 10px;font-size:16px;color:var(--ink)}
+.trust{display:flex;gap:8px 28px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px;border-bottom:1px solid var(--line);font-size:15px}
+.qs{padding-top:32px;padding-bottom:4px}
+.qs h2{font-size:30px;margin-bottom:10px}
+.ql{display:grid;gap:0 28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.ql a{padding:11px 0;border-bottom:1px solid var(--line);text-decoration:none}
+:focus-visible{outline:3px solid #8fb8ba;outline-offset:2px}
+section.band{padding:28px 0}
+.band h2{font-size:32px;margin-bottom:4px}
+.band .sub{color:var(--muted);margin:0 0 18px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.tile{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--soft);display:flex;flex-direction:column}
+.ph{aspect-ratio:16/9;display:flex;align-items:flex-end;padding:10px 14px;font-size:13px;color:#001e37}
+.tb{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tb h3{font-size:26px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dotted var(--line)}
+.row b{font-weight:500;white-space:nowrap}
+.tb a.more{margin-top:auto;padding-top:10px;font-weight:500}
+.menu{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 8px}
+.chip{background:var(--panel);padding:5px 14px;border-radius:999px;font-size:14px}
+.chip.on{background:#afbdac;color:#001e37}
+.mr{display:grid;grid-template-columns:1fr auto auto auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.mr small{display:block;color:var(--muted)}
+.mr .btn{padding:7px 16px;font-size:14px}
+.pillars{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.pillars div{border-top:3px solid var(--ink);padding-top:10px}
+.pillars h3{font-size:24px}
+.pillars p{margin:6px 0 0;color:var(--muted)}
+footer{background:var(--panel);margin-top:32px;padding:28px 0}
+footer .wrap{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));font-size:15px}
+.bar{background:#001e37;color:#fff;text-align:center;padding:8px 20px;font-size:14px;border-bottom:1px solid #1e4566}
+.bar a{color:#fff;font-weight:500}
+.tag{align-self:flex-start;background:var(--acc,#fcd4d2);color:#001e37;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:500}
+.sp{padding-top:32px;padding-bottom:4px}
+.sp h2{font-size:30px}
+.sp .sub{color:var(--muted);margin:4px 0 0}
+.spg{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:14px}
+.sc{border:1px solid var(--line);border-left:8px solid var(--acc);border-radius:14px;padding:18px;background:var(--soft);display:flex;flex-direction:column;gap:8px}
+.sc h3{font-size:26px}
+.sc p{margin:0}
+.sc small{color:var(--muted)}
+.sc .btn{align-self:flex-start;margin-top:4px}
+@media (max-width:560px){.mr{grid-template-columns:1fr auto}.mr .t,.mr .d{display:none}nav{display:none}}
+</style>
+</head>
+<body>
+<div class="note">Design concept: Facials and advanced skin prices are current (3 Oct 2026); other prices ($__), photos, credentials, specials and the skin diagnosis offer are placeholders to confirm. Fonts are stand-ins until brand fonts are confirmed.</div>
+<div class="bar" id="bar" hidden></div>
+<header><div class="wrap">
+<a class="logo" href="#">Ella Baché Hobart</a>
+<nav><a href="#skin">Skin Solutions</a><a href="#rituals">Beauty Rituals</a><a href="#events">Events and Bridal</a><a href="#journal">Skin Journal</a><a href="#team">Team and Reviews</a></nav>
+<div class="cta"><a class="btn alt" href="tel:0362342379">Call (03) 6234 2379</a><a class="btn" href="#">Book online</a></div>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+<div>
+<h1>No two skins are alike. Let's start with yours.</h1>
+<p>Every visit begins with your skin, not a menu. Tell us what is on your mind and we will point you to the right treatment, or book a complimentary skin diagnosis with one of our therapists.</p>
+<div class="cta"><a class="btn" href="#">Book a skin diagnosis</a><a class="btn alt" href="#skin">See prices</a></div>
+</div>
+<div class="pick"><h2>What would you like help with?</h2>
+<div class="opts" id="opts"></div>
+<div class="ans" id="ans" aria-live="polite"><p>Choose one and we will show you where to start.</p></div></div>
+</div></section>
+<div class="wrap trust"><span><b>4.4</b> from 52 Google reviews</span><span>Qualified skin therapists [credentials to confirm]</span><span>Prices shown up front</span></div>
+<section class="wrap sp" id="specials" hidden><h2>This season at Ella Baché Hobart</h2><p class="sub">Current specials and focuses. Details and end dates are shown on each one.</p><div class="spg" id="spg"></div></section>
+<div class="wrap qs"><h2>Questions we are asked most</h2>
+<div class="ql"><a href="#journal">How often should I have a facial?</a><a href="#journal">Is IPL right for my skin?</a><a href="#journal">What should I know before my first wax?</a><a href="#journal">Hydrafacial or microdermabrasion?</a><a href="#journal">How do I prepare for a spray tan?</a><a href="#journal">How should I care for my skin as the seasons change?</a></div></div>
+
+<section class="band" id="skin"><div class="wrap">
+<h2>Skin Solutions</h2><p class="sub">The core of what we do, led by our skin therapists.</p>
+<div class="grid g2" id="t-skin"></div>
+</div></section>
+
+<section class="band" id="rituals"><div class="wrap">
+<h2>Beauty Rituals</h2><p class="sub">The enhancements that complete your routine.</p>
+<div class="grid g3" id="t-rit"></div>
+<div class="menu">
+<h3>Waxing and hair reduction</h3>
+<div class="chips"><span class="chip on">Waxing</span><span class="chip">Hair reduction</span><span class="chip">First visit</span></div>
+<div class="mr"><span>Brazilian<small>Hub page opens with this price menu</small></span><span class="t">__ min</span><b class="d">$__</b><a class="btn" href="#">Book</a></div>
+<div class="mr"><span>Full leg</span><span class="t">__ min</span><b class="d">$__</b><a class="btn" href="#">Book</a></div>
+<div class="mr"><span>Underarm</span><span class="t">__ min</span><b class="d">$__</b><a class="btn" href="#">Book</a></div>
+<div class="mr"><span>SHR/IPL hair reduction course<small>Consultation first</small></span><span class="t">__ min</span><b class="d">from $__</b><a class="btn" href="#">Book</a></div>
+</div>
+</div></section>
+
+<section class="band" id="events"><div class="wrap">
+<h2>Events and Bridal</h2><p class="sub">Look and feel your best for the day that matters.</p>
+<div class="grid g2" id="t-ev"></div>
+</div></section>
+
+<section class="band" id="journal"><div class="wrap">
+<h2>Skin Journal</h2><p class="sub">Advice from our therapists, in three parts.</p>
+<div class="pillars">
+<div><h3>The Science of Skin</h3><p>Facials and advanced treatments explained.</p></div>
+<div><h3>In My Own Skin</h3><p>No two skins are alike. Skin through age, change and confidence.</p></div>
+<div><h3>Climate and Lifestyle</h3><p>Daily rituals and seasonal shifts for Australian conditions.</p></div>
+</div>
+</div></section>
+</main>
+
+<footer id="team"><div class="wrap">
+<div><b>Find us</b><br>7 Criterion Street<br>Hobart 7000<br>(03) 6234 2379</div>
+<div><b>Hours</b><br>Mon to Wed 9 am to 5:30 pm<br>Thu and Fri 9 am to 7 pm<br>Sat 9 am to 2 pm, Sun closed</div>
+<div><b>Team and Reviews</b><br>Meet your therapists and read what clients say.</div>
+</div></footer>
+
+<script>
+const SP=[
+{tag:"Facial bundle special",t:"Facial bundle",d:"A set of facials at one price. Inclusions, saving and terms to confirm.",p:"from $__",e:"2026-10-31",hub:"Facials",c:"#fcd4d2",l:"See the bundle"},
+{tag:"Acne focus",t:"Acne focus offer",d:"The current acne push: what is included, price or saving, and dates. Details to confirm.",p:"",e:"2026-10-31",hub:null,c:"#eb9baa",l:"See acne care"},
+{tag:"Gift with purchase",t:"Home care gift with purchase",d:"Receive a gift when you buy selected products. Products, gift and while-stocks-last wording to confirm.",p:"",e:"2026-10-31",hub:null,c:"#b0dfdb",l:"See what is included"}];
+const fd=e=>new Date(e+"T12:00:00").toLocaleDateString("en-AU",{day:"numeric",month:"long"});
+const live=SP.filter(x=>new Date(x.e+"T23:59:59")>=new Date());
+const sp=n=>{const x=live.find(y=>y.hub===n);return x?`<span class="tag" style="--acc:${x.c}">${x.tag}</span>`:""};
+if(live.length){const b=document.getElementById("bar");b.hidden=false;b.innerHTML=`This month: ${live[0].tag}${live[0].p?", "+live[0].p:""}. Ends ${fd(live[0].e)}. <a href="#specials">See details</a>`;
+const g=document.getElementById("spg");g.innerHTML=live.map(x=>`<article class="sc" style="--acc:${x.c}"><span class="tag">${x.tag}</span><h3>${x.t}</h3><p>${x.d}</p><small>${x.p?x.p+". ":""}Ends ${fd(x.e)}. Terms apply.</small><a class="btn" href="#">${x.l}</a></article>`).join("");document.getElementById("specials").hidden=false}
+const T=(id,items)=>{document.getElementById(id).innerHTML=items.map(t=>`<article class="tile"><div class="ph" style="background:${t.c}">Photo: ${t.n.toLowerCase()}</div><div class="tb">${sp(t.n)}<h3>${t.n}</h3>${t.s.map(s=>{const[a,b]=s.split("|");return `<div class="row"><span>${a}</span><b>${b||"from $__"}</b></div>`}).join("")}<a class="more" href="#">Full menu and prices</a></div></article>`).join("")};
+T("t-skin",[{n:"Facials",c:"#fcd4d2",s:["Our Signature Experience|$135","Help Me Hydrate|$164.90","Brighten Me Up|$166"]},{n:"Advanced skin treatments",c:"#b0dfdb",s:["IPL/SHR pigmentation consult","Advanced LED Therapy|$63.70","Microneedling|$250"]}]);
+T("t-rit",[{n:"Waxing and hair reduction",c:"#e8ded1",s:["Brazilian","Full leg","SHR/IPL hair reduction"]},{n:"Lashes and brows",c:"#afbdac",s:["Lash extensions","Lash lift","Brow lamination"]},{n:"Nails",c:"#8fb8ba",s:["Shellac manicure","Pedicure","Gel nails"]}]);
+T("t-ev",[{n:"Bridal and events",c:"#eb9baa",s:["Bridal makeup","Event facial","Spray tan"]}]);
+const R=[
+["Pigmentation or sun damage","IPL/SHR skin treatment","It starts with a consultation and patch test, so we can confirm it suits your skin.","See advanced skin treatments","#skin"],
+["Dull or tired skin","A facial or Hydrafacial","Your therapist matches the treatment to your skin on the day.","See facial prices","#skin","Facials"],
+["Unwanted hair","Waxing now, or hair reduction for the longer term","We will talk through both and what suits your hair and skin.","See waxing and hair reduction","#rituals"],
+["Lashes, brows or nails","Beauty Rituals","Lash extensions, lifts and tints, brow lamination, manicures and pedicures.","See Beauty Rituals","#rituals"],
+["A special event or bridal","Plan it all in one visit","Skin, hair removal, lashes, spray tan and makeup, timed for your date.","See Events and Bridal","#events"],
+["Breakouts or congested skin","Acne facials and skin care","Start with a skin diagnosis, then a facial plan and home care. If breakouts are severe or painful, we will point you to a doctor or dermatologist first.","See acne-prone skin care","#skin"],
+["I am not sure","Book a complimentary skin diagnosis","A therapist looks at your skin and recommends a plan, with prices explained up front.","Book a skin diagnosis","#"]];
+const o=document.getElementById("opts"),a=document.getElementById("ans");
+R.forEach((r,i)=>{const b=document.createElement("button");b.className="opt";b.type="button";b.setAttribute("aria-pressed","false");b.textContent=r[0];b.onclick=()=>{o.querySelectorAll(".opt").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");const x=r[5]&&live.find(y=>y.hub===r[5]);a.innerHTML=`<p><b>${r[1]}</b></p><p>${r[2]}</p>${x?`<p><small>This month: ${x.tag}${x.p?", "+x.p:""}. Ends ${fd(x.e)}.</small></p>`:""}<a class="btn" href="${r[4]}">${r[3]}</a>`};o.appendChild(b)});
+</script>
+</body>
+</html>

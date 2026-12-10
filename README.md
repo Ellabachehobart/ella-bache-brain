@@ -3,7 +3,9 @@
 Ella Baché Hobart's second brain: the rules and skills Claude follows when it works on the business.
 
 - **[CLAUDE.md](CLAUDE.md)**: the rules every task reads first, plus a map of this repo and the Notion workspace.
-- **skills/**: one folder per recurring job (salon facts, brand voice, skin-care-expert, writing, local SEO).
+- **skills/**: one folder per recurring job (salon facts, brand voice, skin-care-expert, writing, local SEO, website SEO, growth).
+- **plugins/content-engine/**: the content spoke (every channel and the content method).
+- **knowledge/**: written knowledge Claude and the management app read.
 - **templates/schema/**: structured data templates.
 - **[CHANGELOG.md](CHANGELOG.md)**: every rule or skill change, linked to the Feedback item that prompted it.
 

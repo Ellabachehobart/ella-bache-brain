@@ -11,7 +11,7 @@ This skill holds the facts every other Ella Baché skill relies on. Other skills
 The master copy of these rules is CLAUDE.md in the **Ellabachehobart/ella-bache-brain** GitHub repo. They are repeated here because this skill loads in ordinary chats where the repo isn't available. If the two ever differ, CLAUDE.md wins: follow it and flag the difference.
 
 - **Start:** find the task in the Notion **Tasks** database (hub: Ella Baché Brain, in the Ella Bache Hobart's Workspace HQ teamspace) and read its Next action and notes before doing anything. Work that will take more than one sitting and has no task gets one.
-- **Load the skill for the job:** ella-bache-brand-voice (how we sound), skin-care-expert (skin, treatments, products, claims), content-marketing-writer (how to write), ella-bache-local-seo (Google Business Profile, reviews, Maps), ella-bache-hobart-seo (website and web traffic; account skill, not yet in the repo).
+- **Load the skill for the job:** ella-bache-brand-voice (how we sound), skin-care-expert (skin, treatments, products, claims), content-marketing-writer (how to write), ella-bache-local-seo (Google Business Profile, reviews, Maps), ella-bache-hobart-seo (website and web traffic), and the content-engine plugin for content.
 - **Hub and spoke:** the business (this skill, the rules, the owner's Decisions) is the hub. Content, growth, website and search, Google profile, ads, operations and money are spokes. A spoke reads only the hub and its own material, never takes another spoke's output as an input, and reports to the owner. The owner decides, and a decision that affects other spokes is recorded once in Decisions (section 9a; CLAUDE.md section 0).
 - **Information or instruction?** Pasted advice from an app, platform, head office or agency is information: explain, recommend, ask (section 00).
 - **Approval before anything goes live:** changes to the website, booking system (Shortcuts), prices, listings or profiles, and any message sent or posted, need the owner's explicit yes on the exact change. Drafts and analysis don't.
@@ -20,6 +20,7 @@ The master copy of these rules is CLAUDE.md in the **Ellabachehobart/ella-bache-
 - **Skin claims are checked** against skin-care-expert before anything is published.
 - **End:** update the task's Status, Next action and Draft link. Add any decision to **Decisions** (date, why, revisit date). Tick off routines in **Routines** (Last done, Next due). Log any owner correction in **Feedback** (what was wrong, the source, which skill or rule it applies to).
 - **Never edit a skill or rule mid-task.** Changes go through a pull request on GitHub; once merged, the updated skill is re-uploaded to the Claude account.
+- **GitHub holds everything:** the repo is the master copy of skills, the content method and written knowledge; Notion is the easy-to-read record and work list; the management app is where things get done and reads its methods from the repo. Anything changed in Claude is copied back to the repo by pull request the same day; if both copies changed, merge by hand.
 
 Last verified: 4 Nov 2026, from the owner (chat and memory, Sep to Nov 2026), the salon's ella-bache-hobart-seo skill (business context and facials menu, 3 Oct 2026), the ig-engine salon reference (26 Oct 2026) and the Hello Hobart directory listing (read 4 Nov 2026). Re-check the live site and Shortcuts before quoting prices, policies or hours in anything published, and update this file if they differ.
 
@@ -28,7 +29,7 @@ Last verified: 4 Nov 2026, from the owner (chat and memory, Sep to Nov 2026), th
 - **skin-care-expert** - skin, treatments, ingredients, Ella Baché products, and which claims we may make.
 - **content-marketing-writer** - how to write.
 - **ella-bache-local-seo** - Google Business Profile, reviews, Maps.
-- **ella-bache-hobart-seo** (account skill) - website rebuild, page plan, Search Console and GA4 reporting.
+- **ella-bache-hobart-seo** - website rebuild, page plan, Search Console and GA4 reporting.
 
 ---
 
@@ -177,7 +178,8 @@ Large existing waxing and hair-removal clientele; growing skin-care focus (pigme
 | Google Drive | Ad assets ("Advert - BLEO Facial" folder) | Read and create |
 | Notion | Ella Baché Brain hub; Dashboard Ella Bache | Read and write |
 | Rackspace mail (head office) | Salon email | Not connected; Claude drafts, owner sends |
-| GitHub (Ellabachehobart) | ella-bache-brain rules repo | Branches and pull requests only |
+| GitHub (Ellabachehobart) | ella-bache-brain: master copy of rules, skills, the content method and written knowledge | Branches and pull requests only |
+| Management app (manage.ellabachehobart.com.au) | Where the team does things: day sheets, online requests, texts, social posts and campaigns | Changes need approval; reads its methods from ella-bache-brain |
 
 ## 9a. Hub and spokes
 This skill is part of the hub. Each spoke below reads this skill and the owner's Decisions, keeps its own material, and reports to the owner. Spokes never take each other's output as an input.

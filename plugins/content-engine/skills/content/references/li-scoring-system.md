@@ -13,7 +13,7 @@ The script `scripts/score_linkedin.py` checks what can be checked mechanically (
 | Category | Points | Measures |
 |---|---|---|
 | First line | 15 | Does the first 140 characters say the point or the situation, for a named reader? |
-| Real perspective | 30 | Something only the salon could say, confirmed by Rory or the person posting [L5] |
+| Real perspective | 30 | Something only the salon could say, confirmed by the owner or the person posting [L5] |
 | Usefulness | 20 | Knowledge or advice a professional can use [L1] |
 | Conversation and call to action | 15 | A genuine question or a plain next step; no bait [L2, L7] |
 | Compliance and format | 20 | Claims, disclosure, no giveaways, tags with agreement, format specs, style |
@@ -31,8 +31,8 @@ The script `scripts/score_linkedin.py` checks what can be checked mechanically (
 | Sub-criterion | Points | Full marks when |
 |---|---|---|
 | Salon-specific detail | 12 | A real event, decision, number or quote that no other business could post |
-| Confirmed | 8 | Rory (or the named person) has confirmed the detail; anything unconfirmed is `[TO CONFIRM]` |
-| In the person's voice | 6 | Sounds like Rory, Katie or the salon, not a generic AI post [L5] |
+| Confirmed | 8 | The owner (or the named person) has confirmed the detail; anything unconfirmed is `[TO CONFIRM]` |
+| In the person's voice | 6 | Sounds like the owner, Katie or the salon, not a generic AI post [L5] |
 | Own visuals | 4 | The salon's own photo, document or video (or text only); no stock image as the only visual |
 
 ### Usefulness (20)
@@ -72,10 +72,10 @@ The script `scripts/score_linkedin.py` checks what can be checked mechanically (
 | LG5 | No giveaways | No contest, competition, raffle, draw, sweepstakes or giveaway [L6, L8] |
 | LG6 | Real perspective | At least one salon-specific detail, confirmed or marked `[TO CONFIRM]` [L5] |
 | LG7 | Consent | Staff and clients named or shown only with consent; tags with agreement |
-| LG8 | No emoji | Rory's standing rule |
-| LG9 | No financial figures | No revenue, profit, wages, cash or debt figures unless Rory asked for them at the time (his standing rule) |
+| LG8 | No emoji | The business's standing rule |
+| LG9 | No financial figures | No revenue, profit, wages, cash or debt figures unless the owner asked for them at the time (the business's standing rule) |
 | LG10 | No metric guessing | Numbers come from Metricool or LinkedIn analytics, never estimated |
-| LG11 | Approval | Nothing posted, scheduled or boosted without Rory's yes on the exact post; posts as Rory or Katie are theirs to send |
+| LG11 | Approval | Nothing posted, scheduled or boosted without the approver's yes on the exact post; posts as the owners are theirs to send |
 
 ## 3. Bands
 
@@ -87,7 +87,7 @@ The script `scripts/score_linkedin.py` checks what can be checked mechanically (
 | 40 to 59 | D | Rewrite |
 | Under 40 | F | Start again from the real detail |
 
-Deliver only at 80 or above, unless Rory asks to see a draft as it stands.
+Deliver only at 80 or above, unless the owner asks to see a draft as it stands.
 
 ## 4. Output format
 
@@ -111,6 +111,6 @@ Worked examples (illustrations, not real posts):
 
 | Example | Likely score | Why |
 |---|---|---|
-| Rory: "We started giving every new client a free 15-minute skin check. Here's what changed in our bookings [figures Rory confirms]." with a genuine question | About 85 | Real decision, real detail, useful to other small businesses |
+| The owner: "We started giving every new client a free 15-minute skin check. Here's what changed in our bookings [figures the approver confirms]." with a genuine question | About 85 | Real decision, real detail, useful to other small businesses |
 | "5 tips for glowing skin this summer!" with a stock photo and 8 hashtags | Under 40 | Generic, no perspective, hype, hashtag block [L5, L19] |
 | "Comment GLOW to win a facial!" | Blocked by LG3 and LG5 | Bait and a giveaway |

@@ -16,8 +16,8 @@ If the Page has fewer than 4 posts, run a **setup audit**: score only LI-A4 (Pag
 - Posts with very low impressions: check against `li-ranking.md` Section 5.
 
 ## LI-A3 Conversation (weight 15%)
-- Comments per post and replies by the Page (ask Rory or view the posts).
-- Quality of the Page's comments on other posts (ask Rory for examples).
+- Comments per post and replies by the Page (ask the owner or view the posts).
+- Quality of the Page's comments on other posts (ask the owner for examples).
 
 ## LI-A4 Page setup and growth (weight 20%)
 - Each item in `li-page-and-conversion.md` Section 1: done, not done, not checked.
@@ -26,7 +26,7 @@ If the Page has fewer than 4 posts, run a **setup audit**: score only LI-A4 (Pag
 
 ## LI-A5 Outcomes (weight 10%)
 - Clicks (LIPO09), button clicks (LIEV29), GA4 sessions from linkedin.
-- Enquiries, applications, partnership conversations (ask Rory).
+- Enquiries, applications, partnership conversations (ask the owner).
 
 ## LI-A6 Compliance (weight 10%)
 - Run `score_linkedin.py` with `--audit` on every post; list every BLOCK and HIGH item with dates.

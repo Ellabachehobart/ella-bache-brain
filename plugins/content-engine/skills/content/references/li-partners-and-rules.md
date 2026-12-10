@@ -1,6 +1,6 @@
 # LinkedIn: partners, endorsements, offers and paid promotion
 
-Source codes refer to `li-sources.md`. Australian disclosure rules (`ella-bache-hobart.md` Section 5) always apply. Not legal advice: flag uncertainty for Rory.
+Source codes refer to `li-sources.md`. Australian disclosure rules (`ella-bache-hobart.md` Section 5) always apply. Not legal advice: flag uncertainty for the owner.
 
 ## 1. No giveaways, ever [L6, L8]
 
@@ -32,11 +32,11 @@ For the salon:
 - Health: "unrealistic or misleading claims about health improvements" are prohibited, and LinkedIn may restrict any health advertising; medical treatments are restricted and can't target under-18s [L16].
 - No targeting by health data [L16].
 - Our reading: LinkedIn ads only make sense for corporate gift vouchers, workplace offers or hiring. Skin-treatment ads are unlikely to be worth it here.
-- Before any ads-account lookup or spend: say what and why, wait for Rory's yes on the exact post, budget, audience and dates.
+- Before any ads-account lookup or spend: say what and why, wait for the approver's yes on the exact post, budget, audience and dates.
 
 ## 5. Checklist before delivery
 
 - [ ] No giveaway or chance-based prize
 - [ ] Any benefit for the poster disclosed
 - [ ] Partner tags agreed; Devils not mentioned
-- [ ] No spend or ads lookup without Rory's yes
+- [ ] No spend or ads lookup without the approver's yes

@@ -19,9 +19,9 @@ allowed-tools:
 
 A calendar places **pieces from approved campaigns' content maps** (Notion **Campaigns** and **Pieces**, listed in `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Section 11). It never invents pieces or fills slots from generic pillars or percentages.
 1. List the approved campaigns that run in the period and their content maps (piece, channel, audience job, objections, date).
-2. Place those pieces at this channel's best times. Check the balance of audience jobs across the period (Discovery, Branding, Conversion, Obsession) and the lens's burnout flags; flag gaps to Rory as "a campaign is needed for X", never by adding a stray post.
+2. Place those pieces at this channel's best times. Check the balance of audience jobs across the period (Discovery, Branding, Conversion, Obsession) and the lens's burnout flags; flag gaps to the owner as "a campaign is needed for X", never by adding a stray post.
 3. Operational posts (hours, closures) go in as Operational pieces.
-4. Each slot links to its piece record; a piece is only scheduled after its record passes the method check and Rory has approved the exact words.
+4. Each slot links to its piece record; a piece is only scheduled after its record passes the method check and the approver has approved the exact words.
 
 ## Before you start
 
@@ -79,7 +79,7 @@ Before generating the calendar, validate the target content mix:
 | Stories | Daily | 1-3 sequences | 1-3 sequences |
 
 ### Audience job balance (replaces the old generic pillar percentages)
-Pieces come only from approved campaigns' content maps (Step 0). Check the period's balance of audience jobs across all campaigns: Discovery, Branding, Conversion, Obsession (content-method.md Section 2). If one job is missing or one takes over, flag it to Rory as "a campaign is needed for X"; never add a stray post to fix the balance. The formats above are a guide for how pieces are made, not slots to fill.
+Pieces come only from approved campaigns' content maps (Step 0). Check the period's balance of audience jobs across all campaigns: Discovery, Branding, Conversion, Obsession (content-method.md Section 2). If one job is missing or one takes over, flag it to the owner as "a campaign is needed for X"; never add a stray post to fix the balance. The formats above are a guide for how pieces are made, not slots to fill.
 
 ## Phase 3: Calendar Generation
 
@@ -91,7 +91,7 @@ Build the calendar with these fields per post:
 | Time | Optimal posting time (from baseline data) |
 | Format | Reel, Carousel, Single Image, or Story |
 | Campaign and audience job | The approved campaign the piece belongs to, and its audience job (or Operational) |
-| Piece record | Link to the piece record; scheduled only after the method check passes and Rory approves the words |
+| Piece record | Link to the piece record; scheduled only after the method check passes and the approver approves the words |
 | Topic | Specific topic description |
 | Hook Category | From hook-library.md (contrarian, numbered list, question, etc.) |
 | CTA Type | Save, Share, Comment, DM, Follow, or Link |

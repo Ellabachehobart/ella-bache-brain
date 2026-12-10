@@ -76,9 +76,9 @@ The script `scripts/score_facebook.py` checks the parts that can be checked mech
 | FG6 | Consent | Clients and staff shown or named only with consent; before-and-after only with written consent and head-office approval |
 | FG7 | Promotions | No entry by sharing, reposting or tagging; Meta release and non-association line in the terms [S26] |
 | FG8 | No metric guessing | Numbers come from Metricool or Meta Business Suite, never estimated |
-| FG9 | No emoji | Rory's standing rule |
+| FG9 | No emoji | The business's standing rule |
 | FG10 | Not unoriginal | Not a repost of head-office or someone else's content as is [S13] |
-| FG11 | Approval | Nothing scheduled, published or boosted without Rory's yes on the exact post (and budget, audience, dates for boosts) |
+| FG11 | Approval | Nothing scheduled, published or boosted without the approver's yes on the exact post (and budget, audience, dates for boosts) |
 
 ## 3. Bands
 
@@ -90,7 +90,7 @@ The script `scripts/score_facebook.py` checks the parts that can be checked mech
 | 40 to 59 | D | Rewrite |
 | Under 40 | F | Start again from the first line |
 
-Deliver only at 80 or above, unless Rory asks to see a draft as it stands.
+Deliver only at 80 or above, unless the owner asks to see a draft as it stands.
 
 ## 4. Output format
 

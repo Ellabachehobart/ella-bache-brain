@@ -14,9 +14,9 @@ Data source: Metricool (brand ID 7970288, Facebook Page ID 150824054951849) [D1]
 | Audience | FBDC03/FBDC04 (city share), FBDP03/FBDP04 (country) | Age and gender fields are deprecated in Metricool; use Meta Business Suite (needs 100+ people) [S19] |
 | Competitors | FBCO02, FBCO13, FBCO06, FBCO07, FBCO10 (engagement per 1,000 followers); FBCP* for their posts | **No Facebook competitors set up in Metricool** (empty on 27/11/2026) |
 | Best time | `getBestTimeToPostByNetwork`, network `facebook`, timezone `Australia/Hobart` | Max one week per call |
-| Ads and boosts | Meta connector | Ask Rory first: say what check and why, then wait for his yes |
+| Ads and boosts | Meta connector | Ask the owner first: say what check and why, then wait for their yes |
 
-Metricool's brand timezone is set to Australia/Sydney. Hobart and Sydney share the same time and daylight saving, so times match, but ask Rory if he wants it changed to Australia/Hobart for clarity.
+Metricool's brand timezone is set to Australia/Sydney. Hobart and Sydney share the same time and daylight saving, so times match, but ask the owner if they want it changed to Australia/Hobart for clarity.
 
 Engagement in this plugin's Facebook files = (reactions + comments + shares) / reach x 100, using Metricool reach. Metricool's own "engagement" figure is interactions per 1,000 reached: don't mix the two.
 
@@ -55,7 +55,7 @@ Engagement in this plugin's Facebook files = (reactions + comments + shares) / r
 | Photo with no text | Photo | 17/11/2026 | 16 | 0 | 0 | 0 | 0 |
 | "Gift the gift of skin..." (one line) | Photo | 17/11/2026 | 47 | 1 | 0 | 1 | 0 |
 
-Notes: the 24/11 posts were three days old when pulled, so their reach was still growing. Metricool shows no spend on the July posts, but boosts run from Ads Manager may not appear here: ask Rory whether the raffle and $50-off posts were boosted before treating them as organic.
+Notes: the 24/11 posts were three days old when pulled, so their reach was still growing. Metricool shows no spend on the July posts, but boosts run from Ads Manager may not appear here: ask the owner whether the raffle and $50-off posts were boosted before treating them as organic.
 
 ## 4. Reels
 

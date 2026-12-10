@@ -17,8 +17,8 @@ allowed-tools:
 
 This skill writes channel wording, so it is step 10 of the content method (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`). It never starts from a blank page or an old draft.
 
-1. **Routing.** Answer the three questions in content-method.md Section 2: is it operational; which approved campaign is it part of; what audience job does it do. No approved campaign: stop, say so, and offer to build the campaign (brief, lens, Card A, objections, Cards B to D, content map) for Rory's yes. Any offer is Conversion.
-2. **Piece record.** Fill `${CLAUDE_PLUGIN_ROOT}/skills/content/references/piece-record.md` from the campaign, its cards and its content map. An existing draft, pasted caption or head-office post goes into Card A as research; `starting_text` is always `none`.
+1. **Routing.** Answer the three questions in content-method.md Section 2: is it operational; which approved campaign is it part of; what audience job does it do. No approved campaign: stop, say so, and offer to build the campaign: stage 1 (brief, lens, Card A, objections, Cards B to D, idea map, handover) and stage 2 (clusters), each with the approver's yes (content-method.md Section 1). Any offer is Conversion.
+2. **Piece record.** Fill `${CLAUDE_PLUGIN_ROOT}/skills/content/references/piece-record.md` from the campaign, its approved cluster list (the content map) and the stage 1 codes the piece uses. An existing draft, pasted caption or head-office post goes into Card A as research; `starting_text` is always `none`.
 3. **Method check.** Run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/check_method.py <record>`. BLOCKED means stop and fix the record or the campaign. Write nothing until it says PASS.
 4. **Write from the cards.** Card B says what the opening must say (this skill makes it work on the platform); Card A gives the clients' own words and questions; Card C gives the story, only from a real narrator who agreed; Card D gives the close for Conversion pieces. Answer every objection in `objections_answered`.
 5. **Score with the record.** The scoring script takes `--record <record>`; it refuses without a passing check (gate 0). Deliver the record with the draft, and tick Method ready on the piece in Notion **Pieces**.
@@ -31,9 +31,9 @@ This skill writes channel wording, so it is step 10 of the content method (`${CL
 4. Load the `ella-bache-brand-voice` skill (Skill tool) and apply it: it is the salon's brand voice. Section 3 of `ella-bache-hobart.md` adds the social-media rules that sit on top of it (no emoji, no exclamation marks).
 5. Never invent prices, dates, results or reviews: `[TO CONFIRM]`.
 6. Australian English, DD/MM/YYYY, no em dashes, no emoji.
-7. Draft only: nothing is posted or scheduled without Rory's approval.
+7. Draft only: nothing is posted or scheduled without the approver's approval.
 8. **Content method:** Step 0 above (routing, piece record, method check). It runs before this list.
-9. **Design:** once Rory approves the words, the image, slides, cover or document is made with `canva-design` (Ella Bache brand kit, the salon's own photos, this channel's sizes and safe zones). This skill writes the on-image text; `canva-design` never changes it.
+9. **Design:** once the approver approves the words, the image, slides, cover or document is made with `canva-design` (Ella Bache brand kit, the salon's own photos, this channel's sizes and safe zones). This skill writes the on-image text; `canva-design` never changes it.
 
 # TT Video: TikTok-native video
 
@@ -46,7 +46,7 @@ This skill writes channel wording, so it is step 10 of the content method (`${CL
 5. **Goal:** learn, book, ask a question.
 6. **Source footage:** filmed for TikTok, or adapting an Instagram or Facebook video? If adapting, plan a re-cut of the first 2 seconds, a clean export with no watermark, and new sound [T2, T18].
 
-Ask Rory once for anything missing.
+Ask the owner once for anything missing.
 
 ## Phase 2: Hook
 
@@ -70,7 +70,7 @@ Length: 15 to 35 seconds for education unless our own watch-time data says other
 ## Phase 4: Sound
 
 - Original audio (the therapist talking) is the default.
-- Background music: a **Commercial Music Library** sound only (a Business Account sees only these) [T18]. Name the sound if Rory has picked one; otherwise write "commercial sound, calm, low under voice".
+- Background music: a **Commercial Music Library** sound only (a Business Account sees only these) [T18]. Name the sound if the owner has picked one; otherwise write "commercial sound, calm, low under voice".
 - Never a chart or trending song. Commercial sounds are cleared for TikTok only: if the footage will also go to Instagram or Facebook, export a version without music.
 
 ## Phase 5: Caption, cover and settings

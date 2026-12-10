@@ -14,7 +14,7 @@ Metricool network `tiktok`, account `ellabachehobart6`. Data available from 25/1
 | Account-wide distributions | TKDS01/02 impression source, TKDV01/02 average view metrics |
 | Audience | TKDC01/02 country, TKDG01/02 gender |
 
-Metricool does not support TikTok competitors (only Instagram, Facebook, Twitch, YouTube, X and Bluesky). TikTok Studio in the app shows more (search queries, retention curve), which Rory can screenshot.
+Metricool does not support TikTok competitors (only Instagram, Facebook, Twitch, YouTube, X and Bluesky). TikTok Studio in the app shows more (search queries, retention curve), which the owner can screenshot.
 
 ## 2. Starting point (27/11/2026)
 
@@ -26,8 +26,8 @@ Metricool does not support TikTok competitors (only Instagram, Facebook, Twitch,
 | Display name | `ellabachehobart6` (should be "Ella Baché Hobart") | Public profile |
 | Bio | Empty ("No bio yet.") | Public profile |
 | Following | 0 | Public profile |
-| Account type (Business or personal) | Unknown | Ask Rory |
-| Verified Business Account | Unknown (needed to show a website link and phone on the profile [T14]) | Ask Rory |
+| Account type (Business or personal) | Unknown | Ask the owner |
+| Verified Business Account | Unknown (needed to show a website link and phone on the profile [T14]) | Ask the owner |
 
 Ella Baché franchise peers seen on TikTok (useful to study, never copy): Bairnsdale (`ella.bache.bairns`), Coomera (`ellabachecoomera`), Perth City (`ellabacheperthcity`), Perth (`ellabacheperth`), Carindale, Port Macquarie (`ellabacheportmacq`), Whitfords (`ellabachewhitfords`), Tamworth, Charlestown, Gunnedah (`EllaBache_Gunnedah`). Hobart competitors Escape and White Sage: check with `tt-competitor`.
 

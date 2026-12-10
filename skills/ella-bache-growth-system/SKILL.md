@@ -1,6 +1,6 @@
 ---
 name: ella-bache-growth-system
-description: Runs Ella Baché Hobart's Growth System (Abraham's trust rule + Deiss's client path) in Notion: monthly growth review, quarterly sprint, idea scoring and trust checks. Advises and reports only.
+description: "Runs Ella Baché Hobart's Growth System (Abraham's trust rule + Deiss's client path) in Notion: monthly growth review, quarterly sprint, idea scoring and trust checks. Advises and reports only."
 ---
 
 # Ella Baché Hobart: Growth System

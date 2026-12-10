@@ -23,7 +23,7 @@ allowed-tools:
 2. Never guess a number; report gaps.
 3. Australian English, DD/MM/YYYY, no em dashes.
 4. Reads and recommends; changes nothing on the Page.
-5. **Content method:** results report into the one four-R scorecard in `backward-design-content` Step 7 (Reach, Reaction, Response, Results, by path: booking path and in-salon path). Map this channel's numbers to the four Rs and say which R moved. Results come from GA4, Google profile calls and Shortcuts booking counts, never takings unless Rory asks. See `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`.
+5. **Content method:** results report into the one four-R scorecard in `backward-design-content` Step 7 (Reach, Reaction, Response, Results, by path: booking path and in-salon path). Map this channel's numbers to the four Rs and say which R moved. Results come from GA4, Google profile calls and Shortcuts booking counts, never takings unless the owner asks. See `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`.
 6. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
 
 # LI Audit: LinkedIn Health Score
@@ -32,7 +32,7 @@ allowed-tools:
 
 1. Metricool: the `li-analyze` Phase 1 fields since 06/10/2026 (Page created).
 2. `score_linkedin.py` with `--audit` on every post.
-3. Page checklist (`li-page-and-conversion.md` Section 1): ask Rory in one message for what Metricool can't show (logo, cover, Overview, button, admins, invitation credits used, whether Rory and Katie post as themselves). A screenshot is fine.
+3. Page checklist (`li-page-and-conversion.md` Section 1): ask the owner in one message for what Metricool can't show (logo, cover, Overview, button, admins, invitation credits used, whether the owners post as themselves). A screenshot is fine.
 4. Fewer than 4 posts: setup audit (`li-audit-briefs.md`).
 
 ## Phase 2: Parallel review
@@ -41,7 +41,7 @@ General-purpose agents in parallel, one per brief (LI-A1 to LI-A6; only LI-A4 an
 
 ## Phase 3: Combine and plan
 
-Weighted score (`li-audit-briefs.md`); findings ranked by impact; action plan: this week (max 3), next 30 days (3 to 5), 60 to 90 days (2 or 3). Every Page change is a recommendation for Rory.
+Weighted score (`li-audit-briefs.md`); findings ranked by impact; action plan: this week (max 3), next 30 days (3 to 5), 60 to 90 days (2 or 3). Every Page change is a recommendation for the owner.
 
 ## Phase 4: Check
 

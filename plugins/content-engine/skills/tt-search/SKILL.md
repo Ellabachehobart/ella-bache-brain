@@ -26,9 +26,9 @@ allowed-tools:
 
 Start from the salon's services (`ella-bache-hobart.md` Section 2) and seasons (Section 4): facial, hydrating facial, skin check, brow lamination, brow tint, lash lift, spray tan, waxing, SHR/IPL hair reduction (never "laser"), formal makeup, gift vouchers. Add "Hobart" and "Tasmania" versions.
 
-## Phase 2: Real suggestions (Rory or the app)
+## Phase 2: Real suggestions (the owner or the app)
 
-TikTok's search suggestions only show in the app. Ask Rory, once, to type 5 seed words into TikTok search and screenshot the suggestions and the top results. Record them as given. If he can't, use Google results for site:tiktok.com plus the phrase as a weaker signal, and label it so.
+TikTok's search suggestions only show in the app. Ask the owner, once, to type 5 seed words into TikTok search and screenshot the suggestions and the top results. Record them as given. If they can't, use Google results for site:tiktok.com plus the phrase as a weaker signal, and label it so.
 
 ## Phase 3: Check what ranks
 
@@ -48,7 +48,7 @@ Never stuff phrases; one phrase per video.
 
 ```
 ## TikTok search phrases: [date]
-Source of suggestions: [app screenshots from Rory / Google site search]
+Source of suggestions: [app screenshots from the owner / Google site search]
 | Phrase | Seen in | Who ranks now | Gap | Video idea | On-screen text |
 Note: TikTok doesn't publish search ranking; this is our reading [T16].
 ```

@@ -1,6 +1,6 @@
 # LinkedIn format specs
 
-Sizes, lengths and limits for the salon's LinkedIn Page and for posts Rory or Katie publish as themselves. Source codes refer to `li-sources.md`. Where LinkedIn publishes no figure, the line says "practical".
+Sizes, lengths and limits for the salon's LinkedIn Page and for posts the owners publish as themselves. Source codes refer to `li-sources.md`. Where LinkedIn publishes no figure, the line says "practical".
 
 ## 1. Text post
 
@@ -73,8 +73,8 @@ You can't post straight to LinkedIn's immersive video feed; it picks videos by q
 
 - Articles: long-form, from "Write article". Practical length 600 to 1,500 words.
 - Page newsletter: the Page needs more than 150 followers to be evaluated, plus recent original posts and good standing [L17]. Not available to the salon's Page yet (1 follower, D3).
-- A personal newsletter from Rory or Katie is open to all members [L17]; their decision.
+- A personal newsletter from the owners is open to all members [L17]; their decision.
 
 ## 7. Scheduling
 
-Page admins can save drafts and schedule posts in LinkedIn [L4]. Metricool can also schedule to the Page. Either way: Rory approves the exact post first.
+Page admins can save drafts and schedule posts in LinkedIn [L4]. Metricool can also schedule to the Page. Either way: the approver approves the exact post first.

@@ -38,8 +38,8 @@ This skill was written for a shop that sells online. Read its words this way for
 | Wishlist, stock alerts, cart emails | Not available. Use a gift voucher, a booking request form, or a follow-up text only with consent |
 | Sales by channel (online vs in store) | Booking path vs in-salon path (walk-in, counter, phone) |
 
-- The ten objections for a salon, with what usually answers each: Section 9 of the settings file (illustrative until checked with Rory and the therapists).
-- **Respond mode** for social comments and messages runs through the channel comment skill (`ig-comment`, `fb-comment`, `tt-comment`, `li-comment`), which sets the platform's tone, length and limits; this skill decides which objection is being raised and logs it to Card A. Replies are drafts until Rory says yes.
+- The ten objections for a salon, with what usually answers each: Section 9 of the settings file (illustrative until checked with the owner and the therapists).
+- **Respond mode** for social comments and messages runs through the channel comment skill (`ig-comment`, `fb-comment`, `tt-comment`, `li-comment`), which sets the platform's tone, length and limits; this skill decides which objection is being raised and logs it to Card A. Replies are drafts until the approver says yes.
 - Head office controls ellabache.com.au and the booking widget: a fix there is a request to head office, listed under Business levers.
 
 Worked salon example (Create mode, the Signature Facial row on /facials-hobart, 28/11/2026): `references/worked-example-ella-bache.md`.
@@ -229,6 +229,7 @@ Offer to rerun the audit after changes go live and compare the scores with the n
 
 ## How this skill works with the F.I.B.S. cards and the character lens
 When used with the F.I.B.S. cards (fibs-offer-research, fibs-headline-writing, fibs-story-telling, fibs-offer-crafting) and content-storytelling-character-arc, this skill **adds a branch and overrides nothing**.
+- **At a campaign's stage 1 (research and brainstorm, 5.1.0):** keep all ten objections in their ranked order (codes `O1` to `O10`, the objection's own number), each with every answer worth trying (`O3-a`, `O3-b` …). An answer that depends on a business lever or an unconfirmed fact stays, with a FLAG and the fix. Rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/brainstorm-and-handover.md`.
 - **Evidence (Step 3)** reuses Card A: Search Console questions, reviews, the fan-out table and the Empathy Map. Card A tags each finding with an objection number and evidence strength.
 - **In-person answers (Step 4)** are captured once in Card A and reused by Cards C and D.
 - **Ranking (Step 5)** feeds Card B's "3 Objections" and Card D's "All obstacles are gone", 3 Choices Close and FAQ P.S.

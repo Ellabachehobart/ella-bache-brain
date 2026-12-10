@@ -21,6 +21,9 @@ The method stays the same when the facts underneath change. Follow the robustnes
 - If a tool or source fails, use its substitute and record that. The card step still happens.
 - Labels: [CHECK] / [OWNER] / [UNVERIFIED] for facts to confirm; ⟦ILLUSTRATIVE⟧ for invented example detail; real snapshot data carries its source and date.
 
+## Stage 1: keep every option (5.1.0)
+This card runs in stage 1, research and brainstorm (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/brainstorm-and-handover.md`). Every step and field below still runs, in order. What changes: nothing is narrowed to one answer. Keep every usable option the card produces, give each a code (stories `C-S1`, `C-S2` …), and write any rule it breaks as a FLAG with a fix beside it instead of dropping it. Flags are cleared in production, before anything goes live.
+
 ## Where this card's inputs come from (5.0.0)
 
 This card runs at the **campaign** layer (content-method.md Section 1), from the campaign record in Notion **Campaigns**: the brief, the lens full pass, the Card A sheet (Research Library, dated) and the ranked objections. It writes its output back to the campaign record so every piece record can cite it. It reads only the hub and the content spoke's own material, never the Growth System or another spoke's reports.
@@ -169,14 +172,14 @@ Record the narrator's own words. Mark any answer you rephrased.
 ## How to work
 1. Read the Cards A and B outputs and fill in the input table above. List any gaps.
 2. Interview the narrator (or ask the owner to). With no answers yet, build the skeleton with [NEEDS TRUE DETAIL] markers. Don't write a finished-sounding story from invented facts.
-3. Fill in the Story Template (Side 2) from the true answers.
-4. Write the finished story in the brand voice, at a length that suits the channel.
-5. Run the Checklist and fix anything scored "no".
+3. Fill in the Story Template (Side 2) from the true answers. Build **at least 2 stories or story angles** (`C-S1`, `C-S2` …): a different narrator, scene, profile or villain face each, where the material supports it. Fill a template for each.
+4. Write each story in the brand voice, at a length that suits the channel.
+5. Run the Checklist on each story and fix what can be fixed. Anything still scored "no" stays, with a FLAG and what it needs.
 6. Run a claim check: each fact, where it came from (the interview, a document), and whether it has permission.
 7. Mark it "first draft: edit tomorrow".
 
 ## Side 2: read the guide before filling it in
-**Always read `references/side-2-field-guide.md` before filling in the template.** It explains each blank (what it's looking for, where it comes from, good and bad answers). `references/worked-example-ella-bache.md` is the salon's own worked example (Our Signature Experience, first salon run 28/11/2026, draft until Rory's yes): it is the standard to match. `references/worked-example-icon-footwear.md` stays as an older reference from another business (Icon Footwear, cork footbeds); none of its facts apply to the salon.
+**Always read `references/side-2-field-guide.md` before filling in the template.** It explains each blank (what it's looking for, where it comes from, good and bad answers). `references/worked-example-ella-bache.md` is the salon's own worked example (Our Signature Experience, first salon run 28/11/2026, draft until the approver's yes): it is the standard to match. `references/worked-example-icon-footwear.md` stays as an older reference from another business (Icon Footwear, cork footbeds); none of its facts apply to the salon.
 
 Salon settings for this card (narrators, villain rules, emotional lines, health outcomes): `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Sections 6 and 8. Client stories need written consent; before-and-after images need written consent and head-office approval (`ella-bache-hobart.md` Section 5).
 
@@ -241,11 +244,12 @@ ____
 ```
 (The card prints "INCITING INCEDENT", "my word" and "one the inside". In finished copy, write "my world" and "on the inside".)
 4. **Arc map**: each of the 14 beats, with the line of the story that delivers it, or "not used (no true equivalent)".
-5. **Finished story**: in the brand voice. Give a short version (about 150 words, for email or social) and a full version (about 350–500 words, for a web page or video script).
+5. **Each story (at least two)**: in the brand voice, each with its code. Give a short version (about 150 words, for email or social) and a full version (about 350–500 words, for a web page or video script), and a note on where it could work best (Reel, blog, email, LinkedIn and so on). No single story is recommended: all go forward.
 6. **Checklist scorecard**: the card's 7 checks plus the 3 craft checks, each with yes, partly or no and a fix.
 7. **Claim and permission check**, plus a list of [NEEDS TRUE DETAIL] items.
 8. **Questions for the owner**: for each one, the blank it fills and why it's needed.
-9. **Handoff**: "Ready for Card D: Offer Crafting." Card D's Transition opens with the Lesson Learned and recaps their pain or hope and the desired end result.
+9. **Codes**: every story with its code and exact words (both versions), for the code index in the handover.
+10. **Handoff**: "Ready for Card D: Offer Crafting." Card D's Transition opens with the Lesson Learned and recaps their pain or hope and the desired end result.
 
 ## Notes on the card
 - **"Blacky"**: confirmed by the owner (27 Nov 2026). It's part of the storytelling persona: the sidekick, a real person involved in the storyteller's story.

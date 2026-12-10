@@ -38,7 +38,7 @@ Length: start at 15 to 35 seconds for education and adjust from our own average 
 - First line repeats the point in searchable words: "Hydrating facial in Hobart: what happens in 60 minutes".
 - Then one useful detail and the next step: "Book the Help Me Hydrate facial by calling (03) 6234 2379."
 - 3 to 5 relevant hashtags at the end, local and topical (#hobart #tasmania #facial #skincare #ellabache). Not a TikTok rule; hashtags are a signal TikTok names [T1].
-- No emoji (Rory's rule). No em dashes. Australian English.
+- No emoji (the business's rule). No em dashes. Australian English.
 - No "link in bio" unless the profile actually shows a link (needs a Verified Business Account [T14]).
 
 ## 6. Calls to action: TikTok-safe and not

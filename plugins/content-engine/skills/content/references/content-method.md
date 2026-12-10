@@ -6,45 +6,53 @@ The method skills came from Icon Footwear's content system (backward design, the
 
 ## 0. Where content sits: a spoke, not the hub
 
-The business is the hub: verified facts (`ella-bache-business`), the rules every spoke obeys (brand voice, `skin-care-expert`, CLAUDE.md in the ella-bache-brain repo) and Rory's decisions (Notion **Decisions**). Content is one spoke. Growth, website and search, Google profile, ads, operations and money are others.
+The business is the hub: verified facts (`ella-bache-business`), the rules every spoke obeys (brand voice, `skin-care-expert`, CLAUDE.md in the ella-bache-brain repo) and the owner's decisions (Notion **Decisions**). Content is one spoke. Growth, website and search, Google profile, ads, operations and money are others.
 
 - Content reads **only** the hub and its own material (content strategy, research library, campaigns, pieces). Nothing else is an input.
-- Content never takes another spoke's output as an input or a check: no client-path stage, growth lever, growth review, SEO report or ad result goes into a brief, a card, a piece record or a gate. If Rory has decided something because of another spoke ("this quarter we push rebooking"), it is in **Decisions**, and content reads it from there as the business's decision.
-- Content hands its findings (the four-R scorecard, what clients said) to Rory, not to another spoke.
-- Where content needs something from another area, it asks Rory in one short question.
+- Content never takes another spoke's output as an input or a check: no client-path stage, growth lever, growth review, SEO report or ad result goes into a brief, a card, a piece record or a gate. If the owner has decided something because of another spoke ("this quarter we push rebooking"), it is in **Decisions**, and content reads it from there as the business's decision.
+- Content hands its findings (the four-R scorecard, what clients said) to the owner, not to another spoke.
+- Where content needs something from another area, it asks the owner in one short question.
 
 Notion home: page **Content (spoke)** in the Ella Baché Brain (`method-settings-ella-bache.md` Section 11 lists the databases).
 
 ## 1. The order (never skipped, never reordered)
 
-**A campaign can be one post.** "Campaign" means the thinking behind the words (who it's for, what we'll say, which objections it answers), not the size. A one-post campaign is normal and fine: its brief is short, its content map has one line, and Rory gives **one yes on the campaign and the exact words together**. A campaign with two or more pieces gets the yes on the campaign first, then on each piece's words.
+**A campaign can be one post.** "Campaign" means the thinking behind the words (who it's for, what we'll say, which objections it answers), not the size. A one-post campaign is normal and fine: its brief is short and its board is small. It still runs all three stages below; the approver may give the cluster yes and the yes on the exact words together.
 
-Content runs in three layers. A layer can only use what the layer above it has. **No channel wording is written until its piece record passes the method check (Section 4).**
+**A campaign runs in three stages (5.1.0).** The steps and cards are unchanged; what changed is that planning keeps every option instead of narrowing to one, and grouping is its own stage:
+1. **Stage 1, research and brainstorm** (steps 1 to 6): every step keeps every usable option, each with a code; rules are flags, not cuts; it ends with the full handover (nothing summarised) and Approval 1. Rules: `brainstorm-and-handover.md`.
+2. **Stage 2, clustering** (step 6b): `content-cluster-board` groups the approved options on a Whiteboard; the team moves, links and adds; Approval 1b.
+3. **Stage 3, production** (steps 7 to 14): pieces are made from the approved clusters.
+
+Content runs in three layers. A layer can only use what the layer above it has. **No channel wording is written until its piece record passes the method check (Section 4).** Stage 1 may still include suggested words to help people picture an idea; those are options, not final words.
 
 | Layer | Step | What happens | Owner skill | Output |
 |---|---|---|---|---|
-| Foundations (once a quarter) | F | Content statement, the audiences content speaks to, narrators and chords, the ten objections, the research library | Notion page "Content strategy (foundations)"; `method-settings-ella-bache.md` Sections 6 and 9; `fibs-offer-research` | Confirmed foundations (Rory's yes) |
-| Campaign (one post or many) | 1. Plan | Outcome, the audience, four-R baselines, the situation, the weakest R | `backward-design-content` (full brief) | Campaign brief |
+| Foundations (once a quarter) | F | Content statement, the audiences content speaks to, narrators and chords, the ten objections, the research library | Notion page "Content strategy (foundations)"; `method-settings-ella-bache.md` Sections 6 and 9; `fibs-offer-research` | Confirmed foundations (the approver's yes) |
+| Campaign (one post or many) | 1. Plan | Outcome, the audience, the situation, all four Rs (measure, expected band, salon-level baselines for Response and Results, fix if weak, how Results are traced) | `backward-design-content` (full brief) | Campaign brief |
 | | 2. Shape | Narrator and which side of them, arc, shape, audience job per piece, ship and burnout check | `content-storytelling-character-arc` (full pass) | Lens brief |
 | | 3. Research | Client fears, dreams, own words, burning questions, reviews, competitors, cast, empathy map, objection tags | `fibs-offer-research` (Card A), reusing the Research Library sheet if it is under 90 days old and for the same audience | Card A sheet |
 | | 4. Objections | Rank the ten objections for this campaign; decide who can fix each (copy, site-wide, business lever, visibility) | `online-objection-handling` | Ranked list and placement |
-| | 5. Message | Headline and promise options (Card B), true story (Card C, only with a real narrator who agrees), close (Card D, for every Conversion piece) | `fibs-headline-writing`, `fibs-story-telling`, `fibs-offer-crafting` | Cards B to D |
-| | 6. Map | Every piece: channel, audience job, objections it answers, date | `backward-design-content` Step 4 | Content map |
-| | **Approval 1** | **Rory's yes on the campaign: who it's for, what we'll say, the map** | Campaigns database, Status Approved, Approved on | Approved campaign |
-| Piece (per post, email, page) | 7. Record | A piece record inherited from the campaign (Section 4) | `references/piece-record.md` | Piece record |
+| | 5. Message | Every headline, callout, sub-headline and deck copy option (Card B), stories (Card C, only with a real narrator who agrees), versions of the close (Card D, for every Conversion piece), all kept with codes and flags | `fibs-headline-writing`, `fibs-story-telling`, `fibs-offer-crafting` | Cards B to D |
+| | 6. Idea map | Every possible piece: channel or format, audience job, objections it could answer; as many as the options support | `backward-design-content` Step 4 | Idea map |
+| | 6a. Handover | The full stage 1 working as written, a code index (exact words), the flags list, open questions | `brainstorm-and-handover.md` Section 4 | Handover (campaign page) |
+| | **Approval 1** | **The approver's yes on the handover**, after reading every comment on it | Campaigns database, Status Approved, Approved on | Approved handover |
+| Clusters (stage 2) | 6b. Cluster | Claude suggests clusters from the code index on one Whiteboard page; the team moves, links and adds; Claude reads the board back into the cluster list | `content-cluster-board` | Cluster list |
+| | **Approval 1b** | **The approver's yes on the cluster list**; it becomes the campaign's content map for production | Campaign page, cluster list section | Approved clusters |
+| Piece (per post, email, page) | 7. Record | A piece record inherited from the campaign and its cluster (Section 4) | `references/piece-record.md` | Piece record |
 | | 8. Lens quick pass | Six one-line answers, checked against the campaign | `content-storytelling-character-arc` | Six lines in the record |
 | | 9. Method check | `scripts/check_method.py` on the record. Fails = stop | The script | PASS |
-| | 10. Write | The channel version, written **from the cards**: Card B says what the opening must say, the hook skill makes it work on the platform; Card A's own words; Card D's close for Conversion | The channel skill (`ig-*`, `fb-*`, `tt-*`, `li-*`, `repurpose`) | Draft |
-| | 11. Check | Channel score (gate 0 re-runs the method check), claims, card checklists | Channel scoring file and script | Scored draft |
-| | **Approval 2** | **Rory's yes on the exact words** | Pieces database, Status Approved | Approved words |
+| | 10. Write | The channel version, written **from the cluster's codes**: its Card B options say what the opening must say, the hook skill makes it work on the platform; Card A's own words; its Card D close for Conversion | The channel skill (`ig-*`, `fb-*`, `tt-*`, `li-*`, `repurpose`) | Draft |
+| | 11. Check | Channel score (gate 0 re-runs the method check), claims, card checklists, and every stage 1 flag on the codes used cleared | Channel scoring file and script | Scored draft |
+| | **Approval 2** | **The approver's yes on the exact words** | Pieces database, Status Approved | Approved words |
 | | 12. Design | Approved words into Canva | `canva-design` | Approved design |
 | | 13. Schedule | Send for review in Metricool | The channel skill | Post in Metricool |
-| | 14. Measure | Four-R scorecard to Rory; what clients said back into Card A | `backward-design-content` Step 7, fed by the analyze skills | Scorecard and lessons |
+| | 14. Measure | Four-R scorecard to the owner; what clients said back into Card A | `backward-design-content` Step 7, fed by the analyze skills | Scorecard and lessons |
 
 ## 2. Routing: three questions, asked in this order before any channel skill opens
 
 1. **Is it operational?** Opening hours, closures, a comment, message or review reply, a booking message. If yes: the operational path (below). Nothing else counts as operational.
-2. **Which campaign is it part of?** Approved: go to the piece layer. Drafted but not approved: finish it and ask for Approval 1. None: build the campaign first; if it's a single post, that is a one-post campaign, and the campaign and the words go to Rory together. The ongoing series (skin education, client questions, meet the therapist, client stories, Skin Journal) are campaigns too, each with a brief refreshed each quarter, so a single post always has a home.
+2. **Which campaign is it part of?** Clusters approved (Approval 1b): go to the piece layer. Handover approved but not yet clustered: run stage 2 (`content-cluster-board`). Drafted but not approved: finish stage 1 and ask for Approval 1. None: build the campaign first; a single post is a one-post campaign and still runs the three stages. The ongoing series (skin education, client questions, meet the therapist, client stories, Skin Journal) are campaigns too, each with a brief refreshed each quarter, so a single post always has a home.
 3. **What job does the piece do?** The job decides the cards, never the length of the piece:
 
 | Audience job | Typical pieces | Cards | Usually must answer |
@@ -54,12 +62,12 @@ Content runs in three layers. A layer can only use what the layer above it has. 
 | Branding: the relationship | Meet the therapist, client stories, newsletters, LinkedIn | A, B, C | 7, 5 |
 | Obsession: people who already came | Aftercare, rebooking texts, review asks, thank-you messages | A and the objections | 3, 8, 4 |
 
-**The operational path** skips the campaign layer, never the hub: verified facts, brand voice, claims rules and Rory's approval still apply, and replies run through `online-objection-handling` Respond mode so each question asked goes back into Card A. Its piece record has Audience job "Operational".
+**The operational path** skips the campaign layer, never the hub: verified facts, brand voice, claims rules and the approver's approval still apply, and replies run through `online-objection-handling` Respond mode so each question asked goes back into Card A. Its piece record has Audience job "Operational".
 
 **Rules that close the old gaps**
 - There is no "quick mode" for content any more. A short post is not a reason to skip a card.
 - An offer is always Conversion, however short.
-- An existing draft, a pasted idea, a head office post or an earlier caption is **research**: it goes into Card A (as listening or competitor material) or the content map. It is never the starting text. The record's "Starting text" field is always "none".
+- An existing draft, a pasted idea, a head office post or an earlier caption is **research**: it goes into Card A (as listening or competitor material) or the idea map. It is never the starting text. The record's "Starting text" field is always "none".
 - A channel request ("write a TikTok about brows", "caption for vouchers") still starts at question 2. If no approved campaign exists, say so and offer to build it.
 - A step that can't be done (no data, no reviews, no therapist answer) still runs and is marked NOT FOUND or [TO CONFIRM] with the reason, so the gap is visible.
 
@@ -87,13 +95,15 @@ An existing piece that isn't working: backward design "Reviewing existing conten
 | Platform rules, specs, ranking and scores | Each channel's own reference files (`fb-*`, `tt-*`, `li-*`, and the Instagram files) | That channel's skills |
 | Designs (images, carousels, covers, documents) in Canva | `canva-design`; sizes stay in each channel's spec file | Channel content skills, after the words are approved |
 | Moving one idea between channels | `repurpose` and `repurpose-playbook.md` | All channels |
+| Keeping every option, codes, flags and the handover (stage 1) | `brainstorm-and-handover.md` | Every method skill |
+| Clusters and the board (stage 2) | `content-cluster-board` | Production (stage 3), calendars |
 | The piece record and the method check | `piece-record.md`, `scripts/check_method.py` | Every channel content skill, every scoring script |
 | Website and SEO | `ella-bache-hobart-seo`; Google profile: `ella-bache-local-seo` | Website and Google pieces |
 
 Where two files used to cover the same ground:
 - **The core message brief** (`repurpose-playbook.md`) is the per-piece summary of an approved campaign's brief, used when one idea moves between channels. It is not a substitute for the campaign brief.
 - **Channel strategy pillars** (`ig-strategy`, `fb-strategy`, `tt-strategy`, `li-strategy`) come from the content foundations (audiences, narrators, universe), not invented per channel.
-- **Calendars** (`ig-calendar`, `fb-calendar`, `tt-calendar`, `li-calendar`) place the pieces of approved campaigns' content maps; they never invent pieces outside a campaign.
+- **Calendars** (`ig-calendar`, `fb-calendar`, `tt-calendar`, `li-calendar`) place the pieces of approved campaigns' content maps (the approved cluster lists); they never invent pieces outside a campaign.
 - **Competitor research** (`ig-competitor`, `fb-competitor`, `tt-competitor`, `li-competitor`) supplies Card A's competitor step; it isn't separate research.
 - **TikTok search** (`tt-search`) and Search Console questions supply Card A's vocabulary, burning questions and fan-out check.
 - **Comment replies** keep each platform's rules; the objection skill's Respond mode adds the objection label and logs the gap back to Card A.
@@ -101,22 +111,26 @@ Where two files used to cover the same ground:
 
 ## 4. Gates that can't be skipped
 
+These gates apply in **stage 3, production**, to the words that will go live. In stage 1 nothing is blocked or cut: a rule an option breaks is written as a flag beside it (`brainstorm-and-handover.md` Section 2), and the flag is cleared here, before publishing.
+
 1. **The piece record** (`piece-record.md`): every field filled, or marked NOT FOUND / [TO CONFIRM] with a reason. Never blank.
-2. **The method check** (`scripts/check_method.py <record>`): BLOCKS if a field is missing, the campaign is not approved (except Operational), Card A is over 90 days old, a Conversion piece has no Card D, the starting text is anything but "none", or the record's job or objections are not in the campaign's content map.
+2. **The method check** (`scripts/check_method.py <record>`): BLOCKS if a field is missing, the campaign is not approved (except Operational), Card A is over 90 days old, a Conversion piece has no Card D, the starting text is anything but "none", or the record's job or objections are not in the campaign's content map (the approved cluster list).
 3. **Gate 0 in every channel score**: `score_content.py`, `score_facebook.py`, `score_tiktok.py` and `score_linkedin.py` take `--record` and refuse to score without a passing method check. Gate G1 ("never deliver without a score") then stops delivery.
-4. **Notion**: a piece's Method ready box is ticked only after the check passes; only ticked pieces are put in front of Rory.
+4. **Notion**: a piece's Method ready box is ticked only after the check passes; only ticked pieces are put in front of the owner.
 
 ## 5. Rules that always win
 
 The cards' own source order says the law, verified business facts and brand voice change how a step is done, never whether it is done. For Ella Baché that means, in this order:
 1. Australian law and the salon's claims rules (`ella-bache-hobart.md` Section 5, `skin-care-expert`).
 2. The platform's own rules (each channel's reference files).
-3. Rory's standing rules (no emoji, drafts until he says yes, no financial figures unless he asks at the time, short plain language).
+3. The business's standing rules (no emoji, drafts until the approver says yes, no financial figures unless asked for at the time, short plain language).
 4. Verified salon facts.
 5. Brand voice for tone.
 6. The method (cards, lens, backward design, objections) for structure.
 
 The specific places where the original method gives way are listed in `method-settings-ella-bache.md` Section 8.
+
+In stage 1 these rules are applied as **flags**: the option stays, with the rule it breaks and a suggested fix. They decide what can be published, in stage 3, not what can be thought of.
 
 ## 6. Labels used across the method
 

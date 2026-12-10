@@ -1,6 +1,6 @@
 ---
 name: tt-competitor
-description: "TikTok competitor and peer research for Ella Baché Hobart: Hobart competitors (Escape, White Sage and others Rory names) and other Ella Baché franchise salons on TikTok. Public profile checks, formats, hooks, sounds, posting rhythm and what to adapt (never copy). Metricool can't track TikTok competitors, so this is manual. Use for \"TikTok competitors\", \"what are other salons doing on TikTok\"."
+description: "TikTok competitor and peer research for Ella Baché Hobart: Hobart competitors (Escape, White Sage and others the owner names) and other Ella Baché franchise salons on TikTok. Public profile checks, formats, hooks, sounds, posting rhythm and what to adapt (never copy). Metricool can't track TikTok competitors, so this is manual. Use for \"TikTok competitors\", \"what are other salons doing on TikTok\"."
 allowed-tools:
 - Read
 - Write
@@ -24,13 +24,13 @@ allowed-tools:
 
 ## Phase 1: Targets
 
-1. Hobart competitors: Escape and White Sage by default. Ask Rory for each one's TikTok handle; never assume one from a search result.
+1. Hobart competitors: Escape and White Sage by default. Ask the owner for each one's TikTok handle; never assume one from a search result.
 2. Franchise peers (useful because they sell the same treatments under the same brand rules): pick 2 or 3 from `tt-account-baseline.md` Section 2 that post regularly.
 3. 3 to 6 accounts in total.
 
 ## Phase 2: Collect
 
-Metricool doesn't support TikTok competitors. For each account, from its public profile (WebFetch may not load TikTok; if it doesn't, ask Rory for screenshots of the profile grid and 3 recent videos):
+Metricool doesn't support TikTok competitors. For each account, from its public profile (WebFetch may not load TikTok; if it doesn't, ask the owner for screenshots of the profile grid and 3 recent videos):
 - Followers, likes, number of videos, date of the most recent video
 - Posting rhythm in the last 30 days
 - Formats (talking therapist, treatment walk-through, photo posts, trends)
@@ -59,7 +59,7 @@ Record every figure with source and date.
 - **Ideas to adapt (never copy):** their pattern (source), the salon's version passing `tt-content-rules.md` Sections 8 and 9.
 - **What to avoid:** anything they do that breaks TikTok rules (watermarks, intimate waxing, chart songs, laser wording) so the salon doesn't follow it.
 - **Gaps the salon can own:** Observ skin diagnosis, Tasmanian-born team, Hobart weather and skin, acne approach alongside the doctor.
-- **Claims watch (private, for Rory only).**
+- **Claims watch (private, for the owner only).**
 
 ## Phase 5: Deliver
 

@@ -1,6 +1,6 @@
 # Worked example: the six questions on Ella Baché Hobart's Signature Facial
 
-> **Status: first salon run, 28/11/2026. Draft until Rory confirms the chord and the narrator.** The frameworks are Nik Goodner's (@nikgoodner, November 2026); SKILL.md keeps his own account as the examples of each way of thinking. This file shows the same six questions worked on the salon, so the lens can be applied without translating from a creator account each time. Key scores are a starting point from evidence; never treat the chord as confirmed until `method-settings-ella-bache.md` Section 6 says so.
+> **Status: first salon run, 28/11/2026. Draft until the approver confirms the chord and the narrator.** The frameworks are Nik Goodner's (@nikgoodner, November 2026); SKILL.md keeps his own account as the examples of each way of thinking. This file shows the same six questions worked on the salon, so the lens can be applied without translating from a creator account each time. Key scores are a starting point from evidence; never treat the chord as confirmed until `method-settings-ella-bache.md` Section 6 says so.
 
 ## Question 1: Who is telling this?
 Evidence: Metricool Instagram baseline (`content/references/account-baseline.md`, 26/10/2026).
@@ -22,7 +22,7 @@ Suggested chord [TO CONFIRM]: *a Teacher with the spirit of a Storyteller and th
 - Coherence test: with the name covered, the Observ screen, a therapist talking plainly and no spa clichés still read as Ella Baché Hobart.
 
 ## Question 3: Where is the arc?
-Opens a "First facial" chapter: a short series answering a new client's questions, ending with one real client's first Signature (Card C). The real change must come from Rory [TO CONFIRM].
+Opens a "First facial" chapter: a short series answering a new client's questions, ending with one real client's first Signature (Card C). The real change must come from the owner [TO CONFIRM].
 
 ## Question 4: What shape?
 | Format | Lead key | Salon piece |
@@ -30,7 +30,7 @@ Opens a "First facial" chapter: a short series answering a new client's question
 | Breakdown | Teacher | "What actually happens in a 60-minute facial", step by step from Ella Baché's own list |
 | Stance | Pirate | "A facial isn't a nap": one idea per slide, building to the turn (the diagnosis decides what goes in) |
 | Origin, through a client | Storyteller | one client's first Signature on the 7-beat spine, with consent |
-| Framework reveal | | **Not used** with a comment keyword (Rory's rule): point to the phone or the page |
+| Framework reveal | | **Not used** with a comment keyword (the business's rule): point to the phone or the page |
 
 ## Question 5: What job?
 Social pieces: Discovery (Cards A to C, no hard sell). /facials-hobart row and email: Conversion (Cards A to D). After the visit: Obsession, through aftercare and a rebooking text [CHECK what already happens].

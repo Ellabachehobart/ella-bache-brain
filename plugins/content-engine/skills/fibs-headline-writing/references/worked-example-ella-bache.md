@@ -1,6 +1,6 @@
 # Worked example: Ella Baché Hobart, Our Signature Experience (Card B)
 
-> **Status: first salon run, 28/11/2026. Draft until Rory says yes.** This is the salon's standard for a finished Card B. It replaces the Icon Footwear example as the one to match (the Icon file stays as an older reference from another business). Built from `../../fibs-offer-research/references/worked-example-ella-bache.md`. Not approved to publish until the [CHECK], [NEEDS REAL STORY] and [OWNER] items are cleared.
+> **Status: first salon run, 28/11/2026. Draft until the approver says yes.** This is the salon's standard for a finished Card B. It replaces the Icon Footwear example as the one to match (the Icon file stays as an older reference from another business). Built from `../../fibs-offer-research/references/worked-example-ella-bache.md`. Not approved to publish until the [CHECK], [NEEDS REAL STORY] and [OWNER] items are cleared.
 
 ## Four U's set-up
 - **Useful:** a facial built from a look at your skin.

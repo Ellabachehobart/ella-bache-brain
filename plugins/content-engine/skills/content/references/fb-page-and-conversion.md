@@ -1,6 +1,6 @@
 # Facebook Page Setup and the Path to a Booking (Ella Baché Hobart)
 
-The Facebook equivalent of `conversion-pipeline.md` (Instagram bio, link stickers, DMs). Source codes refer to `fb-sources.md`. Any change to the live Page (name, button, photos, settings) is a draft until Rory says yes.
+The Facebook equivalent of `conversion-pipeline.md` (Instagram bio, link stickers, DMs). Source codes refer to `fb-sources.md`. Any change to the live Page (name, button, photos, settings) is a draft until the approver says yes.
 
 ## 1. Paths from Facebook to a booking
 
@@ -20,7 +20,7 @@ The Facebook equivalent of `conversion-pipeline.md` (Instagram bio, link sticker
 | Name | "Ella Baché Hobart" (matches Google and Instagram) | Salon rule; S26 (don't change a name in a way that alters the Page's purpose) |
 | Profile picture | Salon logo, 320 x 320, works inside a circle | S16 |
 | Cover photo | Real salon or team photo (or brand image), 851 x 315 sRGB JPG under 100 KB; nothing important at the bottom left (profile picture overlaps about 40 px on phones) | S16 |
-| Action button | Call or Book (whichever Rory prefers); check what's there now first | S25 |
+| Action button | Call or Book (whichever the owner prefers); check what's there now first | S25 |
 | Category, address, phone, email, hours | Match the `ella-bache-business` skill; one customer email only (hobart@ellabachesalons.com.au) | Salon facts |
 | Website field | ellabachehobart.com.au (the salon's own site), with a UTM | Salon facts |
 | Recommendations | On (they may help Facebook search [S20]); reply to every one | S20 |
@@ -36,7 +36,7 @@ A Page can share its posts into Facebook groups [S29]. Many Hobart community and
 - Read each group's rules first; post only where business posts are allowed.
 - Share genuinely useful posts (an event, a seasonal skin tip), not repeated ads.
 - Never post the same thing in many groups at once (looks like spam; coordinated repetition is a named spam pattern [S11]).
-- Rory approves each group post.
+- The approver approves each group post.
 
 ## 4. UTM tags for Facebook
 

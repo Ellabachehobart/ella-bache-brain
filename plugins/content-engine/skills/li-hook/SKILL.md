@@ -48,5 +48,5 @@ Reject: "Excited to announce", "Agree?", withheld points ("You won't guess what 
 
 ```
 | # | Type | First line | Characters | Score /15 |
-A/B pick: #_ and #_ (why). Facts needing Rory's confirmation: [...]
+A/B pick: #_ and #_ (why). Facts needing the owner's confirmation: [...]
 ```

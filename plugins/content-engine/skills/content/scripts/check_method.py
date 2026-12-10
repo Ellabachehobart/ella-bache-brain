@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Method check for a content piece record (content-engine 5.0.0).
+"""Method check for a content piece record (content-engine 5.1.0).
 
 Reads a piece record (see references/piece-record.md) and prints PASS, or
 BLOCKED with one line per problem. Exit code 0 = PASS, 1 = BLOCKED, 2 = the
@@ -24,6 +24,7 @@ REQUIRED = [
     "lens_world", "lens_arc", "lens_shape", "lens_job", "lens_ship",
     "map_job", "map_objections", "starting_text", "measure", "baseline",
 ]
+OPTIONAL = ["cluster", "codes_used", "flags_cleared"]  # 5.1.0: checked when present
 JOBS = {"discovery", "branding", "conversion", "obsession", "operational"}
 MAY_BE_MISSING = {"card_c", "baseline", "narrator"}
 OPERATIONAL_NA = {"campaign_pieces", "campaign_approved_on", "campaign_link", "card_a",
@@ -37,7 +38,7 @@ def parse_record(text):
     fields = {}
     for line in text.splitlines():
         m = re.match(r"^\s*([a-z_]+)\s*:\s*(.*?)\s*$", line)
-        if m and m.group(1) in REQUIRED and m.group(1) not in fields:
+        if m and (m.group(1) in REQUIRED or m.group(1) in OPTIONAL) and m.group(1) not in fields:
             fields[m.group(1)] = m.group(2)
     return fields
 
@@ -105,9 +106,9 @@ def check_record(text, today=None):
     if not operational:
         approved = parse_date(f["campaign_approved_on"])
         if one_post:
-            pass  # one-post campaign: Rory approves the campaign and the words together
+            pass  # one-post campaign: the approver approves the campaign and the words together
         elif not approved:
-            problems.append("campaign_approved_on: no DD/MM/YYYY date: the campaign needs Rory's approval before any piece is written")
+            problems.append("campaign_approved_on: no DD/MM/YYYY date: the campaign needs the approver's approval before any piece is written")
         elif approved > today:
             problems.append("campaign_approved_on: date is in the future")
         researched = parse_date(f["card_a_researched_on"])
@@ -132,14 +133,21 @@ def check_record(text, today=None):
         hit = next((w for w in other_spokes if w in value.lower()), None)
         if hit:
             problems.append(f"{key}: cites '{hit}', another spoke's output. Content reads only the hub; "
-                            "if Rory decided something because of it, cite the Decisions entry instead")
+                            "if the owner decided something because of it, cite the Decisions entry instead")
+    if "flags_cleared" in f and not operational:
+        fc = f["flags_cleared"].strip().lower()
+        if not (fc.startswith("yes") or fc.startswith("none")):
+            problems.append("flags_cleared: every stage 1 flag on the codes used must be cleared (write 'yes: how') or 'none'")
+    for key in ("cluster", "codes_used"):
+        if key in f and not operational and (is_missing(f[key]) or is_na(f[key])):
+            problems.append(f"{key}: name the approved cluster and the stage 1 codes this piece uses")
     if not numbers(f["objections_answered"]):
         problems.append("objections_answered: name at least one objection by number (1 to 10)")
     lj = f["lens_job"].strip().lower()
     if job in JOBS and job not in lj:
         problems.append("lens_job: should name the same audience job as audience_job")
     if not operational and "[to confirm]" in f["narrator"].lower():
-        problems.append("narrator: still [TO CONFIRM]; the piece can be drafted but cannot go to Rory until the narrator has agreed")
+        problems.append("narrator: still [TO CONFIRM]; the piece can be drafted but cannot go to the owner until the narrator has agreed")
     return problems
 
 

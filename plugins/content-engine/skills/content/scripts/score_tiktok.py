@@ -180,7 +180,7 @@ def check(text: str, photo: bool = False, verified: bool = False) -> dict:
     emoji = EMOJI_RE.findall(public)
     gates["no_emoji"] = not emoji
     if emoji:
-        add("block", f"{len(emoji)} emoji", "Remove all emoji (Rory's standing rule)", "Salon rule")
+        add("block", f"{len(emoji)} emoji", "Remove all emoji (the business's standing rule)", "Salon rule")
 
     # TG3 engagement tricks
     tricks = [d for p, d in TRICK_PATTERNS if re.search(p, public, re.I)]
@@ -247,7 +247,7 @@ def check(text: str, photo: bool = False, verified: bool = False) -> dict:
             gates["disclosure"] = False
             add("block", "Creator content about a clinical treatment (IPL, laser, hair removal, peels, microneedling, microdermabrasion)", "TikTok's Branded Content Policy prohibits cosmetic clinic and medical treatment promotion by creators; choose waxing, brows, lashes, nails, tan, makeup or vouchers", "T7")
         elif CREATOR_GREY.search(public):
-            add("high", "Creator content about facials", "Grey area under TikTok's 'cosmetic clinics' rule; only with Rory's informed yes", "T7")
+            add("high", "Creator content about facials", "Grey area under TikTok's 'cosmetic clinics' rule; only with the owner's informed yes", "T7")
     elif PROMO_RE.search(public):
         if not disc or disc.startswith("none"):
             add("high", "Promotes the salon but the 'Your brand' disclosure isn't noted", "Turn on Disclose commercial content > Your brand; add 'disclosure: your brand' to the notes", "T3, T6")
@@ -330,7 +330,7 @@ def check(text: str, photo: bool = False, verified: bool = False) -> dict:
 
     # Housekeeping
     if "[TO CONFIRM" in everything:
-        add("high", "Placeholder [TO CONFIRM] still in the text", "Confirm the fact with Rory before posting", "Plugin rule")
+        add("high", "Placeholder [TO CONFIRM] still in the text", "Confirm the fact with the owner before posting", "Plugin rule")
     if re.search(r"Ella\s+Bache\b", public):
         add("low", "'Ella Bache' without the accent", "Write 'Ella Baché'", "ella-bache-hobart.md 3")
     if not onscreen and not photo:

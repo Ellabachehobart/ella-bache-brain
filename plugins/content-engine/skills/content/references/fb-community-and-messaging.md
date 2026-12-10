@@ -19,12 +19,12 @@ The Facebook equivalent of `comment-responder.md`, plus Messenger and Page recom
 - Reply to every question and booking enquiry within one business day; aim for the first hour after posting.
 - Questions about price, a skin problem, or anything personal: reply publicly with a short helpful line, then offer to continue by message ("We've sent you a message with the details").
 - Medical-sounding comments: kind, no diagnosis, no promises; GP or dermatologist first; the salon works alongside their doctor.
-- Complaints: apologise once, publicly and briefly, then move to message or phone; tell Rory the same day.
+- Complaints: apologise once, publicly and briefly, then move to message or phone; tell the owner the same day.
 - Never knock a competitor. Never argue.
-- Don't reply with bait ("Thanks! Tag a friend!"). Don't reply with emoji (Rory's rule).
-- Drafts only: replies go to Rory for approval unless he has said a type of reply can go straight out.
+- Don't reply with bait ("Thanks! Tag a friend!"). Don't reply with emoji (the business's rule).
+- Drafts only: replies go to the owner for approval unless they have said a type of reply can go straight out.
 
-## 2. Moderation settings to recommend (Rory decides; these change Page settings)
+## 2. Moderation settings to recommend (the owner decides; these change Page settings)
 
 | Setting | What it does | Path | Source |
 |---|---|---|---|
@@ -32,7 +32,7 @@ The Facebook equivalent of `comment-responder.md`, plus Messenger and Page recom
 | Profanity filter | Hides comments with commonly reported offensive words | Settings > Followers and public content > Hide posts and comments with profanity | S23 |
 | Comment ranking | Keep on (needed to sort hidden comments) | Settings > Followers and public content > Show most relevant comments first | S23 |
 
-Suggested starter blocked-word list for the salon (Rory to approve): competitor names only if spam about them becomes a problem; scam phrases ("crypto", "investment opportunity", "DM me to earn", "click my profile"); slurs. Hiding is safer than deleting for borderline comments: the writer doesn't know.
+Suggested starter blocked-word list for the salon (the owner to approve): competitor names only if spam about them becomes a problem; scam phrases ("crypto", "investment opportunity", "DM me to earn", "click my profile"); slurs. Hiding is safer than deleting for borderline comments: the writer doesn't know.
 
 ## 3. Messages (Messenger)
 
@@ -42,7 +42,7 @@ Suggested starter blocked-word list for the salon (Rory to approve): competitor 
 | Saved replies | Stored answers in Meta Business Suite | S24 |
 | Very responsive badge | Shown when, over the last 7 days, response rate is 90% and response time is 15 minutes | S24 |
 
-**Instant reply draft (Rory to approve before it's switched on):**
+**Instant reply draft (the owner to approve before it's switched on):**
 ```
 Hi, thanks for messaging Ella Baché Hobart. We reply during opening hours: Mon 9 to 4, Tue and Wed 9 to 5:30, Thu and Fri 9 to 6, Sat 9 to 2. To book straight away, call (03) 6234 2379.
 ```
@@ -65,9 +65,9 @@ The 15-minute badge standard is hard for a busy salon floor. Don't promise it; a
 
 **Rules:**
 - Ask happy clients to recommend the salon on Facebook the same way as Google: a plain request after the visit, never in exchange for anything (incentivised reviews can mislead under the Australian Consumer Law).
-- Reply to every recommendation and review (draft for Rory): thank by first name, mention the treatment only if they did, never reveal anything they didn't share.
-- Negative review: apologise for the experience, no argument, no details of their treatment in public, invite them to call or message; flag to Rory.
-- Fake or abusive review: report it (S20); don't reply in anger; Rory decides.
+- Reply to every recommendation and review (draft for the owner): thank by first name, mention the treatment only if they did, never reveal anything they didn't share.
+- Negative review: apologise for the experience, no argument, no details of their treatment in public, invite them to call or message; flag to the owner.
+- Fake or abusive review: report it (S20); don't reply in anger; the owner decides.
 - Never post reviews as the salon's own words; quote real reviews word for word with first name only if the client agreed.
 
 ## 5. Review and comment reply examples

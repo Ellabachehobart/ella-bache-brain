@@ -1,6 +1,6 @@
 # Worked example: objections for Ella Baché Hobart's Signature Facial (Create mode)
 
-> **Status: first salon run, 28/11/2026. Draft until Rory says yes.** Shows Steps 1 to 7 for a treatment row on /facials-hobart. Evidence is a dated snapshot.
+> **Status: first salon run, 28/11/2026. Draft until the approver says yes.** Shows Steps 1 to 7 for a treatment row on /facials-hobart. Evidence is a dated snapshot.
 
 **Goal and stage:** success is a booking (widget under Facials, or a call). The stage is the treatment row and FAQ on /facials-hobart, and the layer is per item, plus the site-wide trust and booking blocks.
 

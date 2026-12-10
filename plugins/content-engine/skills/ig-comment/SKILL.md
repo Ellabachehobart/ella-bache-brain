@@ -13,7 +13,7 @@ allowed-tools:
 
 ## Step 0: replies are operational pieces
 
-Replies to comments, messages and reviews are the **operational path** (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 2): no campaign, but the hub still applies (verified facts, brand voice, claims rules, Rory's approval). For a batch of replies, one piece record with `audience_job: Operational` and `campaign: OPERATIONAL` covers the batch. Each doubt about booking is named with `online-objection-handling` Respond mode and logged back to Card A. A reply that turns into an offer or a promotion is not operational: it needs an approved campaign.
+Replies to comments, messages and reviews are the **operational path** (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 2): no campaign, but the hub still applies (verified facts, brand voice, claims rules, the approver's approval). For a batch of replies, one piece record with `audience_job: Operational` and `campaign: OPERATIONAL` covers the batch. Each doubt about booking is named with `online-objection-handling` Respond mode and logged back to Card A. A reply that turns into an offer or a promotion is not operational: it needs an approved campaign.
 
 ## Before you start
 
@@ -21,8 +21,8 @@ Replies to comments, messages and reviews are the **operational path** (`${CLAUD
 2. Load the `skin-care-expert` skill before answering any skin, product or treatment question.
 3. Load the `ella-bache-brand-voice` skill (Skill tool) and apply it: it is the salon's brand voice. Section 3 of `ella-bache-hobart.md` adds the social-media rules that sit on top of it (no emoji, no exclamation marks).
 4. Never state prices, availability or offers unless the user confirmed them: write `[TO CONFIRM]`.
-5. Australian English, no em dashes, no emoji (Rory's standing rule).
-6. **Content method:** when a comment, message or review raises a doubt about booking (price, trust, "is it right for my skin", "will it hurt"), use `online-objection-handling` Respond mode to name the objection (1 to 10), then log it in Card A's Empathy Map (Listening) and the content-gap list. This skill still sets the reply's tone, length and platform rules. Replies are drafts until Rory says yes.
+5. Australian English, no em dashes, no emoji (the business's standing rule).
+6. **Content method:** when a comment, message or review raises a doubt about booking (price, trust, "is it right for my skin", "will it hurt"), use `online-objection-handling` Respond mode to name the objection (1 to 10), then log it in Card A's Empathy Map (Listening) and the content-gap list. This skill still sets the reply's tone, length and platform rules. Replies are drafts until the approver says yes.
 
 
 # IG Comment: reply strategy and drafts

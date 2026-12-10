@@ -1,6 +1,6 @@
 # TikTok: creators, gifted posts, giveaways and paid promotion
 
-Source codes refer to `tt-sources.md`. Australian disclosure rules (`ella-bache-hobart.md` Section 5) always apply as well. Not legal advice: flag anything uncertain for Rory.
+Source codes refer to `tt-sources.md`. Australian disclosure rules (`ella-bache-hobart.md` Section 5) always apply as well. Not legal advice: flag anything uncertain for the owner.
 
 ## 1. Creators and gifted treatments (branded content)
 
@@ -8,13 +8,13 @@ Source codes refer to `tt-sources.md`. Australian disclosure rules (`ella-bache-
 
 **What TikTok does not allow as branded content [T7]:** "Cosmetic clinics, including tattoo services, laser hair removal services and cosmetics making medicinal claims", and "Any medical institutions, treatments or devices".
 
-What this means for the salon (our reading; check with Rory before any deal):
+What this means for the salon (our reading; check with the owner before any deal):
 
 | Service | Gifted or paid creator post on TikTok |
 |---|---|
 | SHR/IPL hair reduction | Not allowed (TikTok names laser hair removal; IPL hair reduction is the same category to a reviewer) |
 | SHR/IPL skin, microneedling, peels, microdermabrasion, LED, clinical facials | Not allowed (cosmetic clinic or medical treatment) |
-| Facials generally | Grey area ("cosmetic clinic"); treat as not allowed unless Rory reads the policy and accepts the risk |
+| Facials generally | Grey area ("cosmetic clinic"); treat as not allowed unless the owner reads the policy and accepts the risk |
 | Waxing, brows, lashes, nails, spray tan, makeup, formal packages, gift vouchers, Ella Baché products (no medicinal claims) | Allowed, with Branded content on |
 
 A creator's own unpaid, unrewarded review is not branded content.
@@ -27,7 +27,7 @@ A creator's own unpaid, unrewarded review is not branded content.
 
 TikTok's general guidelines have no separate giveaway rulebook for non-Shop accounts. What applies:
 - **Not recommended:** "false incentives" for following and "Like-for-like" promises [T2]. So "Follow and like to enter" risks the video not being shown. Use: "Tell us in the comments [a real answer] to enter."
-- **Tasmanian law [S31]:** free to enter, or a trade promotion linked to a normal purchase. Limit to Tasmanian residents 18+ unless Rory has checked other states.
+- **Tasmanian law [S31]:** free to enter, or a trade promotion linked to a normal purchase. Limit to Tasmanian residents 18+ unless the owner has checked other states.
 - **Terms** (same checklist as `fb-partners-promotions-boosts.md` Section 2, with "TikTok" in place of Meta): "This promotion is in no way sponsored, endorsed, administered by, or associated with TikTok."
 - The video is a promotion: turn on "Your brand" [T3].
 - No under-18 entrants for treatments.
@@ -36,12 +36,12 @@ TikTok's general guidelines have no separate giveaway rulebook for non-Shop acco
 
 **Australia [T8]:** "Cosmetic clinics: Not allowed." Medical-related services are not allowed, including "Invasive cosmetic procedures such as ... microdermabrasion" and "Skin tanning boosters or accelerators".
 
-Our reading: expect any paid TikTok ad for skin treatments (facials as skin treatment, SHR/IPL, microneedling, microdermabrasion, peels) to be rejected. Beauty services (waxing, brows, lashes, nails, makeup, spray tan without "accelerator" claims) and gift vouchers may pass review. Before Rory spends anything:
+Our reading: expect any paid TikTok ad for skin treatments (facials as skin treatment, SHR/IPL, microneedling, microdermabrasion, peels) to be rejected. Beauty services (waxing, brows, lashes, nails, makeup, spray tan without "accelerator" claims) and gift vouchers may pass review. Before the owner spends anything:
 1. Say what would be promoted and why.
-2. Wait for his yes on the exact video, budget, audience (18+ only), dates.
+2. Wait for their yes on the exact video, budget, audience (18+ only), dates.
 3. A rejection is information, not a problem to work around: never reword to slip past review.
 
-Before any lookup of the TikTok ads account, say what check is wanted and why, and wait for permission (Rory's standing rule for ad accounts).
+Before any lookup of the TikTok ads account, say what check is wanted and why, and wait for permission (the business's standing rule for ad accounts).
 
 ## 4. Cross-promotions (Hobart businesses, the Tasmania Devils proposal)
 
@@ -54,4 +54,4 @@ A swap or payment with another business is branded content for whoever posts it 
 - [ ] "Ad" or "Gifted" first in the caption for creator content
 - [ ] No follow or like to enter
 - [ ] Terms attached for any giveaway; Tasmanian residents 18+
-- [ ] No spend, no ads-account lookup without Rory's yes
+- [ ] No spend, no ads-account lookup without the approver's yes

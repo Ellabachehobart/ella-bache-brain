@@ -50,5 +50,5 @@ Research done 27/11/2026 (Hobart). TikTok's guideline and help pages load with J
 | Caption length in the app | 2,200 characters (the API limit, which Metricool uses) | The app may allow more; stay at 2,200 or under |
 | Hashtag count | 3 to 5 relevant hashtags | Not a TikTok rule; T1 only says hashtags are a signal |
 | Best posting times | Test windows in `tt-account-baseline.md` Section 5 | Metricool has no data for this account yet |
-| Whether the account is a Business Account | Ask Rory (`tt-profile`) | Unknown on 27/11/2026 |
+| Whether the account is a Business Account | Ask the owner (`tt-profile`) | Unknown on 27/11/2026 |
 | Local Feed in Australia | Not assumed | Check in the app |

@@ -1,6 +1,6 @@
 # TikTok profile, setup and the path to a booking
 
-Source codes refer to `tt-sources.md`. Every setting change here is a recommendation for Rory; nothing is changed without his yes.
+Source codes refer to `tt-sources.md`. Every setting change here is a recommendation for the owner; nothing is changed without their yes.
 
 ## 1. Current state (27/11/2026, D2)
 
@@ -13,7 +13,7 @@ Handle `ellabachehobart6`, display name `ellabachehobart6`, no bio, no videos, 1
 | 1 | Account type | Business Account | Commercial Music Library, analytics, scheduler, auto messages; the music rule applies to brands anyway [T14, T18] |
 | 2 | Verification | Apply for business verification (Australia is supported; needs the business registration document and an identity document) | Only a Verified Business Account can show the website link, phone, address and email on the profile [T14, T15] |
 | 3 | Display name | "Ella Baché Hobart" | People search the name; matches Instagram and Facebook |
-| 4 | Username | Consider `ellabachehobart` if free (the "6" looks like a duplicate). Rory's decision; changing it later breaks shared links | Recognition |
+| 4 | Username | Consider `ellabachehobart` if free (the "6" looks like a duplicate). The owner's decision; changing it later breaks shared links | Recognition |
 | 5 | Profile photo | The salon logo from the Canva brand kit, or the shopfront | Same as other channels |
 | 6 | Bio (80 characters is a practical target) | e.g. "Skin-first salon, 7 Criterion St Hobart. Facials, brows, lashes, SHR/IPL. Book (03) 6234 2379" (check length in the app) | Says what, where, how to book |
 | 7 | Website link | ellabachehobart.com.au with UTM (Section 4), once verified | Tracks bookings |

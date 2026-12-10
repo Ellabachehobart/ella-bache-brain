@@ -28,7 +28,7 @@ posts, analysis, audits, competitor research and calendars, optimised for the
 handles every other channel and moves one idea between channels, starting from
 whichever channel the user starts on (see `references/repurpose-playbook.md`).
 
-**The content method** sits above the channels: plan with `backward-design-content`, shape with `content-storytelling-character-arc`, research with `fibs-offer-research` (Card A), rank objections with `online-objection-handling`, make with Cards B to D and then the channel skill, check, approve, and measure on one four-R scorecard. `references/content-method.md` is the map (order, how much each piece needs, who owns what); `references/method-settings-ella-bache.md` holds the salon's settings for the method skills.
+**The content method** sits above the channels, in three stages: (1) research and brainstorm with `backward-design-content`, `content-storytelling-character-arc`, `fibs-offer-research` (Card A), `online-objection-handling` and Cards B to D, keeping every option with codes and flags and ending in a full handover (`references/brainstorm-and-handover.md`); (2) cluster the approved options on a Whiteboard with `content-cluster-board`; (3) produce pieces from the approved clusters with the channel skill, check, approve, and measure on one four-R scorecard. `references/content-method.md` is the map (order, how much each piece needs, who owns what); `references/method-settings-ella-bache.md` holds the salon's settings for the method skills.
 
 Set up for Ella Baché Hobart (@ellabachehobart). Every task loads the salon's brand voice,
 the `skin-care-expert` skill and Australian rules first.
@@ -42,14 +42,15 @@ the `skin-care-expert` skill and Australian rules first.
 5. Australian English, DD/MM/YYYY, Hobart times, southern-hemisphere seasons, no em dashes.
 6. Live numbers come from Metricool; nothing is scheduled, published or boosted without the user's approval.
 7. Read `references/content-method.md` for **every** piece and follow its order. Content is a spoke: it reads only the hub (`ella-bache-business`, the rules, Notion Decisions) and its own material, never the Growth System or another spoke's reports (Section 0).
-8. **Route before any channel skill opens** (content-method.md Section 2): is it operational; which approved campaign is it part of; what audience job does it do. No approved campaign means build the campaign first (brief, lens, Card A, objections, Cards B to D, content map) and get Rory's yes on it. There is no quick mode. An old draft or pasted idea is research for Card A, never the starting text.
+8. **Route before any channel skill opens** (content-method.md Section 2): is it operational; which approved campaign is it part of; what audience job does it do. No approved campaign means build it first: stage 1 (brief, lens, Card A, objections, Cards B to D, idea map, handover, the approver's yes), then stage 2 (clusters, the approver's yes). Pieces are made only from approved clusters. There is no quick mode. An old draft or pasted idea is research for Card A, never the starting text.
 9. Every piece gets a piece record (`references/piece-record.md`) and must pass `scripts/check_method.py` before any wording; every scoring script refuses to score without it (gate 0).
 
 ## Quick Reference
 
 | Command | What it does |
 |---------|-------------|
-| `/content campaign <offer, season or series>` | Build or open the campaign: brief, lens, Card A, objections, Cards B to D, content map, then Rory's yes (Approval 1) |
+| `/content campaign <offer, season, series, launch, brand building, client trust or information>` | Build or open the campaign, stage 1: brief, lens, Card A, objections, Cards B to D and idea map, every option kept with codes and flags, then the full handover and the approver's yes (Approval 1) |
+| `/content clusters <campaign>` | Stage 2: suggest clusters from the approved handover on a one-page Whiteboard, then read the team's changes back into the cluster list (`content-cluster-board`) |
 | `/content piece <campaign> <piece>` | Fill the piece record from an approved campaign and run the method check, then hand to the channel skill |
 | `/content brief <campaign or topic>` | Content brief and four-R targets (`backward-design-content`, full brief) |
 | `/content lens <piece or series>` | Who tells it, which side, arc, shape, audience job, ship check (`content-storytelling-character-arc`) |
@@ -84,7 +85,7 @@ the `skin-care-expert` skill and Australian rules first.
 | `/content tt-analyze` / `tt-audit` | TikTok results from Metricool; TikTok Health Score (setup audit while there are under 6 videos) |
 | `/content tt-calendar` / `tt-strategy` / `tt-competitor` | TikTok planning, strategy from zero, competitor and franchise-peer research |
 | `/content tt-partner` / `tt-comment` / `tt-profile` | Creators, giveaways and ads under TikTok's rules; comments and DMs; account setup |
-| `/content li-post <topic>` | LinkedIn post for the Page, or for Rory or Katie as themselves, with a real salon detail |
+| `/content li-post <topic>` | LinkedIn post for the Page, or for the owners as themselves, with a real salon detail |
 | `/content li-hook` / `li-document` / `li-video` / `li-article` | LinkedIn first lines; document (PDF) posts; video; articles and newsletters |
 | `/content li-analyze` / `li-audit` | LinkedIn results from Metricool; LinkedIn Health Score (setup audit while there are under 4 posts) |
 | `/content li-calendar` / `li-strategy` / `li-competitor` | LinkedIn planning, strategy, research |
@@ -94,11 +95,11 @@ the `skin-care-expert` skill and Australian rules first.
 
 ### Command Routing
 
-0. **The method gate comes first, for every command that produces wording** (posts, Reels, hooks, captions, stories, carousels, emails, SMS, pages, partner posts, repurposing): ask the three routing questions in `references/content-method.md` Section 2 before routing below. If there's no approved campaign, route to `backward-design-content` to build it, then the lens, Card A, the objection skill and Cards B to D, and stop for Rory's yes. Only then route to the channel skill, which runs its own Step 0 (piece record, method check). Analysis, audits, competitor research and profile setup don't write wording and route straight through.
+0. **The method gate comes first, for every command that produces wording** (posts, Reels, hooks, captions, stories, carousels, emails, SMS, pages, partner posts, repurposing): ask the three routing questions in `references/content-method.md` Section 2 before routing below. If there's no approved campaign, route to `backward-design-content` to build it, then the lens, Card A, the objection skill and Cards B to D (stage 1, every option kept), and stop for the approver's yes on the handover. Then `content-cluster-board` (stage 2) and the approver's yes on the clusters. Only then route to the channel skill, which runs its own Step 0 (piece record, method check). Analysis, audits, competitor research and profile setup don't write wording and route straight through.
 1. Parse the user's command to determine the sub-skill
 2. If no sub-command given, ask which action they need
 3. Route to the appropriate sub-skill:
-   - Method: campaign / brief / season / launch / "what should we make" / "is our content working" -> `backward-design-content`; who buys / client research / buyer research -> `fibs-offer-research`; sales headline / email subject / landing page top -> `fibs-headline-writing`; client story / founder story / "our story" -> `fibs-story-telling`; offer / sales page / close -> `fibs-offer-crafting`; objections / "why isn't it booking" / FAQ / a pasted enquiry about price or trust -> `online-objection-handling`; narrator / character / series / "who should be in our content" -> `content-storytelling-character-arc`. After a method step, carry on to the channel skill for each version.
+   - Method: campaign / brief / season / launch / "what should we make" / "is our content working" -> `backward-design-content`; who buys / client research / buyer research -> `fibs-offer-research`; sales headline / email subject / landing page top -> `fibs-headline-writing`; client story / founder story / "our story" -> `fibs-story-telling`; offer / sales page / close -> `fibs-offer-crafting`; objections / "why isn't it booking" / FAQ / a pasted enquiry about price or trust -> `online-objection-handling`; narrator / character / series / "who should be in our content" -> `content-storytelling-character-arc`; clusters / cluster board / "group the ideas" / read the board back -> `content-cluster-board`. After a method step, carry on to the channel skill for each version.
    - Design / graphic / Canva / "make the image" / carousel slides / Reel cover, for words already approved -> `canva-design`
    - `reel` / `video` -> `ig-reel` (full Reel production)
    - `hook` / `opening` -> `ig-hook` (hook generation and scoring)
@@ -118,7 +119,7 @@ the `skin-care-expert` skill and Australian rules first.
    - LinkedIn -> the `li-*` skills: post -> `li-post`; first line -> `li-hook`; document / PDF / carousel -> `li-document`; video -> `li-video`; article / newsletter -> `li-article`; results -> `li-analyze`; audit -> `li-audit`; calendar -> `li-calendar`; strategy -> `li-strategy`; competitors -> `li-competitor`; partner / endorsement / giveaway / boost / ads -> `li-partner`; comments / messages -> `li-comment`; Page setup / cover / about -> `li-page`
    - `youtube` / `email` / `newsletter` / `sms` / `text` / `blog` / `google` -> `repurpose` with that channel as the starting point (or the only channel), until each has its own skill set
    - A request that names "post" or "Reel" without a channel means Instagram (the `ig-*` skills); ask if unclear
-   - Google Business Profile posts are content: `repurpose` writes them (rules in `repurpose-playbook.md`, Google Business Profile). The profile itself, reviews and review replies belong to `ella-bache-local-seo`, which may suggest a post to Rory; once he says yes, the post comes here. Website pages and SEO -> `ella-bache-hobart-seo`.
+   - Google Business Profile posts are content: `repurpose` writes them (rules in `repurpose-playbook.md`, Google Business Profile). The profile itself, reviews and review replies belong to `ella-bache-local-seo`, which may suggest a post to the owner; once they say yes, the post comes here. Website pages and SEO -> `ella-bache-hobart-seo`.
 
 ### Account Context (fixed, no detection needed)
 
@@ -210,6 +211,7 @@ Sub-skills referencing `references/*.md` resolve to this path.
 | `references/ella-bache-hobart.md` | Brand voice, services, team, Australian claims and disclosure rules, calendar, approval rules | ALL sub-skills (load first) |
 | `references/content-method.md` | The one map of the content method: where content sits (a spoke), the order, routing, who owns each topic, the gates, which rules win |
 | `references/piece-record.md` | The piece record every piece fills before wording; read by `scripts/check_method.py` and gate 0 of every score | All content, strategy, calendar, comment and analyze skills; the method skills |
+| `references/brainstorm-and-handover.md` | Stage 1: keep every option, codes, rules as flags, the full handover | backward-design-content, content-storytelling-character-arc, fibs-*, online-objection-handling, content-cluster-board |
 | `references/method-settings-ella-bache.md` | Salon settings for the seven method skills: tools, path translation, targets, characters, levers, where the method gives way, the ten salon objections | backward-design-content, content-storytelling-character-arc, fibs-*, online-objection-handling |
 | `references/algorithm-2026.md` | Algorithm signals, ranking factors, distribution mechanics | All sub-skills |
 | `references/format-specs.md` | Technical specs per format (Reel, Story, Carousel, Feed) with safe zones | ig-reel, ig-story, ig-carousel |
@@ -256,13 +258,13 @@ Sub-skills referencing `references/*.md` resolve to this path.
 
 ## Sub-Skills
 
-This skill orchestrates 8 method skills, 13 Instagram sub-skills, 13 Facebook sub-skills, 12 TikTok sub-skills, 13 LinkedIn sub-skills and the cross-channel `repurpose` skill.
+This skill orchestrates 9 method skills, 13 Instagram sub-skills, 13 Facebook sub-skills, 12 TikTok sub-skills, 13 LinkedIn sub-skills and the cross-channel `repurpose` skill.
 
 **Method skills** (adapted from Icon Footwear's content system; the salon's versions now stand alone):
 
 | # | Skill | Purpose |
 |---|-------|---------|
-| M1 | `backward-design-content` | Content brief, four-R baselines and targets, content map, the one scorecard |
+| M1 | `backward-design-content` | Content brief, four-R baselines and targets, idea map, the one scorecard |
 | M2 | `content-storytelling-character-arc` | Who tells it, which side, arc, story shape, audience job, ship check |
 | M3 | `fibs-offer-research` | Card A: client research sheet, cast file, empathy map |
 | M4 | `fibs-headline-writing` | Card B: callout, promise, sub-headline, deck copy |
@@ -270,6 +272,7 @@ This skill orchestrates 8 method skills, 13 Instagram sub-skills, 13 Facebook su
 | M6 | `fibs-offer-crafting` | Card D: the close, for sales pieces only |
 | M7 | `online-objection-handling` | The ten booking objections: Create, Audit, Respond |
 | M8 | `canva-design` | The Design step: approved words into Canva designs (brand kit, sizes, safe zones, checks), drafts only |
+| M9 | `content-cluster-board` | Stage 2: suggested clusters on a one-page Whiteboard, the team's changes read back into the cluster list for production |
 
 Channel sub-skills:
 
@@ -332,7 +335,7 @@ TikTok content is scored with `references/tt-scoring-system.md` and checked with
 
 | # | Sub-Skill | Purpose |
 |---|-----------|---------|
-| L1 | `li-post` | Text and image posts for the Page, Rory or Katie |
+| L1 | `li-post` | Text and image posts for the Page, the owners |
 | L2 | `li-hook` | First 140 characters |
 | L3 | `li-document` | Document (PDF) posts |
 | L4 | `li-video` | LinkedIn video |

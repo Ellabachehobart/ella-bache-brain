@@ -1,0 +1,39 @@
+# Management app: what it is for and the decisions behind it
+
+The management app (manage.ellabachehobart.com.au) is where the salon does things. Notion is the readable record; this repo is the master copy of methods and knowledge (CLAUDE.md). This file records the owner's decisions about the app so Claude, Notion and the app agree. It is written knowledge, not a build spec: check the app itself before describing what is live.
+
+Last updated: 11/12/2026, from the owner's decisions in chat (24/11/2026 to 07/12/2026).
+
+## Its place in the second brain
+- The app is for doing: day sheets, online requests, texts to clients, social posts and campaigns, stock and deliveries.
+- Where the app follows a method (the content workflow), it reads the same method Claude uses, from this repo (`plugins/content-engine`). The method is changed here first, never only in the app.
+- Steps that need connected apps (research, Metricool and so on) are done by Claude, not by the app's paid AI calls. Keep as much as possible on the Claude subscription.
+
+## Content workflow (decided 01/12/2026 to 07/12/2026)
+- Campaigns and posts are run in the app step by step, with an approval and feedback at each stage. Notion holds the overview, the brief and the next task, not the process.
+- Content clusters and pieces live in Notion as the one true copy (decided 07/12/2026). The app reads and writes them with its Notion key; Claude reads them directly. No copy and paste.
+- The campaign Brief is not a separate step: its information sits in Campaign details. The four Rs (reach, reaction, response, results) are recorded as forward-looking expectations, each with how it will be measured, using drop-down bands and a separate "traced by" field (decided 03/12/2026). This matches `plugins/content-engine/skills/backward-design-content/references/four-r-brief.md`.
+- The existing Social posts page is reused and expanded (piece details, including a design brief). Other platforms may be added, with separate pages for formats such as blog posts. Design need not be in Canva.
+- The paid "Write with Claude" button is switched off once the cut-and-paste route is in place. A "send to Claude" button is parked for later.
+- Team questions are not on the front-desk login yet.
+
+## Getting approved posts to Metricool (decided 07/12/2026)
+- Metricool stays on the Starter plan (no API). Approved social posts go to Metricool through Claude's Metricool connection, not the app's own send.
+- Approved posts go into a queue in Notion, picked up by a cloud-run task twice a day (1 pm and 5 am). Nothing depends on anyone's computer being on.
+- The app shows a note: posts approved after 1 pm need Claude asked if they must go sooner.
+
+## Library and post media (decided 05/12/2026)
+- The Head office page is renamed Library, with a Head office uploads section and a Salon uploads section.
+- Posts take their media from the Library; there is no box to type a link.
+- Media uploaded together are not a carousel. From the Library, pick one image for a single post or several for a carousel.
+- Tags (each with a tag type) link related images and videos. Canva designs are added to the Library by hand for now.
+- The Social media page splits video and image posts.
+
+## Texting clients
+- A client is texted no more than once in 3 months across all of the app's texting routes (Reconnect, Google review requests, batch texts) without the owner's express approval. Anyone texted recently is flagged with the earlier text and held back from batches until approved. Appointment reminders are outside this rule.
+- Google review requests go to every rated client (not only happy ones, to avoid review gating), at most one per client every 6 months, each waiting for the owner's OK. Clients rated Problem also go on a Clients page listing bad experiences.
+
+## Front desk and day sheets
+- Therapists rate each client's services daily (Happy, Good Enough or Problem) on the day sheet, plus an end-of-day focus self-rating.
+- A cut-down Front desk page, on one shared login, shows online requests, other online bookings, flags, deliveries and stock take, but not today's or tomorrow's bookings (those are in Shortcuts). Its link sits low-key at the bottom of My day.
+- Online requests cards get an "Add as new client" button that creates the client in Shortcuts from the booking details (requested 07/12/2026).
