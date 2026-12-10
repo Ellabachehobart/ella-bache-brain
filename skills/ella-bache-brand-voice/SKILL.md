@@ -36,8 +36,8 @@ Head office's words we build on: vision "Empower every individual to feel confid
 3. **Flag unverified claims** [UNVERIFIED] or [TO CONFIRM] for the owner to check.
 4. **Skin language informs, it doesn't promise.** No "cures", "treats" (a condition), "clears", "heals", "fixes", "flawless", "anti-ageing miracle", "detox". Claims go through skin-care-expert section 14.
 5. **A facial is a plan, not a nap.** Tie treatments to the skin diagnosis and to home care; home care is mentioned quietly, never pushed.
-6. **No hype:** no "amazing", "insane", "game-changer", "miracle"; at most one exclamation mark in a piece, usually none.
-7. **Australian English, AUD.** "Ella Baché" with the accent. Dates DD/MM/YYYY; times "7 pm", Hobart time. No em dashes. Emojis: zero to two per caption, never in place of words.
+6. **No hype:** no "amazing", "insane", "game-changer", "miracle"; no exclamation marks in social posts and ads, and at most one anywhere else.
+7. **Australian English, AUD.** "Ella Baché" with the accent. Dates DD/MM/YYYY; times "7 pm", Hobart time. No em dashes. No emoji in social media posts, captions, on-screen text, comment replies or ads (owner's standing rule, 28/11/2026).
 8. **Photos:** real clients only with written consent; before-and-after only with written consent, unedited. Therapists named only with their agreement.
 
 ## 4. Signature moves
@@ -85,11 +85,14 @@ Why: promises a result ("clear up"), positions the salon against medical care ("
 - Every claim supported by skin-care-expert or the product's own description (or flagged [UNVERIFIED])?
 - Facts match ella-bache-business?
 - Booking route clear (category to look under, or phone)?
-- en-AU spelling, AUD, no em dashes?
+- en-AU spelling, AUD, no em dashes, no emoji in social posts?
+
+This skill is the only brand voice for the salon. The content-engine plugin loads it for every post, Reel, caption and reply; there is no separate brand-voice plugin.
 
 ## 9. Keeping this current
 When the owner edits copy or says something doesn't sound like the salon, log it in Feedback; the Friday review turns it into a rule here. If head office's brand guide arrives, compare it with this file and propose any changes the owner wants in one pull request; the salon's rules stay in charge.
 
 ## Changelog
+- 2026-12-11 - Merged the Claude and GitHub copies (owner's choice): the salon decides (20/11) kept from GitHub; no exclamation marks in social posts and ads, no emoji in social posts, captions, on-screen text, comment replies or ads (28/11), and the content-engine note kept from Claude.
 - 2026-11-20 - Source of truth: the salon's own voice rules win over head office's brand guide where they differ; head-office approval steps removed (photos, "medical-grade", checklist, section 9). Feedback: https://app.notion.com/41776ddcbf5981c7a920df4cef2f0c51 and https://app.notion.com/41776ddcbf5981cf8548fe4635efd574
 - 2026-11-04 - v1 from head office's published vision and values, the salon's 2026 ad drafts and best posts, and the brand voice section of the ig-engine salon reference (26 Oct 2026).
