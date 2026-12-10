@@ -70,7 +70,7 @@ Our reading (industry practice, not a TikTok statement): say the search phrase o
 ## 7. Sound: the business account rule [T18]
 
 TikTok Business Accounts only see the Commercial Music Library in the app. TikTok says General Music Library songs are "not available for use by any brand or business". So:
-- Never plan a video around a trending chart song. If Rory's account is a Business Account, the song won't be available; if it isn't, using it to promote the salon risks a copyright claim.
+- Never plan a video around a trending chart song. If the owner's account is a Business Account, the song won't be available; if it isn't, using it to promote the salon risks a copyright claim.
 - Use: a commercial sound, original audio (a therapist talking), or music the salon has licensed for TikTok.
 - Commercial sounds are cleared for TikTok only. A TikTok video with a commercial sound can't be reused on Instagram or Facebook with that sound.
 

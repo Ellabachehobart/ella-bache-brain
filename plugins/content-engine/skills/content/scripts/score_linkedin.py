@@ -113,7 +113,7 @@ def check(text: str, with_image: bool = False, document: bool = False) -> dict:
     emoji = EMOJI_RE.findall(s)
     gates["no_emoji"] = not emoji
     if emoji:
-        add("block", f"{len(emoji)} emoji", "Remove all emoji (Rory's standing rule)", "Salon rule")
+        add("block", f"{len(emoji)} emoji", "Remove all emoji (the business's standing rule)", "Salon rule")
 
     bait = [d for p, d in BAIT_PATTERNS if re.search(p, s, re.I | re.M)]
     gates["no_engagement_bait"] = not bait
@@ -137,12 +137,12 @@ def check(text: str, with_image: bool = False, document: bool = False) -> dict:
     gates["no_financial_figures"] = True
     if fin and money:
         gates["no_financial_figures"] = False
-        add("block", f"Business financial figure ({fin.group(0)} with {', '.join(money[:3])})", "Remove unless Rory asked for it at the time (his standing rule)", "Salon rule")
+        add("block", f"Business financial figure ({fin.group(0)} with {', '.join(money[:3])})", "Remove unless the owner asked for it at the time (the business's standing rule)", "Salon rule")
     elif fin:
-        add("high", f"Mentions '{fin.group(0)}'", "Check Rory is happy to talk about this; never add figures he hasn't given", "Salon rule")
+        add("high", f"Mentions '{fin.group(0)}'", "Check the owner is happy to talk about this; never add figures they haven't given", "Salon rule")
 
     if "[TO CONFIRM" in s:
-        add("high", "Placeholder [TO CONFIRM] still in the text", "Rory confirms the detail before posting", "LG6")
+        add("high", "Placeholder [TO CONFIRM] still in the text", "the approver confirms the detail before posting", "LG6")
     if re.search(r"Ella\s+Bache\b", s):
         add("low", "'Ella Bache' without the accent", "Write 'Ella Baché'", "ella-bache-hobart.md 3")
 
@@ -170,7 +170,7 @@ def check(text: str, with_image: bool = False, document: bool = False) -> dict:
     if spec:
         points += 3
     else:
-        add("high", "No salon-specific detail found (no number, place, or 'we decided/learned')", "Add something only the salon could say, confirmed by Rory [L5]", "L5, LG6")
+        add("high", "No salon-specific detail found (no number, place, or 'we decided/learned')", "Add something only the salon could say, confirmed by the owner [L5]", "L5, LG6")
     if GENERIC_LIST.search(s):
         add("high", "Looks like a generic tips list", "LinkedIn holds back generic content with no perspective; lead with the salon's own experience", "L5")
 

@@ -52,11 +52,11 @@ Then begin the research. Leave the Avatar questions until step 7.
 ## Source map (checked 27 Nov 2026)
 
 **Tier 1: own data (best)**
-- **Google Search Console** (GenieSeo connector): the exact queries real people typed to find the site. Always filter by topic words, for example *contains* "facial", "hydrat", "ipl", "brow", "lash", "tan", "acne", "pigment", "good for", "vs", "how", "what". Search Console is read through Genie (Rory's rule). Use 6 months of data. The unfiltered top-500 list is sorted and cut off, so it hides topic queries. Long, chat-style queries show up here too (Icon's example: "which affordable cork-footbed sandals would you recommend for a first-time buyer on a budget?"). Copy these word for word: they're the best source for Burning Questions and Vocabulary.
-- **Shortcuts** (through the management app or the synced copy when available): which treatments clients book, how often they rebook, what home care they buy. Counts, not money, unless Rory asks at the time.
+- **Google Search Console** (GenieSeo connector): the exact queries real people typed to find the site. Always filter by topic words, for example *contains* "facial", "hydrat", "ipl", "brow", "lash", "tan", "acne", "pigment", "good for", "vs", "how", "what". Search Console is read through Genie (the business's rule). Use 6 months of data. The unfiltered top-500 list is sorted and cut off, so it hides topic queries. Long, chat-style queries show up here too (Icon's example: "which affordable cork-footbed sandals would you recommend for a first-time buyer on a budget?"). Copy these word for word: they're the best source for Burning Questions and Vocabulary.
+- **Shortcuts** (through the management app or the synced copy when available): which treatments clients book, how often they rebook, what home care they buy. Counts, not money, unless the owner asks at the time.
 - **The online booking widget and website** (GA4): which treatment pages get visits and booking clicks. The salon has no online shop.
-- **The salon's own reviews**: Google reviews (OpenSEO business reviews connection, or Rory pastes them) and My Local Salon (hundreds of reviews via Shortcuts, public page). Product and treatment feel live here, unlike general review sites.
-- **Therapists and owner**: what clients say during the skin check and the treatment. For a salon, this is the richest source for the So Bad Forum Method. Ask (through Rory): "What do people say when they first sit down about their skin?"
+- **The salon's own reviews**: Google reviews (OpenSEO business reviews connection, or the owner pastes them) and My Local Salon (hundreds of reviews via Shortcuts, public page). Product and treatment feel live here, unlike general review sites.
+- **Therapists and owner**: what clients say during the skin check and the treatment. For a salon, this is the richest source for the So Bad Forum Method. Ask (through the owner): "What do people say when they first sit down about their skin?"
 
 **Tier 2: web sources that work from here**
 - Web search for dermatology and skin-health pages from Australian sources (for fears and what experts recommend; facts always checked with `skin-care-expert`), competitor salon menus and prices in Hobart (Escape, White Sage and others, for AUD prices with dates), and ellabache.com.au for the brand's own product claims.
@@ -93,10 +93,13 @@ This is a separate skill (online-objection-handling). It adds a branch here and 
 
 ## Four Rs frame: plan and measure
 This is a separate skill (backward-design-content). It adds a branch here and overrides nothing in the card.
-- **For a campaign, season or launch, start with backward design** (outcome, baselines on both paths, weakest R, content map). Every piece belongs to a campaign; a single piece reuses its campaign's Card A sheet (Notion **Research Library**) if it is under 90 days old and for the same audience, otherwise re-check it first.
+- **For a campaign, season or launch, start with backward design** (outcome, all four Rs with bands and fixes, salon-level baselines, content map). Every piece belongs to a campaign; a single piece reuses its campaign's Card A sheet (Notion **Research Library**) if it is under 90 days old and for the same audience, otherwise re-check it first.
 - **Pull once, use twice.** The reports pulled for the baselines (Search Console, GA4, Shortcuts, Metricool, reviews) are the same ones Card A mines for words, questions and fears. Reuse them and record the date range once.
 - **Main R:** Card A doesn't move an R itself; it supplies the evidence every R depends on.
 - **Loop back:** what people said during check-ins (comments, enquiries, staff questions) comes back into the Empathy Map (Listening).
+
+## Stage 1: keep every option (5.1.0)
+This card runs in stage 1, research and brainstorm (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/brainstorm-and-handover.md`). Every step and field below still runs, in order. What changes: nothing is narrowed to one answer. Keep every usable finding and option, give each a code (profiles `P1` to `P3`, fears `AF1`, dreams `AD1`, burning questions `AQ1`, vocabulary `AV1`), and write any rule a finding or option breaks as a FLAG with a fix beside it instead of dropping it. The sheet's printed one-line boxes hold the strongest finding; the rest are listed under it.
 
 ## The flow, in card order
 Follow the arrows from START HERE. For each step, record its sources.
@@ -105,7 +108,7 @@ Follow the arrows from START HERE. For each step, record its sources.
 Find the buyer's **greatest fear** and **biggest dream** about the problem.
 - So Bad Forum Method, using substitutes: review complaints about pain, staff stories, and quoted forum posts in search snippets.
 - Forum Word Clouds: the emotional words that keep repeating across sources.
-Output: one fear and one dream, each a single sentence in the buyer's wording, with at least two sources each.
+Output: the greatest fear and the biggest dream, each a single sentence in the buyer's wording, with at least two sources each, then every other distinct fear and dream found (coded `AF1` …, `AD1` …, with sources). Different profiles often carry different fears: note which profile each belongs to.
 
 ### 2. Vocabulary: "One Person One Language"
 Collect the buyer's exact words: Search Console queries first, then review wording.
@@ -113,7 +116,7 @@ Output: 9 words or phrases. Include the buyer's money words ("affordable", "firs
 
 ### 3. Questions
 Search Console questions first (filter on "are", "is", "how", "what", "vs", "difference"), then TikTok search suggestions (`tt-search`), comments and messages, then skin-health and brand FAQ pages.
-Output: the 3 Burning Questions, copied word for word where possible.
+Output: the 3 Burning Questions for the sheet, copied word for word where possible, then every other real question found (all coded `AQ1` …).
 
 ### 3b. Fan-out check (AI search questions)
 AI search (Google AI Mode, AI Overviews and similar) doesn't answer one question. It splits the buyer's question into many related searches, called "query fan-out", and builds its answer from the results. To be found there, the research has to cover those related questions too.
@@ -161,7 +164,7 @@ The cast in a sales message:
 - **Guide / Sidekick ("Blacky") = the business's authoritative, real person.** They hold the secret and help the hero win.
 - **Lover / Love Interest = what the hero comes to love along the way** (the treatment, the product, the craft, the salon). Optional; must be true.
 
-**Villain archetypes** (choose the one the evidence supports):
+**Villain archetypes** (use the ones the evidence supports; where more than one fits, keep each as an option for the cards to try):
 | Archetype | What it is | Known example |
 |---|---|---|
 | **Faceless giant** | a big, impersonal system that treats people as numbers | Apple's 1984 launch cast the giant of computing (widely read as IBM) as the faceless conformist power, with Apple as the rebel and the viewer as the one who breaks free |
@@ -199,14 +202,15 @@ Output: Passive or Seeker, the channel, and what that means for Card B. Seeker c
 ### 7. Avatar: "You HAVE To Know Your Buyers Biggest Dreams and Greatest Fears"
 Build the avatar from Tier 1 data and the owner's or staff's knowledge, not from the web. Ask the owner directly: "Who is the person who books this most often? Age, work, where from, what's going on with their skin?"
 Any field not backed by data or the owner's answer is marked ASSUMPTION.
-Then **Write Looking at Your Avatars Photo**: describe the photo, or have the owner choose one.
+Where the evidence shows more than one kind of person booking this, build **1 to 3 profiles** (`P1` to `P3`), each a full Avatar. All of them carry forward to Cards B to D; one may be marked as the lead, but none is dropped.
+Then **Write Looking at Your Avatars Photo**: describe the photo for each profile, or have the owner choose one.
 
 ### 7b. Empathy Map (supplement to the Avatar)
 From `references/research-notes.md` (Nadya Khoja, "6 Ways to Bring Empathy Into Your Marketing Strategy", Moz 2021). It **adds to** step 7 and doesn't replace any Avatar field. The aim is to see the buyer's world from their side, genuinely, never to manufacture emotion.
 1. **Two pain lists.** **Life pains** are what's hard in their life outside the product (work, family, getting older, travel plans). **Category pains** are what's hard about buying or using this kind of product, or this business. Card A's Fear usually covers category pain; life pain makes the Avatar real.
 2. **Movers.** Compare the last 4 weeks with the 4 before in Search Console (Genie), GA4 and Shortcuts booking counts. Which topic queries and products moved up or down, and why might that be?
 3. **Listening.** What do people say about the business and the category in reviews, comments and messages (owner-pasted Google reviews, Metricool comments)? Learn from it; don't argue with it.
-4. **Ask clients directly.** A short survey, or questions during the skin check (therapists ask, with Rory's agreement): Are you happy with what you bought? What helped most? What would you improve? Make no promises; record their exact words.
+4. **Ask clients directly.** A short survey, or questions during the skin check (therapists ask, with the approver's agreement): Are you happy with what you bought? What helped most? What would you improve? Make no promises; record their exact words.
 5. **Everyday moments.** List the small, real moments where the problem shows up (the walk to work, Saturday at the market). These become Card C scenes.
 6. **Words to explain or avoid.** List the jargon that confuses buyers (for example "SFB", "Birko-Flor", "Regular / Narrow") and decide: explain it, or replace it.
 7. **What they want to understand.** Topics where the salon's know-how meets the client's curiosity (what the Observ skin diagnosis shows, why the acid mantle matters, how SHR/IPL differs from laser).
@@ -214,7 +218,7 @@ From `references/research-notes.md` (Nadya Khoja, "6 Ways to Bring Empathy Into 
 Label every line FOUND, ASSUMPTION or NOT FOUND, as everywhere else in Card A.
 
 ## Side 2: read the guide before filling it in
-**Always read `references/side-2-field-guide.md` before filling in the sheet.** It explains what each line is looking for, where it comes from, and what good and bad answers look like. `references/worked-example-ella-bache.md` is the salon's own worked example (Our Signature Experience, first salon run 28/11/2026, draft until Rory's yes): it is the standard to match. `references/worked-example-icon-footwear.md` stays as an older reference from another business (Icon Footwear, cork footbeds); none of its facts apply to the salon. The finished sheet must match the salon example: every line labelled FOUND, ASSUMPTION or NOT FOUND, with sources and counts. When Rory approves a later run that is stronger, replace the salon example with it (with his yes).
+**Always read `references/side-2-field-guide.md` before filling in the sheet.** It explains what each line is looking for, where it comes from, and what good and bad answers look like. `references/worked-example-ella-bache.md` is the salon's own worked example (Our Signature Experience, first salon run 28/11/2026, draft until the approver's yes): it is the standard to match. `references/worked-example-icon-footwear.md` stays as an older reference from another business (Icon Footwear, cork footbeds); none of its facts apply to the salon. The finished sheet must match the salon example: every line labelled FOUND, ASSUMPTION or NOT FOUND, with sources and counts. When the approver approves a later run that is stronger, replace the salon example with it (with their yes).
 
 Salon settings for this card (tools, paths, villain rules, the ten objections for a salon, where the card gives way): `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md`.
 
@@ -263,10 +267,11 @@ After the sheet, add:
 - **Cast File** (step 5b): the Villain Dossier, Hero card, Guide card and Love Interest, each line with its evidence.
 - **Empathy Map** (step 7b): life pains, category pains, movers, listening, customer answers, everyday moments, words to explain, what they want to understand, and customer content.
 - **Gaps**: blocked sources, blank fields and ASSUMPTIONs, so the owner knows what to fill in.
+- **Codes**: every profile, fear, dream, burning question and vocabulary line with its code and exact words, for the code index in the handover.
 - **Handoff**: "Ready for Card B: Headline Writing." Card B uses the Avatar for the Callout, the Vocabulary for word choice, the fear and dream for the Main Promise, and the Source for the Grabber style.
 
 ## Lessons log
-- 28 Nov 2026: first salon run (Our Signature Experience) saved as `references/worked-example-ella-bache.md`, now the standard (draft until Rory's yes). Lessons: a named treatment gets tiny search volume (5 impressions), so use the category queries; Red Balloon product pages give product-level reviews of network treatments (label them "other salons"); OpenSEO needs a project and credits before pulling Google reviews (ask first); My Local Salon's public page shows only 6 of its reviews.
+- 28 Nov 2026: first salon run (Our Signature Experience) saved as `references/worked-example-ella-bache.md`, now the standard (draft until the approver's yes). Lessons: a named treatment gets tiny search volume (5 impressions), so use the category queries; Red Balloon product pages give product-level reviews of network treatments (label them "other salons"); OpenSEO needs a project and credits before pulling Google reviews (ask first); My Local Salon's public page shows only 6 of its reviews.
 - 27 Nov 2026: adapted for Ella Baché Hobart (content-engine 4.3.0): salon source map, salon fan-out example, villain rules from `method-settings-ella-bache.md`. Icon's worked example kept as the standard until the first salon run.
 - 27 Nov 2026: added step 5b, Cast research. The owner's rule: the characters are investigated during research, there must always be a villain (who we pitch against, how we win, and how the reader wins), and the model is Apple vs the faceless giant.
 - 27 Nov 2026: added step 3b, the fan-out check, from Moz's "10 Fan-Outs for Prompt Research". moz.com is blocked to WebFetch from here, but it opens in the user's Chrome.

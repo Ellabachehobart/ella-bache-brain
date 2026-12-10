@@ -112,7 +112,7 @@ Facebook has its own full skill set: `fb-post`, `fb-reel`, `fb-story`, `fb-event
 | Links | Not in ordinary post text (Meta: captions with no links perform best); use a link post only when the link is the point |
 | CTA | Book, call, message, RSVP, or a real question; never like, tag, share or comment-a-word (engagement bait) |
 | Hashtags | 0 to 3 |
-| Emoji | None (Rory's rule) |
+| Emoji | None (the business's rule) |
 | Timing | Facebook best times (weekdays 10 am to 12 pm as of 27/11/2026), not Instagram's evening slot; same day as Instagram or the day after |
 
 ### TikTok
@@ -147,8 +147,8 @@ LinkedIn has its own full skill set: `li-post`, `li-hook`, `li-document`, `li-vi
 | Element | Rule |
 |---|---|
 | Audience | Hobart employers and office managers, other business owners, beauty therapists (hiring), partners, professionals as clients |
-| Who posts | The Page (1 follower, no posts, 27/11/2026), and Rory or Katie as themselves if they choose |
-| Real detail | Every post carries something only the salon could say, confirmed by Rory. LinkedIn now holds back generic AI posts without a clear perspective |
+| Who posts | The Page (1 follower, no posts, 27/11/2026), and the owners as themselves if they choose |
+| Real detail | Every post carries something only the salon could say, confirmed by the owner. LinkedIn now holds back generic AI posts without a clear perspective |
 | Hook | The point within the first 140 characters, before "see more" |
 | Length | 600 to 1,300 characters for a story, 200 to 500 for news; up to 3,000 |
 | Angle | Running the salon, the team and their craft, hiring, corporate gift vouchers, agreed partnerships. Not a skin tip on its own |
@@ -184,7 +184,7 @@ LinkedIn has its own full skill set: `li-post`, `li-hook`, `li-document`, `li-vi
 Hand the brief to `ella-bache-hobart-seo` for keyword choice and page structure, and use `content-marketing-writer` for the writing. 800 to 1,500 words, one main keyword, H2 sections, sources for skin science, internal links to the treatment pages, and a booking CTA. Publish within 14 days of the first post.
 
 ### Google Business Profile
-Google profile posts are content (owner's decision, 30/11/2026). `ella-bache-local-seo` keeps the profile fresh and may suggest a post (topic, why now, post type); once Rory says yes, this plugin writes it like any other piece: campaign (often one post), piece record, method check. The post-writing rules live here:
+Google profile posts are content (owner's decision, 30/11/2026). `ella-bache-local-seo` keeps the profile fresh and may suggest a post (topic, why now, post type); once the approver says yes, this plugin writes it like any other piece: campaign (often one post), piece record, method check. The post-writing rules live here:
 - **Type:** Update for education and news; Offer for real offers, with a title (offers got about 4 times the clicks of updates in the salon's local SEO research, 24/10/2026); Event for dated events (skin diagnosis days, formal season, Mother's Day and Christmas vouchers).
 - **Shape:** short, one real photo (no stock or AI images), one button (Book, Call or Learn more) with a UTM link (utm_campaign gbp-post). Don't put phone numbers in the post text.
 - **Measure:** clicks and calls from the post, not rank (posts don't move Maps rankings).

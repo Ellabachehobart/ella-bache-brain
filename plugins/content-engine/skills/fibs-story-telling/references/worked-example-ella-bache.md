@@ -1,6 +1,6 @@
 # Worked example: Ella Baché Hobart, Our Signature Experience (Card C)
 
-> **Status: first salon run, 28/11/2026. Skeleton only, waiting on a real narrator.** This shows the salon standard for Card C *before* the interview: the cast is set from Card A, every beat that needs a true detail is marked, and nothing is invented as fact. It replaces the Icon Footwear example as the one to match for the salon (the Icon file stays as a fully worked older reference from another business, useful to see a finished 14-beat story). When the narrator is interviewed and Rory says yes, fill this file in place and remove the [NEEDS TRUE DETAIL] markers.
+> **Status: first salon run, 28/11/2026. Skeleton only, waiting on a real narrator.** This shows the salon standard for Card C *before* the interview: the cast is set from Card A, every beat that needs a true detail is marked, and nothing is invented as fact. It replaces the Icon Footwear example as the one to match for the salon (the Icon file stays as a fully worked older reference from another business, useful to see a finished 14-beat story). When the narrator is interviewed and the approver says yes, fill this file in place and remove the [NEEDS TRUE DETAIL] markers.
 
 ## Input table
 | Need | From | Value |
@@ -15,7 +15,7 @@
 | Lesson to Card D | | your skin can't be read off a menu: look first, then treat |
 | Narrator | Card B sign-off | [REAL PERSON: therapist or Katie, named with permission] |
 
-## Two narrator routes (Rory chooses)
+## Two narrator routes (the owner chooses)
 1. **A therapist tells a client's first Signature** (the Eilish skin-barrier Reel is the model). Needs the client's written consent; no before-and-after without consent and head-office approval.
 2. **Katie or a therapist tells their own story**: how they learned that a facial is a plan, not a pamper.
 

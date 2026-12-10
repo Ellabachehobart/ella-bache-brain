@@ -1,6 +1,6 @@
 # Worked example: Ella Baché Hobart, Our Signature Experience (Card D)
 
-> **Status: first salon run, 28/11/2026. Draft until Rory says yes.** This is the salon's standard for a finished Card D, with the honesty checks. It replaces the Icon Footwear example as the one to match (the Icon file stays as an older reference from another business). Built from the salon Card A, B and C examples beside the other cards. Prices and availability are dated snapshots: re-check them before use.
+> **Status: first salon run, 28/11/2026. Draft until the approver says yes.** This is the salon's standard for a finished Card D, with the honesty checks. It replaces the Icon Footwear example as the one to match (the Icon file stays as an older reference from another business). Built from the salon Card A, B and C examples beside the other cards. Prices and availability are dated snapshots: re-check them before use.
 
 ## Input table
 | Need | From | Value |

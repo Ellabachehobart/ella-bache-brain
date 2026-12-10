@@ -10,7 +10,7 @@ Every figure here is a dated snapshot. Re-check live values on every run.
 
 ## 2. Task record
 
-Notion **Tasks** database in the Ella Baché Brain hub. Decisions go in **Decisions**; Rory's corrections in **Feedback** (`ella-bache-business` working rules).
+Notion **Tasks** database in the Ella Baché Brain hub. Decisions go in **Decisions**; the owner's corrections in **Feedback** (`ella-bache-business` working rules).
 
 ## 3. What a "product" and a "path" mean for the salon
 
@@ -36,33 +36,33 @@ The salon has no online shop of its own: home-care products are bought in the sa
 | Reach and reaction on social | Metricool, brand 7970288 (Instagram, Facebook, TikTok, LinkedIn) | Field IDs in each channel's baseline file |
 | Google Business Profile views and actions (calls, directions, website) | Metricool (GBP connected) or the profile itself | Store-wide measure: context for the in-salon path, not per treatment |
 | Website visits, engagement, booking clicks | GA4 property 379022137 (Genie or the Ella Bache GA4 connection) | UTM tags per channel: each channel's conversion file |
-| Search queries and impressions per page | Search Console through Genie (Rory's rule), sc-domain:ellabachehobart.com.au | Card A's best single source for client wording |
-| Bookings and treatments by type, rebooking, retail units | Shortcuts (through the management app or the synced copy when available) | Never change bookings. Revenue, takings or margin only if Rory asks at the time (his standing rule) |
-| Reviews | Google reviews (OpenSEO business reviews, or Rory pastes them); My Local Salon (public page, hundreds of reviews via Shortcuts) | Quote only real reviews, word for word, first name only with agreement |
-| What clients say in person | Therapists, through Rory | The richest source for Cards A, C and D |
-| Paid ads | Meta ads account only after Rory agrees to the specific check (his standing rule) | Separate from organic content work |
+| Search queries and impressions per page | Search Console through Genie (the business's rule), sc-domain:ellabachehobart.com.au | Card A's best single source for client wording |
+| Bookings and treatments by type, rebooking, retail units | Shortcuts (through the management app or the synced copy when available) | Never change bookings. Revenue, takings or margin only if the owner asks at the time (the business's standing rule) |
+| Reviews | Google reviews (OpenSEO business reviews, or the owner pastes them); My Local Salon (public page, hundreds of reviews via Shortcuts) | Quote only real reviews, word for word, first name only with agreement |
+| What clients say in person | Therapists, through the owner | The richest source for Cards A, C and D |
+| Paid ads | Meta ads account only after the owner agrees to the specific check (the business's standing rule) | Separate from organic content work |
 
-Financial measures (revenue, margin, discounting) are not pulled by default. Results are reported as bookings, treatments, rebookings, units and vouchers unless Rory asks for money figures at the time.
+Financial measures (revenue, margin, discounting) are not pulled by default. Results are reported as bookings, treatments, rebookings, units and vouchers unless the owner asks for money figures at the time.
 
 ## 5. Default targets
 
-No default targets are set for the salon. Icon's (+20% on last year) do not carry over. Until Rory sets targets:
+No default targets are set for the salon. Icon's (+20% on last year) do not carry over. Until the owner sets targets:
 - Use backward design's staged milestones (first reach, first responses, first bookings) for new or low-base work, which includes TikTok and LinkedIn.
 - Use "same period last year" as the comparison where history exists, labelled "baseline, no target set".
-- Ask Rory once per campaign brief for the target; record his answer in the brief.
+- Ask the owner once per campaign brief for the target; record their answer in the brief.
 
 ## 6. The salon's characters (lens Question 1)
 
-Confirmed chords go here, with the date and who confirmed them. Never assign one. Until confirmed, each is [TO CONFIRM]: the campaign's full lens pass asks Rory, and a piece narrated by an unconfirmed narrator can't go to Rory (the method check blocks it).
+Confirmed chords go here, with the date and who confirmed them. Never assign one. Until confirmed, each is [TO CONFIRM]: the campaign's full lens pass asks the owner, and a piece narrated by an unconfirmed narrator can't go to the owner (the method check blocks it).
 
 | Narrator | Role | Chord (core / balance / inverse) | Confirmed |
 |---|---|---|---|
 | The salon (Ella Baché Hobart) | The account voice | [TO CONFIRM] | No |
 | Katie Mackay | Owner | [TO CONFIRM] | No |
-| Rory Mackay | Runs the business day to day; LinkedIn voice if he chooses | [TO CONFIRM] | No |
+| The manager | Runs the business day to day; LinkedIn voice if they choose | [TO CONFIRM] | No |
 | Each current therapist who agrees to be on camera or named | Guide in client stories; specialist voice | [TO CONFIRM per person] | No |
 
-Universe (lens Question 2), starting candidates to confirm with Rory: skin science made simple; Hobart weather and skin; the team's craft; real client questions; Tasmanian life; running a small business; acne alongside the doctor. Gravity: the brand pillars in `ella-bache-business` Section 1 ("skin science made simple; a plan, not a pamper; local Tasmanian therapists who know your name; honest, no promises").
+Universe (lens Question 2), starting candidates to confirm with the owner: skin science made simple; Hobart weather and skin; the team's craft; real client questions; Tasmanian life; running a small business; acne alongside the doctor. Gravity: the brand pillars in `ella-bache-business` Section 1 ("skin science made simple; a plan, not a pamper; local Tasmanian therapists who know your name; honest, no promises").
 
 Former staff are never narrators or named as current (`ella-bache-business` Section 1).
 
@@ -72,9 +72,9 @@ Former staff are never narrators or named as current (`ella-bache-business` Sect
 |---|---|---|
 | The online booking widget (head office) can't open on a specific service; clients scroll headings | 10 No time to change; 3 Maybe later | Head office controls the widget. Workaround: say which category to look under, or the phone |
 | ellabache.com.au and the Hobart page are controlled by head office | 7 Trust; 9 Fit | Requests go to head office |
-| Prices of some services still [TO CONFIRM] (`ella-bache-business` Section 3) | 1 Too expensive | Rory confirms |
-| Monday hours differ between sources (`ella-bache-business` Section 10) | 7 Trust; 10 Time | Rory confirms |
-| Gift voucher expiry wording not confirmed | 8 Gift; 4 Burned before | Rory confirms (minimum 3 years for consumer vouchers) |
+| Prices of some services still [TO CONFIRM] (`ella-bache-business` Section 3) | 1 Too expensive | The approver confirms |
+| Monday hours differ between sources (`ella-bache-business` Section 10) | 7 Trust; 10 Time | The approver confirms |
+| Gift voucher expiry wording not confirmed | 8 Gift; 4 Burned before | The approver confirms (minimum 3 years for consumer vouchers) |
 | No online shop of the salon's own | 2 Budget; 8 Gift | A business decision, not copy |
 
 Add new levers as they're found, with the date.
@@ -85,7 +85,7 @@ The cards say constraints change how a step is done, never whether. These are th
 
 | Method element | Salon rule | Why |
 |---|---|---|
-| Lens "framework reveal": "comment a keyword to get the guide" | Not used. Replace with "ask your question in the comments", a link, or the phone number | Rory's no comment-keyword rule; Facebook, TikTok and LinkedIn treat it as engagement bait (`fb-ranking.md`, `tt-ranking.md`, `li-ranking.md`) |
+| Lens "framework reveal": "comment a keyword to get the guide" | Not used. Replace with "ask your question in the comments", a link, or the phone number | The owner's no comment-keyword rule; Facebook, TikTok and LinkedIn treat it as engagement bait (`fb-ranking.md`, `tt-ranking.md`, `li-ranking.md`) |
 | Lens culture reactions using pop-culture images | Words only, or the salon's own visuals; never someone else's photos, stills or characters | Copyright; platform originality rules |
 | Card B Main Promise: "Finally, [big promise] in [timeline] ... Guaranteed or [risk reversal]" | The promise is cosmetic and honest ("skin that feels comfortable again", with "helps"). Timelines describe the visit only ("in a 60-minute facial", "a 15-minute skin diagnosis"), never results. "Guaranteed" only for a real written policy (none on file); otherwise use a real low-risk step (the free 15-minute skin diagnosis, a consultation and patch test before SHR/IPL) | TGA and Australian Consumer Law; TikTok doesn't recommend fast or dramatic result claims (`tt-ranking.md` Section 4) |
 | Card B "Secret Codes" | Explain salon jargon in plain words the first time (acid mantle, SHR/IPL, LED) | Plain language rule |
@@ -97,7 +97,7 @@ The cards say constraints change how a step is done, never whether. These are th
 | Card D "Be commanding" | A clear instruction ("Call (03) 6234 2379"), never pressure; no exclamation marks | Brand voice |
 | Objection skill's e-commerce stages (cart, checkout, delivery) | Read as the booking flow: booking widget, form, phone call, the first visit | No online shop |
 | Objection 4 returns wording | Products and vouchers keep Australian Consumer Law guarantee rights; treatment change-of-mind and cancellation terms [TO CONFIRM] | `ella-bache-business` Section 5 |
-| Every piece | No emoji; no em dashes; drafts until Rory says yes; Australian English | Rory's standing rules |
+| Every piece | No emoji; no em dashes; drafts until the approver says yes; Australian English | The business's standing rules |
 
 ## 9. The ten objections, for the salon
 
@@ -118,9 +118,9 @@ Starting examples to test with Card A evidence (all ⟦ILLUSTRATIVE⟧ until fou
 
 ## 10. Worked examples
 
-The first real Ella Baché run (Our Signature Experience, 28/11/2026) is saved as `worked-example-ella-bache.md` in each method skill's `references/` folder: backward-design-content, content-storytelling-character-arc, online-objection-handling and all four F.I.B.S. cards. These are the standard to match. They are drafts until Rory says yes; the open [CHECK], ASSUMPTION and NOT FOUND items in them are listed for him. Card C is a skeleton until a real narrator is interviewed.
+The first real Ella Baché run (Our Signature Experience, 28/11/2026) is saved as `worked-example-ella-bache.md` in each method skill's `references/` folder: backward-design-content, content-storytelling-character-arc, online-objection-handling and all four F.I.B.S. cards. These are the standard to match. They are drafts until the approver says yes; the open [CHECK], ASSUMPTION and NOT FOUND items in them are listed for the approver. Card C is a skeleton until a real narrator is interviewed.
 
-The Icon Footwear examples (`worked-example-icon-footwear.md`, cork footbeds, 27/11/2026) stay beside them as older references from another business. None of their facts, prices, policies or wording apply to the salon. When a stronger salon run is approved, it replaces the salon example (with Rory's yes).
+The Icon Footwear examples (`worked-example-icon-footwear.md`, cork footbeds, 27/11/2026) stay beside them as older references from another business. None of their facts, prices, policies or wording apply to the salon. When a stronger salon run is approved, it replaces the salon example (with the approver's yes).
 
 
 ## 11. Where the content spoke lives in Notion (5.0.0, 30/11/2026)
@@ -129,10 +129,10 @@ Page **Content (spoke)** under the Ella Baché Brain. The content spoke reads on
 
 | What | Notion data source | Holds |
 |---|---|---|
-| Content strategy (foundations) | page 42876ddc-bf59-813a-b529-f5b7b9ffa1e9 | Content statement, audiences, narrators and chords, objections, series. DRAFT until Rory confirms each line |
+| Content strategy (foundations) | page 42876ddc-bf59-813a-b529-f5b7b9ffa1e9 | Content statement, audiences, narrators and chords, objections, series. DRAFT until the approver confirms each line |
 | Research Library | `collection://42876ddc-bf59-81ba-b959-000bf3782eb8` | Card A sheets, one per topic and audience, with the date researched |
-| Campaigns | `collection://42876ddc-bf59-8155-8847-000bc18a3df2` | Brief, lens, objections, Cards B to D, content map, Status, Approved on; linked to Research and to Decisions |
+| Campaigns | `collection://42876ddc-bf59-8155-8847-000bc18a3df2` | Brief, lens, objections, Cards B to D, content map, Status, Approved on; linked to Research and to Decisions. Type (Offer, Season, Series, Launch, Brand building, Client trust, Information; never a size). Four-R fields per R (5.2.0): measure, expected, notes, if weak, actual; Response and Results also baseline, baseline kind, target, actual number; Results traced by. Options: `backward-design-content/references/four-r-brief.md` |
 | Pieces | `collection://42876ddc-bf59-81be-8f81-000bb71a8bcf` | One per piece: campaign, audience job, the piece record, Method ready, Status |
-| Channel versions | `collection://42876ddc-bf59-811a-9d1f-000b62733ac8` | One per channel per piece: words, date, Metricool status |
+| Channel versions | `collection://42876ddc-bf59-811a-9d1f-000b62733ac8` | One per channel per piece: words, date, Metricool status. Set when created (5.2.0): Reach and Reaction baseline, baseline kind (ladder), target, Reaction measure; at results check: Reach, Reaction actual, Reach band reached, Reaction band reached |
 
-Until Rory OKs the switch, the old Content Calendar (`collection://827804cc-1afa-4c33-88bc-1d18773a18e7`) stays live for the Marketing morning brief.
+Until the owner OKs the switch, the old Content Calendar (`collection://827804cc-1afa-4c33-88bc-1d18773a18e7`) stays live for the Marketing morning brief.

@@ -1,6 +1,6 @@
 # TikTok comments and messages
 
-Source codes refer to `tt-sources.md`. Replies are drafts for Rory to approve. The salon's comment rules in `comment-responder.md` (categories, medical and complaint escalation, tone) still apply; this file adds what is different on TikTok.
+Source codes refer to `tt-sources.md`. Replies are drafts for the approver. The salon's comment rules in `comment-responder.md` (categories, medical and complaint escalation, tone) still apply; this file adds what is different on TikTok.
 
 ## 1. Why comments matter on TikTok
 
@@ -14,7 +14,7 @@ TikTok predicts the chance a viewer comments, likes, shares or follows, and visi
 | "How much?" / "Where are you?" | Price only if confirmed; phone and address | Pin the best answer if many ask |
 | Booking request | "Call (03) 6234 2379 or message us and we'll find a time" | Never take personal details in public |
 | Medical (rash, cystic acne, a reaction) | Kind, general, suggest seeing a GP or dermatologist, invite them to call | `comment-responder.md` escalation |
-| Complaint | Acknowledge, move to DM or phone, tell Rory | Never argue in public |
+| Complaint | Acknowledge, move to DM or phone, tell the owner | Never argue in public |
 | Spam, bots, abuse | Delete or filter; report if abusive | Section 4 |
 | A competitor or another salon | Polite or no reply | Never criticise another business |
 
@@ -26,7 +26,7 @@ No emoji. Australian English. Sign with a therapist's first name only if she wro
 - Never give medical advice in DMs; same escalation as comments.
 - Don't send promotional DMs to people who haven't messaged first (spam [T2]).
 
-## 4. Moderation settings to recommend (Rory decides)
+## 4. Moderation settings to recommend (the owner decides)
 
 - Filter spam and offensive comments: on [T19].
 - Keyword filter: competitor-bashing words, crude body terms, and scam phrases ("DM me for collab", "promo sm"). Review monthly.

@@ -21,8 +21,8 @@ allowed-tools:
 1. Read `references/fb-account-baseline.md` (field IDs, definitions, baseline) and `references/fb-ranking.md`.
 2. Never guess a number. If a call fails or a field is empty, report it as unavailable.
 3. Australian English, DD/MM/YYYY, no em dashes.
-4. Metricool only. The Meta ads account is out of scope unless Rory agrees to a specific check first.
-5. **Content method:** results report into the one four-R scorecard in `backward-design-content` Step 7 (Reach, Reaction, Response, Results, by path: booking path and in-salon path). Map this channel's numbers to the four Rs and say which R moved. Results come from GA4, Google profile calls and Shortcuts booking counts, never takings unless Rory asks. See `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`.
+4. Metricool only. The Meta ads account is out of scope unless the owner agrees to a specific check first.
+5. **Content method:** results report into the one four-R scorecard in `backward-design-content` Step 7 (Reach, Reaction, Response, Results, by path: booking path and in-salon path). Map this channel's numbers to the four Rs and say which R moved. Results come from GA4, Google profile calls and Shortcuts booking counts, never takings unless the owner asks. See `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`.
 6. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
 
 # FB Analyze: Facebook performance from Metricool
@@ -61,7 +61,7 @@ Report medians as well as averages (a few big posts skew this Page). Round to 2 
 4. Day and hour (Hobart time) vs Metricool best times.
 5. Same-day clusters vs spread-out posts.
 6. Any post with very low reach in its first 48 hours: check it against `fb-ranking.md` Section 6 (bait wording, clickbait, repost, unrelated caption).
-7. Boosted or not: Metricool spend (FBPO24) may miss Ads Manager boosts; ask Rory before treating a big post as organic.
+7. Boosted or not: Metricool spend (FBPO24) may miss Ads Manager boosts; ask the owner before treating a big post as organic.
 
 ## Phase 4: Compare with the baseline
 

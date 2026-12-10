@@ -4,9 +4,9 @@
 Use this file every time you fill in the Headline Template. It explains each blank: what it needs, which line of the Card A sheet it comes from, and good and bad answers. The examples are written for the salon and marked ⟦ILLUSTRATIVE⟧: they show the kind of answer wanted, not approved copy. For the standard finished work must meet, see `worked-example-ella-bache.md` (the salon's Signature Facial run, 28/11/2026); `worked-example-icon-footwear.md` is an older reference from another business. Salon rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Section 8. Every skin, treatment or product claim is checked with `skin-care-expert` before it is used.
 
 Labels:
-- **[UNVERIFIED]**: a fact Rory must confirm before publishing.
+- **[UNVERIFIED]**: a fact the owner must confirm before publishing.
 - **[NEEDS REAL STORY]**: must be replaced with a real client, with their written consent.
-- **[OWNER]**: Rory's decision.
+- **[OWNER]**: the owner's decision.
 
 ---
 
@@ -31,7 +31,7 @@ Labels:
 - **[obj 1–3]**: the three reasons they'd say no.
   - *From:* Card A Dislikes, Burning Questions and competitor weaknesses, and the salon's ten objections (settings file Section 9).
   - Write them in their words: "a hard sell on products at the end", not "retail pressure".
-- **Guaranteed or [risk reversal]**: what takes the risk away. It **must match the salon's real policy, word for word in meaning.** Use "guaranteed" only for a real written policy. Otherwise keep the slot and word it as a true promise: "the skin diagnosis is free, and there's no obligation to buy anything" ⟦ILLUSTRATIVE⟧ (check it is true with Rory first).
+- **Guaranteed or [risk reversal]**: what takes the risk away. It **must match the salon's real policy, word for word in meaning.** Use "guaranteed" only for a real written policy. Otherwise keep the slot and word it as a true promise: "the skin diagnosis is free, and there's no obligation to buy anything" ⟦ILLUSTRATIVE⟧ (check it is true with the owner first).
 
 ### SUB-HEADLINE
 `(B.U.D.A.) Discovers or Reveals New or Little Known [Hook] / That (Action) [next step] / (Method) [mechanism] Easier Than [old way]`

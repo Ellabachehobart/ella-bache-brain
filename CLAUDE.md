@@ -1,10 +1,11 @@
 # Ella Baché Brain: rules for every task
 
-Ella Baché Hobart (ellabachehobart.com.au, 7 Criterion Street, Hobart), an Ella Baché salon that uses the brand and sells its products but governs itself, runs a three-way second brain:
+Ella Baché Hobart (ellabachehobart.com.au, 7 Criterion Street, Hobart), an Ella Baché salon that uses the brand and sells its products but governs itself, runs a second brain in four parts (owner's decision, 11/12/2026):
 
-- **This repo** holds how Claude behaves: these rules, the skills, schema templates.
-- **Notion** holds the work: tasks, routines, projects, knowledge, decisions, feedback.
-- **Claude** reads both, does the work, and proposes rule changes as pull requests.
+- **This repo (GitHub) holds everything:** these rules, every skill and plugin, the content method, written knowledge (`knowledge/`) and schema templates. It is the master copy.
+- **Notion** is the easy-to-read record of written knowledge, and holds the work list: tasks, routines, projects, knowledge, decisions, feedback.
+- **The management app** (manage.ellabachehobart.com.au) is where things get done. Where it follows a method (such as the content workflow), it reads that method from this repo.
+- **Claude** pulls from this repo, does the work, and pushes changes back by pull request, so skills and knowledge stay the same in Claude, Notion and the app.
 
 Keep this file short. It is a map and a rulebook, not a journal.
 
@@ -37,8 +38,9 @@ The business is the hub. Each skill set is a spoke around it. The owner uses the
 | Skin, treatments, ingredients, Ella Baché products, and which claims we may make | `skills/skin-care-expert` |
 | How to write: hooks, headings, PEE structure, channel formats | `skills/content-marketing-writer` (pair with brand voice) |
 | Google Business Profile, reviews, Maps, local listings | `skills/ella-bache-local-seo` |
-| Website rebuild, page plans, Search Console and GA4 reports | `ella-bache-hobart-seo` (account skill, not yet in this repo) |
-| Content on every channel: posts, Reels, captions, calendars, emails, the content method (brief, lens, F.I.B.S. cards) | `content-engine` plugin (account plugin, replaced ig-engine 28/11/2026; loads brand voice and skin-care-expert). Content spoke. |
+| Website rebuild, page plans, Search Console and GA4 reports | `skills/ella-bache-hobart-seo` |
+| Content on every channel: posts, Reels, captions, calendars, emails, the content method (brief, brainstorm, cluster board, F.I.B.S. cards, production) | `plugins/content-engine` (replaced ig-engine 28/11/2026; loads brand voice and skin-care-expert). Content spoke. |
+| How the management app works and the decisions behind it | `knowledge/management-app.md` |
 | Growth strategy: monthly growth review, quarterly sprint, trust check on ideas (Abraham + Deiss) | `skills/ella-bache-growth-system` (Notion page: Growth System). Growth spoke: advises and reports to the owner only. |
 | Structured data | `templates/schema/` plus the local SEO skill |
 
@@ -67,6 +69,7 @@ The business is the hub. Each skill set is a spoke around it. The owner uses the
 - One pull request can carry up to five Feedback items. Each change gets a line in `CHANGELOG.md` linking its Feedback item, and the skill's own changelog.
 - After merging, rerun a sample of the affected job to confirm the fix, then set the Feedback item to **Tested**.
 - Skills here are the source of truth. After a merge, the updated skill is re-uploaded to the Claude account so it loads automatically.
+- **Keep in sync.** A skill, plugin or method changed in Claude (or decided in a chat or in the app) is copied back here by pull request the same day, so this repo never falls behind. Before changing a skill, compare the Claude copy with this repo; if both have changed, merge by hand, never overwrite one with the other.
 
 ## 5. Scheduled runs
 
@@ -82,6 +85,8 @@ CLAUDE.md            this file
 AGENTS.md            pointer for other AI tools
 CHANGELOG.md         one line per rule or skill change
 skills/<name>/       SKILL.md for each recurring job
+plugins/content-engine/  the content spoke (every channel, the content method)
+knowledge/           written knowledge Claude and the app read (management app)
 templates/schema/    JSON-LD templates
 ```
 

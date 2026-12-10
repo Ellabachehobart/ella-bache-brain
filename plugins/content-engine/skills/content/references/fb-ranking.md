@@ -1,6 +1,6 @@
 # How Facebook Decides What People See (for Ella Baché Hobart)
 
-The Facebook equivalent of `algorithm-2026.md`. Source codes refer to `fb-sources.md`. Lines marked **Meta** say what Meta itself publishes. Lines marked **Our reading** are this plugin's interpretation for the salon: useful, but not Meta's words. Never present an "Our reading" line to Rory as a Facebook rule.
+The Facebook equivalent of `algorithm-2026.md`. Source codes refer to `fb-sources.md`. Lines marked **Meta** say what Meta itself publishes. Lines marked **Our reading** are this plugin's interpretation for the salon: useful, but not Meta's words. Never present an "Our reading" line to the owner as a Facebook rule.
 
 Facebook is not Instagram. Instagram rewards saves and sends; Facebook's published systems talk about relationships (who you interact with), time spent, comments worth reading, shares (including private shares), and avoiding posts people scroll past or hide. Several Instagram habits (tag-a-friend, comment-a-keyword, long padded captions, reposting) are penalised on Facebook.
 
@@ -72,11 +72,11 @@ A boosted post is an ad and must meet Meta's Advertising Standards as well as Au
 - Cosmetic procedures, "skin rejuvenation treatments", "chemical peels", "micro-needling", "laser or light treatments" (which includes SHR/IPL) and before-and-after images: the boost must target 18+.
 - No "statements of inferiority about physical appearance" ("Embarrassed by your pigmentation?", "Hate your skin?").
 - No health clickbait ("promises of specific outcomes within a set timeframe without disclaimers").
-- Boosting spends money: only with Rory's approval of the exact post, budget, audience and dates. Before looking anything up in the Meta ads account, say what will be checked and why, and wait for Rory's yes.
+- Boosting spends money: only with the approver's approval of the exact post, budget, audience and dates. Before looking anything up in the Meta ads account, say what will be checked and why, and wait for the approver's yes.
 
 ## 8. Things that are NOT Facebook ranking factors in Meta's own documents
 
-Do not tell Rory any of these as fact. They are common internet claims that Meta's published systems do not state:
+Do not tell the owner any of these as fact. They are common internet claims that Meta's published systems do not state:
 - "Facebook punishes all links" (Meta's documents describe link clicks and time on the website as predictions [S1], and a finding that captions without links perform best [S12]; that is not a ban).
 - "Posting at exactly X time is required" (use Metricool's best times for this Page as a guide, `fb-account-baseline.md`).
 - "Reels always beat photos" (true for this Page's history so far, not a Meta rule).
@@ -87,4 +87,4 @@ Do not tell Rory any of these as fact. They are common internet claims that Meta
 1. Pull the Facebook fields in `fb-account-baseline.md` Section 1.
 2. Compare reach for posts with and without a written caption, reels vs photos, offers vs education.
 3. Look for posts with very low reach in the first 48 hours: check them against Section 6 (bait wording, reposted head-office material, unrelated caption).
-4. Ask Rory to look in Business Dashboard > Support home for any recommendation or distribution warnings (Meta shows these to the Page; Metricool doesn't [S12]).
+4. Ask the owner to look in Business Dashboard > Support home for any recommendation or distribution warnings (Meta shows these to the Page; Metricool doesn't [S12]).

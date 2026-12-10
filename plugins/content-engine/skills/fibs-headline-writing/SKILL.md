@@ -21,6 +21,9 @@ The method stays the same when the facts underneath change. Follow the robustnes
 - If a tool or source fails, use its substitute and record that. The card step still happens.
 - Labels: [CHECK] / [OWNER] / [UNVERIFIED] for facts to confirm; ⟦ILLUSTRATIVE⟧ for invented example detail; real snapshot data carries its source and date.
 
+## Stage 1: keep every option (5.1.0)
+This card runs in stage 1, research and brainstorm (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/brainstorm-and-handover.md`). Every step and field below still runs, in order. What changes: nothing is narrowed to one answer. Keep every usable option the card produces, give each a code, and write any rule it breaks as a FLAG with a fix beside it instead of dropping it. Flags are cleared in production, before anything goes live.
+
 ## Where this card's inputs come from (5.0.0)
 
 This card runs at the **campaign** layer (content-method.md Section 1), from the campaign record in Notion **Campaigns**: the brief, the lens full pass, the Card A sheet (Research Library, dated) and the ranked objections. It writes its output back to the campaign record so every piece record can cite it. It reads only the hub and the content spoke's own material, never the Growth System or another spoke's reports.
@@ -41,7 +44,7 @@ This card runs at the **campaign** layer (content-method.md Section 1), from the
 | Proof and authority | Competitor notes, expert sources, the business's own credentials |
 
 ## Rules that apply to every line
-- **Four U's Rule**: every headline must be **Useful, Urgent, Unique, Ultra Specific**. Score each draft 1–4 on each U. Keep only drafts that score 3 or more on at least three of them.
+- **Four U's Rule**: every headline must be **Useful, Urgent, Unique, Ultra Specific**. Score each draft 1–4 on each U. Keep every draft with its scores shown; a draft scoring under 3 on two or more U's gets a FLAG with how to lift it, and stays in.
 - **"Use Small Words 4th Grade Level"**: short, everyday words and short sentences. If a plain word works, use it ("help", not "alleviate"). Check each draft with `scripts/readability.py`. The card's target is **grade 4**. The script's estimate is ±1 grade, so accept up to grade 5, and rework anything above 5.
 - **One Person One Language**: write to the single Avatar from Card A, in their words.
 - **Supplementary headline techniques** (from `references/headline-research-notes.md`; four Moz articles, 2013–2017, read 27 Nov 2026). They **add to** the card's Four U's, Callout, Grabber and Main Headline parts and never replace them. Use them where they fit:
@@ -100,7 +103,7 @@ Template line: **ATTENTION: [callout] who want [dream] Discover…**
 Pick the interrupt that fits the Source.
 - **Shock & Awe**: a surprising truth that runs against what they believe. It must be true.
 - **Intrigue**: open a loop they need closed ("The 15-minute skin check most people skip before buying skin care") ⟦ILLUSTRATIVE⟧.
-- **Big Numbers**: a specific, sourced figure (years, reviews, skin checks done; only from Rory or Shortcuts).
+- **Big Numbers**: a specific, sourced figure (years, reviews, skin checks done; only from the owner or Shortcuts).
 - **Secret Codes**: insider terms or names only the group knows. My reading of this label: using their own jargon signals "this is for you" (for example "acid mantle", "SHR/IPL": explain them in plain words the first time).
 Passive buyers usually need Shock & Awe or Intrigue. Seekers usually need Big Numbers or Secret Codes, matched to the question they searched.
 
@@ -155,7 +158,7 @@ Template lines:
 The "person like them" must be a real customer story told with permission, or clearly labelled as an example. It hands over to Card C, Story Telling.
 
 ## Side 2: read the guide before filling it in
-**Always read `references/side-2-field-guide.md` before filling in the template.** It explains each blank: what it needs, which Card A line feeds it, good and bad answers, and how to translate the card into the brand voice. `references/worked-example-ella-bache.md` is the salon's own worked example (Our Signature Experience, first salon run 28/11/2026, draft until Rory's yes): it is the standard to match. `references/worked-example-icon-footwear.md` stays as an older reference from another business (Icon Footwear, cork footbeds); none of its facts apply to the salon.
+**Always read `references/side-2-field-guide.md` before filling in the template.** It explains each blank: what it needs, which Card A line feeds it, good and bad answers, and how to translate the card into the brand voice. `references/worked-example-ella-bache.md` is the salon's own worked example (Our Signature Experience, first salon run 28/11/2026, draft until the approver's yes): it is the standard to match. `references/worked-example-icon-footwear.md` stays as an older reference from another business (Icon Footwear, cork footbeds); none of its facts apply to the salon.
 
 Salon settings for this card, including how the Main Promise, timeline and "Guaranteed" lines are written under the salon's claims rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Section 8.
 
@@ -166,17 +169,17 @@ To check reading grade, run `python3 scripts/readability.py "draft one" "draft t
 ## How to work
 1. Read the Card A sheet. List the inputs from the table above, and mark any that are missing.
 2. Write the Four U's lines.
-3. Write **at least 6 Main Headline drafts**, using at least 3 different Grabber types, and including a Number headline and a "you" headline where they fit. Score each on the Four U's and check the reading grade. Choose the **3 best** to build into full options, each with a different Grabber or angle, so the owner has a real choice.
-4. Write the Callout, Sub-Headline and Deck Copy to match the chosen headline.
-5. Fact-check every claim against Card A's sources and the business facts. Remove or soften anything that can't be backed up.
-6. Run the **promise check** on all three options. Remove any promise the content can't fully deliver.
+3. Write **at least 6 Main Headline drafts** (more where the research supports more angles), using at least 3 different Grabber types, and including a Number headline and a "you" headline where they fit. Score each on the Four U's and check the reading grade. Keep them all, each with its code (`B-H1`, `B-H2` …).
+4. Write **every Callout that fits a profile** from Card A (`B-CO1` …), **at least 3 Sub-Headlines** (`B-SH1` …) and **at least 2 Deck Copy sets** (`B-DC1` …). Build full option sets (Callout + Main Headline + Sub-Headline) for at least 3 different angles, and more where the headlines support them. A headline, callout or sub-headline can belong to more than one set. Note which profile and objections each option speaks to. Sub-headlines are also candidate blog sections or carousel slides: say so where they fit.
+5. Fact-check every claim against Card A's sources and the business facts. Anything that can't be backed up stays, with a FLAG naming the problem and a fix (a softer wording, or the fact to confirm).
+6. Run the **promise check** on every option. A promise the content can't fully deliver gets a FLAG with the fix; it isn't removed.
 7. **Channel versions (5-step merge):**
    1. Primary audience, goal and channel, from Card A's Source.
    2. Decide which elements can differ by channel: the SEO title, on-page headline, social card (Open Graph) and email subject.
    3. Write the **straightforward** version (plain, with keywords).
    4. Write the **click-likely** version (social or curiosity), with no other limits.
    5. **Merge** them toward the primary audience, with the critical keywords near the front.
-   Output the SEO title (about 60 characters or fewer), on-page headline, social card headline, email subject (under 50 characters) and ad headline (30 characters).
+   Output the SEO title (about 60 characters or fewer), on-page headline, social card headline, email subject (under 50 characters) and ad headline (30 characters), for each option set where it fits (`B-SV1` …).
 8. **Measure plan:** for each option, name the channel it will run in and what to track (clicks, plus engagement or conversions). If it can be split-tested (email subjects, ads, social), say how.
 
 ## Output
@@ -211,13 +214,14 @@ without ever ____
 
 Hi, My name is ____
 ```
-2. **Three headline options (always more than one)**: Options A, B and C. Each one is a complete headline set: Callout + Main Headline + Sub-Headline (Hook → Method → Action). Each uses a different Grabber or angle. For each option, add one line on when to use it (channel, Passive or Seeker) and its Four U's score. Recommend one, but let the owner choose.
-3. **Finished copy**: the recommended option as it would read on the page, smoothed into natural sentences, with the Deck Copy.
-4. **Headline scorecard**: every draft with its Four U's scores, reading grade and Grabber type, with the 3 chosen options marked.
+2. **Every option set (at least three)**: each a complete headline set: Callout + Main Headline + Sub-Headline (Hook → Method → Action), listed by its codes. Each uses a different Grabber or angle. For each, add one line on where it could work best (channel or format, Passive or Seeker), the profile and objections it speaks to, and its Four U's score. No single option is recommended: all go forward.
+3. **Suggested copy (to help picture it)**: each option set as it might read, smoothed into natural sentences, with a Deck Copy set. These are options, not final words.
+4. **Headline scorecard**: every draft with its code, Four U's scores, reading grade, Grabber type and any FLAG.
 4. **Short versions** for the channel: an ad headline (30 characters), an email subject (under 50 characters), a social post opener.
-5. **Claim check**: each factual claim and its source, plus anything removed because it couldn't be proved.
+5. **Claim check**: each factual claim and its source, and every FLAG (claims that couldn't yet be proved, with the fix).
 6. **Questions for the owner**: for each open question, say which blank it fills and why the copy can't be finished without it, for example the guarantee or risk reversal, the customer story for the deck copy, the narrator's name, a stock fact or a timeline.
-7. **Handoff**: "Ready for Card C: Story Telling." Card C uses the deck copy's "how a [person] from [place]" line as the story's starting point.
+7. **Codes**: every callout, headline, sub-headline, deck copy set and short version with its code and exact words, for the code index in the handover.
+8. **Handoff**: "Ready for Card C: Story Telling." Card C uses the deck copy's "how a [person] from [place]" lines as story starting points.
 
 ## Open questions about the card
 - **B.U.D.A.**: the method (Hook → Method → Action) was confirmed by the owner on 27 Nov 2026. What the letters stand for is still unknown; fill it in if it's found.

@@ -23,7 +23,7 @@ allowed-tools:
 2. Never guess a number; report gaps.
 3. Australian English, DD/MM/YYYY, no em dashes.
 4. The audit reads and recommends. It changes nothing on the Page.
-5. **Content method:** results report into the one four-R scorecard in `backward-design-content` Step 7 (Reach, Reaction, Response, Results, by path: booking path and in-salon path). Map this channel's numbers to the four Rs and say which R moved. Results come from GA4, Google profile calls and Shortcuts booking counts, never takings unless Rory asks. See `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`.
+5. **Content method:** results report into the one four-R scorecard in `backward-design-content` Step 7 (Reach, Reaction, Response, Results, by path: booking path and in-salon path). Map this channel's numbers to the four Rs and say which R moved. Results come from GA4, Google profile calls and Shortcuts booking counts, never takings unless the owner asks. See `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`.
 6. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
 
 # FB Audit: Facebook Health Score
@@ -32,7 +32,7 @@ allowed-tools:
 
 1. Metricool (brand 7970288): the `fb-analyze` Phase 1 field sets for the last 12 months (feed posts, reels, trend, audience, best times).
 2. Save the post texts and run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/score_facebook.py` with `--audit` on each post with text (one file per post); collect gate failures and issues.
-3. Page checklist (`fb-page-and-conversion.md` Section 2): Metricool can't see Page settings. Ask Rory, in one message, for what you can't check: current action button, whether recommendations are on and the rating, whether an instant reply is on, profanity filter and blocked words, Instagram auto-sharing on or off, cover and profile photos (a screenshot is fine), Meta Business Suite response rate and time. Anything he skips is "not checked".
+3. Page checklist (`fb-page-and-conversion.md` Section 2): Metricool can't see Page settings. Ask the owner, in one message, for what you can't check: current action button, whether recommendations are on and the rating, whether an instant reply is on, profanity filter and blocked words, Instagram auto-sharing on or off, cover and profile photos (a screenshot is fine), Meta Business Suite response rate and time. Anything they skip is "not checked".
 4. Note whether any big posts were boosted (ask; Metricool may not show it).
 
 ## Phase 2: Parallel review
@@ -47,10 +47,10 @@ Spawn six general-purpose agents in parallel, one per dimension brief in `fb-aud
 
 ## Phase 4: Action plan
 
-- **This week (max 3):** high impact, low effort, each tied to a finding (for example: stop posting bare photos; remove "laser" wording from future posts; turn on the instant reply after Rory approves the text).
+- **This week (max 3):** high impact, low effort, each tied to a finding (for example: stop posting bare photos; remove "laser" wording from future posts; turn on the instant reply after the approver approves the text).
 - **Next 30 days (3 to 5):** with the metric each should move.
 - **60 to 90 days (2 or 3):** structural (a reel a week; Facebook events for open days; Facebook competitors added in Metricool).
-- Any Page setting change is a recommendation for Rory, not an action.
+- Any Page setting change is a recommendation for the owner, not an action.
 
 ## Phase 5: Check
 
@@ -72,7 +72,7 @@ Facebook Health Score: __/100 [band]
 ### Critical issues (claims and compliance first)
 ### Action plan (this week / 30 days / 60 to 90 days)
 ### Not checked (and why)
-### Sources: Metricool pull date; Rory's checklist answers; fb-sources.md codes for every platform rule cited
+### Sources: Metricool pull date; the owner's checklist answers; fb-sources.md codes for every platform rule cited
 ```
 
-Save the report where Rory asks, or `/tmp/fb-audit-report.md`. Add the score and date to the history table in `fb-account-baseline.md` when the plugin is next updated.
+Save the report where the owner asks, or `/tmp/fb-audit-report.md`. Add the score and date to the history table in `fb-account-baseline.md` when the plugin is next updated.

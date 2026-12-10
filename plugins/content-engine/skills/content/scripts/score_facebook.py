@@ -114,7 +114,7 @@ def check(text: str, link_post: bool = False) -> dict:
     emoji = EMOJI_RE.findall(stripped)
     gates["no_emoji"] = not emoji
     if emoji:
-        add("block", f"{len(emoji)} emoji", "Remove all emoji (Rory's standing rule)", "Salon rule")
+        add("block", f"{len(emoji)} emoji", "Remove all emoji (the business's standing rule)", "Salon rule")
 
     bait_hits = [desc for pat, desc in BAIT_PATTERNS if re.search(pat, stripped, re.I)]
     gates["no_engagement_bait"] = not bait_hits
@@ -136,7 +136,7 @@ def check(text: str, link_post: bool = False) -> dict:
     no_placeholders = re.sub(r"\[TO CONFIRM[^\]]*\]", " ", stripped)
     caps = [w for w in CAPS_RE.findall(no_placeholders) if w not in ALLOWED_CAPS]
     if "[TO CONFIRM" in stripped:
-        add("high", "Placeholder [TO CONFIRM] still in the text", "Confirm the fact with Rory before this is posted", "Plugin rule")
+        add("high", "Placeholder [TO CONFIRM] still in the text", "Confirm the fact with the owner before this is posted", "Plugin rule")
     if re.search(r"Ella\s+Bache", stripped):
         add("low", "'Ella Bache' without the accent", "Write 'Ella Baché'", "ella-bache-hobart.md 3")
     exclaim_runs = re.findall(r"!{2,}", stripped)

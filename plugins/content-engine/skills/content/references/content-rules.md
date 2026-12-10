@@ -101,7 +101,7 @@ Check each tag on Instagram before using it: it should exist, look like your con
 
 ## Emojis
 
-None. Rory's standing rule: no emoji in social media posts (captions, post text, comment replies). Use words instead.
+None. The business's standing rule: no emoji in social media posts (captions, post text, comment replies). Use words instead.
 
 ## Caption templates
 

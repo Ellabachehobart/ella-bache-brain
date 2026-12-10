@@ -5,7 +5,7 @@ Use this file every time you fill in Side 2. It explains what goes in each line,
 
 Labels used on every line:
 - **FOUND**: backed by a source (named, dated, with a count where there is one).
-- **ASSUMPTION**: a reasoned guess; Rory must confirm it.
+- **ASSUMPTION**: a reasoned guess; the owner must confirm it.
 - **NOT FOUND**: looked for, with nothing usable found. Leave it blank instead of guessing.
 
 ---
@@ -15,7 +15,7 @@ Labels used on every line:
 ### EMOTIONS
 **1. What is your prospect's greatest fear?**
 - *Looking for:* the one thing they're afraid will happen if they book, or if they don't. It should be about their life, not about the treatment.
-- *Build it from:* complaints in reviews (the salon's Google and My Local Salon reviews, competitors' public reviews), So Bad stories (from therapists, through Rory, and from forum posts quoted in search results), and "will it hurt / is it worth it / will it make me break out" questions in Search Console and comments.
+- *Build it from:* complaints in reviews (the salon's Google and My Local Salon reviews, competitors' public reviews), So Bad stories (from therapists, through the owner, and from forum posts quoted in search results), and "will it hurt / is it worth it / will it make me break out" questions in Search Console and comments.
 - *Good:* "Paying for a facial and walking out red and broken out the week of my sister's wedding." ⟦ILLUSTRATIVE⟧ (Personal, concrete, in their words.)
 - *Bad:* "Poor treatment quality." (Generic and written from the seller's side.)
 - *Test:* would a client nod if a therapist said it back to them at the skin check?
@@ -40,7 +40,7 @@ Labels used on every line:
 
 ### SHOWS | MAGAZINES | CELEBRITIES
 - *Looking for:* the media this client watches and reads, and who they trust. Card B uses it for Psychographic callouts.
-- *Build it from:* Rory and the therapists, mentions in reviews, Metricool audience data, and current magazine covers (the card's Magazine Covers source). This is a card field: always attempt it. Write NOT FOUND only after trying, never a guess, and list it in Gaps.
+- *Build it from:* the owner and the therapists, mentions in reviews, Metricool audience data, and current magazine covers (the card's Magazine Covers source). This is a card field: always attempt it. Write NOT FOUND only after trying, never a guess, and list it in Gaps.
 - *Salon rule:* names here are research only. Never use a celebrity's image or name in salon content, and never imply they endorse the salon.
 
 ### LIKES (3) and DISLIKES (3)
@@ -53,16 +53,16 @@ Labels used on every line:
 - *Looking for:* what the client will compare against, in AUD, from Hobart salons' own menus and the salon's price list, with the date checked.
 - LOW = the cheapest real option they'd consider (a basic facial elsewhere, or doing it at home). MED = the usual Hobart price. HIGH = premium (a clinic or a long advanced facial).
 - *Bad:* a mainland or overseas price, a price from memory, or a sale price shown as if it were the normal price. Salon prices come from `ella-bache-business` Section 3, where some are still [TO CONFIRM].
-- *Money rule:* treatment prices are fine. Never pull the salon's takings, wages or other financial figures for this line (Rory's rule).
+- *Money rule:* treatment prices are fine. Never pull the salon's takings, wages or other financial figures for this line (the business's rule).
 
 ### AVATAR
-- *Looking for:* **one** specific person, not a group. Every field is FOUND (from Shortcuts counts, Metricool audience data or Rory) or marked ASSUMPTION.
-- SEX, AGE: from Shortcuts client counts, Metricool audience data, or Rory.
+- *Looking for:* **one** specific person, not a group. Every field is FOUND (from Shortcuts counts, Metricool audience data or the owner) or marked ASSUMPTION.
+- SEX, AGE: from Shortcuts client counts, Metricool audience data, or the owner.
 - RELIGIOUS, CONSERVATIVE / LIBERAL: only if it matters for this offer. Otherwise write "Not relevant". Never guess these.
 - INCOME / ED: rough bands, such as "middle". These are usually ASSUMPTIONs. Never look up a client's finances.
 - HOBBY / HOBBIES: what fills their week (outdoors in Tasmanian weather, gym, office, kids' sport). This drives the setting in the copy.
 - MARRIED / KIDS: life stage, which shapes the story (Card C).
-- URBAN / RURAL: greater Hobart suburb or further out (from Rory, or Shortcuts postcodes as counts only).
+- URBAN / RURAL: greater Hobart suburb or further out (from the owner, or Shortcuts postcodes as counts only).
 - LEFT / RIGHT BRAIN: Left = wants reasons and facts. Right = wants pictures and feelings. Decide from how their questions are worded.
 - MISC.: the detail that makes them real, such as their job or the skin concern they keep coming back to, in general words. Never a medical diagnosis.
 - AVATAR NAME / FROM: a first name and a real place (a Hobart suburb). Then describe their photo. The avatar is invented for planning; never present it as a real client.
@@ -81,7 +81,7 @@ Labels used on every line:
 - **Life pain**
   - *Good:* "Video calls all day under bad office lights, looking at my own skin." ⟦ILLUSTRATIVE⟧
   - *Bad:* "Wants better skin." (That's a category want, not their life.)
-- **Client answers:** their exact words, recorded by therapists during the skin check (with Rory's agreement) or from a short survey. If you haven't asked yet, write NOT FOUND and list it in Gaps. Never write what you imagine they'd say.
+- **Client answers:** their exact words, recorded by therapists during the skin check (with the approver's agreement) or from a short survey. If you haven't asked yet, write NOT FOUND and list it in Gaps. Never write what you imagine they'd say.
 - **Words to explain:** every term a first-time client might not know (acid mantle, SHR/IPL, patch test, enzyme peel), with a decision to explain it or replace it.
 
 ---

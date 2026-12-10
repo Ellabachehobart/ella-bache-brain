@@ -25,8 +25,8 @@ Read this file before writing, scoring or planning anything. It overrides any ge
 
 **The salon's brand voice is the `ella-bache-brand-voice` skill.** Load it for every piece: who is speaking, the voice in four words, core rules, signature moves, on-voice and off-voice examples, tone by channel, word bank and the pre-publish checklist all live there, and nowhere else in this plugin. Facts come from `ella-bache-business`; claims from `skin-care-expert`.
 
-**Rules for content-engine that sit on top of it** (Rory's standing rules; where the brand voice skill allows more, these win for social media and ads):
-- **No emoji** in any social media post, caption, on-screen text, comment reply or ad. (Rory's standing rule. If the brand voice skill ever allows emoji, this rule wins for social media and ads.)
+**Rules for content-engine that sit on top of it** (the business's standing rules; where the brand voice skill allows more, these win for social media and ads):
+- **No emoji** in any social media post, caption, on-screen text, comment reply or ad. (the business's standing rule. If the brand voice skill ever allows emoji, this rule wins for social media and ads.)
 - **No exclamation marks** in social posts and ads.
 - **Do not reuse** these lines from the 2026 ad drafts: "clear up the acne", "without medication", "healing journey", "prescribe a routine", "never has to escalate to oral medication". They breach Section 5.
 - Australian English, "Ella Baché" with the accent, DD/MM/YYYY, "7 pm" Hobart time, AUD with "$", no em dashes.

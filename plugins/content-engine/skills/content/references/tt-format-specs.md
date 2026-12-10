@@ -50,7 +50,7 @@ Use photo posts for step-by-step routines, "what to bring" checklists, price and
 
 | Item | Rule | Source |
 |---|---|---|
-| Username | Short and searchable. Current handle `ellabachehobart6` (the "6" is not ideal); changing it is Rory's decision | D2 |
+| Username | Short and searchable. Current handle `ellabachehobart6` (the "6" is not ideal); changing it is the owner's decision | D2 |
 | Display name | Should read "Ella Baché Hobart" (currently shows `ellabachehobart6`) | D2 |
 | Bio | Currently empty. What the salon does, where, how to book | D2 |
 | Website link, address, phone, email on the profile | Shown only on a Verified Business Account | T14 |

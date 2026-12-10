@@ -14,7 +14,7 @@ allowed-tools:
 
 ## Step 0: where pillars come from (before anything else)
 
-Content pillars, audiences and narrators come from the content foundations (Notion page **Content strategy (foundations)**, `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Sections 6, 9 and 11), never invented per channel. This skill decides how this channel serves those foundations: formats, rhythm, what the platform rewards. It reads only the hub (`ella-bache-business`, Decisions) and the content spoke's own material; it never takes the Growth System, SEO reports or ad results as inputs (content-method.md Section 0). Anything new it suggests (a pillar, an audience) goes to Rory as a proposal for the foundations.
+Content pillars, audiences and narrators come from the content foundations (Notion page **Content strategy (foundations)**, `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Sections 6, 9 and 11), never invented per channel. This skill decides how this channel serves those foundations: formats, rhythm, what the platform rewards. It reads only the hub (`ella-bache-business`, Decisions) and the content spoke's own material; it never takes the Growth System, SEO reports or ad results as inputs (content-method.md Section 0). Anything new it suggests (a pillar, an audience) goes to the owner as a proposal for the foundations.
 
 ## Before you start
 
@@ -53,7 +53,7 @@ From `tt-account-baseline.md` Section 2: followers, videos, profile state, unkno
 
 What the salon should not try on TikTok: microneedling promotion [T3], intimate waxing [T5], paid creator posts for SHR/IPL or clinical facials [T7], paid ads for skin treatments [T8].
 
-## Phase 5: Setup decisions for Rory (one at a time)
+## Phase 5: Setup decisions for the owner (one at a time)
 
 1. Business Account (commercial sounds, analytics, scheduler) [T14, T18].
 2. Business verification (needed to show the website link and phone) [T14, T15].

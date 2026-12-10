@@ -1,13 +1,13 @@
 # LinkedIn content rules
 
-How to write for the salon's LinkedIn Page, and for Rory or Katie Mackay (the owner) posting as themselves. Read with `li-ranking.md`. Source codes refer to `li-sources.md`. `ella-bache-hobart.md` (voice in Section 3, claims and disclosure in Section 5) always applies.
+How to write for the salon's LinkedIn Page, and for the owners posting as themselves. Read with `li-ranking.md`. Source codes refer to `li-sources.md`. `ella-bache-hobart.md` (voice in Section 3, claims and disclosure in Section 5) always applies.
 
 ## 1. Who reads it, and what they want
 
 | Reader | What they care about | What the salon offers them |
 |---|---|---|
 | Hobart employers, office managers, HR | Staff rewards, end-of-year gifts, wellbeing | Gift vouchers in any amount; group bookings [TO CONFIRM any corporate pricing] |
-| Local business owners | How another small business runs | Rory's and Katie's real experience running a franchise salon |
+| Local business owners | How another small business runs | The owners' real experience running a franchise salon |
 | Beauty therapists and students | Jobs, training, workplace culture | The team, training, what it's like to work there |
 | Partners (sport, events, community groups) | Credible, local, well-run partners | Partnerships the salon has actually agreed (the Devils proposal stays private until agreed) |
 | Professionals as clients | Time, results without fuss | Skin diagnosis, lunchtime-friendly treatments, booking ease |
@@ -19,7 +19,7 @@ Write for one of these readers per post. Name them in the first line when it hel
 | Part | Job |
 |---|---|
 | First line (within about 140 characters) | The point, or the specific situation. This is all most people see before "see more" |
-| The real detail | Something only the salon could say: a number Rory confirms, what happened, what was decided and why [L5] |
+| The real detail | Something only the salon could say: a number the approver confirms, what happened, what was decided and why [L5] |
 | The lesson or use | What the reader can take from it, in plain words |
 | One next step | Ask a genuine question, or say how to buy or book |
 | 0 to 3 hashtags | Only topic ones [L19] |
@@ -29,9 +29,9 @@ Short paragraphs (1 to 3 sentences), blank line between them. No headings, no bo
 ## 3. Voice on LinkedIn
 
 - The salon's voice (`ella-bache-hobart.md` Section 3), a little more businesslike: plain, warm, specific.
-- First person for Rory or Katie ("I"), "we" for the Page.
+- First person for the owners ("I"), "we" for the Page.
 - No buzzwords: no "excited to announce", "humbled", "thrilled", "game-changer", "synergy", "leverage", "journey" (the salon already bans "healing journey" in ads).
-- Use AI to help, but every post must sound like the person and carry their perspective [L5]. Rory or Katie confirm the real detail before it goes out.
+- Use AI to help, but every post must sound like the person and carry their perspective [L5]. The owners confirm the real detail before it goes out.
 
 ## 4. Calls to action: LinkedIn-safe and not
 
@@ -60,7 +60,7 @@ One call to action per post.
 
 - Cosmetic wording: "helps", "targets the appearance of", "supports". Never cure, treat (a condition), heal, clear, fix, guaranteed, "safe and effective" [S32]. LinkedIn also removes false health content [L6].
 - The SHR/IPL is not a laser.
-- No invented numbers. Business figures (clients seen, years, team size) only if Rory gives or confirms them. Financial figures (revenue, wages, profit) are never used unless Rory asks at the time (his standing rule).
+- No invented numbers. Business figures (clients seen, years, team size) only if the owner gives or confirms them. Financial figures (revenue, wages, profit) are never used unless the owner asks at the time (the business's standing rule).
 - Staff facts (years of experience, qualifications) only as confirmed by that person.
 
 ## 8. Disclosure
@@ -73,16 +73,16 @@ One call to action per post.
 - Giveaways, competitions, raffles, lucky draws: LinkedIn doesn't allow them at all [L6, L8]. The Facebook winter raffle can't be copied here. A post can mention an in-salon offer, not a draw.
 - Body or waxing images; anything sexual [L6].
 - Client before-and-afters (the audience is professional; use Instagram, with consent and approval).
-- Financial figures unless Rory asks at the time.
+- Financial figures unless the owner asks at the time.
 - Competitors by name.
 
 ## 10. Templates
 
-**A. Owner lesson (Rory or Katie, as themselves)**
+**A. Owner lesson (the owners, as themselves)**
 ```
 [Specific situation in one line.]
 
-[What happened, with one real detail Rory confirms.]
+[What happened, with one real detail the approver confirms.]
 
 [What we changed and why.]
 
@@ -95,7 +95,7 @@ One call to action per post.
 ```
 For Hobart workplaces planning end-of-year gifts: a gift voucher can be any amount.
 
-[Real detail: what people most often use them for, as Rory confirms.]
+[Real detail: what people most often use them for, as the approver confirms.]
 
 To order: (03) 6234 2379 or hobart@ellabachesalons.com.au. [TO CONFIRM: bulk or invoice option]
 ```

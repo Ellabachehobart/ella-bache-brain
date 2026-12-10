@@ -7,7 +7,7 @@ If the account has fewer than 6 videos, run the audit as a **setup audit**: scor
 ## TT-A1 Hooks and watch-through (weight 25%)
 - Average watch time as a share of length (TKPO15 / TKPO06) for each video; median; the 3 lowest.
 - Full video watched rate (TKPO13): median and range.
-- For the 3 lowest: watch the first 2 seconds (Rory shares links or screenshots) and score the Hook category in `tt-scoring-system.md`.
+- For the 3 lowest: watch the first 2 seconds (the owner shares links or screenshots) and score the Hook category in `tt-scoring-system.md`.
 
 ## TT-A2 Distribution (weight 20%)
 - Views per video; median; trend by month.
@@ -25,13 +25,13 @@ If the account has fewer than 6 videos, run the audit as a **setup audit**: scor
 - Path to a booking: is there a working way to book from the profile?
 
 ## TT-A5 Community and consistency (weight 10%)
-- Comments per video; share answered (ask Rory or look at the videos).
+- Comments per video; share answered (ask the owner or look at the videos).
 - Posting rhythm: videos per week, gaps over 14 days, clusters.
 - Followers gained and lost (TKEV16, TKEV17).
 
 ## TT-A6 Compliance (weight 10%)
 - Run `score_tiktok.py` with `--audit` on every caption; list every BLOCK and HIGH item with the video date.
-- Disclosure setting on promotions (ask Rory; Metricool doesn't show it).
+- Disclosure setting on promotions (ask the owner; Metricool doesn't show it).
 - Filming rules [T5], microneedling [T3], creator posts in prohibited categories [T7].
 - Any boosts or ads (ask), against `tt-partners-and-promotions.md` Section 3.
 

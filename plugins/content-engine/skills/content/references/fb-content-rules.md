@@ -17,7 +17,7 @@ Write for a local regular: warm, plain, practical. Less punchy than Instagram, m
 5. **Contact line when booking is the goal:** "(03) 6234 2379 | 7 Criterion Street, Hobart". For online booking, say which category to look under, because the widget can't open on one service.
 6. **0 to 3 hashtags**, only if they help search (#Hobart, #HobartBeauty, a treatment word). Many good Facebook posts need none [S11, S12, S28].
 
-No padding. No list of unrelated hashtags. No emoji (Rory's standing rule). No em dashes.
+No padding. No list of unrelated hashtags. No emoji (the business's standing rule). No em dashes.
 
 ## 3. Calls to action: Facebook-safe and not
 
@@ -125,5 +125,5 @@ Meet [first name].
 | Curiosity-gap link teasers, ALL CAPS, "!!!" | Clickbait [S7] |
 | More than 3 hashtags; unrelated hashtags | [S11, S12] |
 | Reposted head-office or third-party material | Unoriginal [S13] |
-| Emoji | Rory's standing rule |
+| Emoji | The business's standing rule |
 | "Laser", "treat", "cure", "fix", "safe and effective", "results guaranteed" | Claims rules |

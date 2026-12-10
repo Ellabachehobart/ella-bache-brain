@@ -14,7 +14,7 @@ allowed-tools:
 
 ## Step 0: where pillars come from (before anything else)
 
-Content pillars, audiences and narrators come from the content foundations (Notion page **Content strategy (foundations)**, `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Sections 6, 9 and 11), never invented per channel. This skill decides how this channel serves those foundations: formats, rhythm, what the platform rewards. It reads only the hub (`ella-bache-business`, Decisions) and the content spoke's own material; it never takes the Growth System, SEO reports or ad results as inputs (content-method.md Section 0). Anything new it suggests (a pillar, an audience) goes to Rory as a proposal for the foundations.
+Content pillars, audiences and narrators come from the content foundations (Notion page **Content strategy (foundations)**, `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Sections 6, 9 and 11), never invented per channel. This skill decides how this channel serves those foundations: formats, rhythm, what the platform rewards. It reads only the hub (`ella-bache-business`, Decisions) and the content spoke's own material; it never takes the Growth System, SEO reports or ad results as inputs (content-method.md Section 0). Anything new it suggests (a pillar, an audience) goes to the owner as a proposal for the foundations.
 
 ## Before you start
 
@@ -37,11 +37,11 @@ Content pillars, audiences and narrators come from the content foundations (Noti
 ## Phase 3: What LinkedIn rewards
 
 - **LinkedIn says [L1, L2, L5]:** knowledge or advice, constructive professional conversation, time spent, relevance to the viewer's work and location; less engagement bait, recycled content and generic AI posts without a clear perspective; no pods or automated comments.
-- **Our reading:** one real detail per post; people (Rory, Katie, the team) over polish; weekly, not daily; LinkedIn is the one channel where the owners' own voice matters most.
+- **Our reading:** one real detail per post; people (the owner, Katie, the team) over polish; weekly, not daily; LinkedIn is the one channel where the owners' own voice matters most.
 
 ## Phase 4: Page vs people
 
-Explain `li-ranking.md` Section 4. Rory and Katie decide if they'll post as themselves; the plan works with the Page alone, but slower.
+Explain `li-ranking.md` Section 4. The owners decide if they'll post as themselves; the plan works with the Page alone, but slower.
 
 ## Phase 5: Pillars
 

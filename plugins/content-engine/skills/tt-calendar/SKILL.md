@@ -19,15 +19,15 @@ allowed-tools:
 
 A calendar places **pieces from approved campaigns' content maps** (Notion **Campaigns** and **Pieces**, listed in `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Section 11). It never invents pieces or fills slots from generic pillars or percentages.
 1. List the approved campaigns that run in the period and their content maps (piece, channel, audience job, objections, date).
-2. Place those pieces at this channel's best times. Check the balance of audience jobs across the period (Discovery, Branding, Conversion, Obsession) and the lens's burnout flags; flag gaps to Rory as "a campaign is needed for X", never by adding a stray post.
+2. Place those pieces at this channel's best times. Check the balance of audience jobs across the period (Discovery, Branding, Conversion, Obsession) and the lens's burnout flags; flag gaps to the owner as "a campaign is needed for X", never by adding a stray post.
 3. Operational posts (hours, closures) go in as Operational pieces.
-4. Each slot links to its piece record; a piece is only scheduled after its record passes the method check and Rory has approved the exact words.
+4. Each slot links to its piece record; a piece is only scheduled after its record passes the method check and the approver has approved the exact words.
 
 ## Before you start
 
 1. Read `references/ella-bache-hobart.md` (Section 4 Australian calendar, Section 6 approval), `references/tt-account-baseline.md` (Sections 5 and 6), `references/tt-content-rules.md`, `references/tt-partners-and-promotions.md` Section 2, and `references/repurpose-playbook.md` if the calendar spans channels.
 2. Australian English, DD/MM/YYYY, no em dashes, no emoji.
-3. Nothing is scheduled without Rory's yes on each video (file, caption, date, time).
+3. Nothing is scheduled without the approver's yes on each video (file, caption, date, time).
 4. **Content method:** Step 0 above. It runs before this list.
 5. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
 
@@ -41,7 +41,7 @@ A calendar places **pieces from approved campaigns' content maps** (Notion **Cam
 
 ## Phase 2: Mix (starting split, plugin guidance to test)
 
-_Content-engine 5.0.0: this split is a check on the balance of pieces placed from approved campaigns' content maps (Step 0), never a source of new slots. A gap goes to Rory as "a campaign is needed for X"._
+_Content-engine 5.0.0: this split is a check on the balance of pieces placed from approved campaigns' content maps (Step 0), never a source of new slots. A gap goes to the owner as "a campaign is needed for X"._
 
 | Type | Share | Notes |
 |---|---|---|
@@ -65,9 +65,9 @@ Status: idea, scripted (`tt-video`), filmed, edited, scored, approved, scheduled
 
 ## Phase 5: Scheduling (only after approval)
 
-- Prefer `createScheduledPostForReview` (sends to Metricool for review); `createScheduledPost` only if Rory says to schedule directly.
+- Prefer `createScheduledPostForReview` (sends to Metricool for review); `createScheduledPost` only if the owner says to schedule directly.
 - Captions 2,200 characters or less; videos 3 minutes or less [T11, T13].
-- Disclosure: confirm Metricool sets the own-business flag; if it can't, note "turn on Your brand in the app after posting" for Rory [T6].
+- Disclosure: confirm Metricool sets the own-business flag; if it can't, note "turn on Your brand in the app after posting" for the owner [T6].
 - Videos with a commercial sound added in the app can't be scheduled with that sound from Metricool; post those in the app.
 
 ## Phase 6: Deliver

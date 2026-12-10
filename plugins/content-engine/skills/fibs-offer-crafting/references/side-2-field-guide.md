@@ -4,8 +4,8 @@
 This file explains each line: what it needs, where it comes from, and good and bad answers, with salon examples marked ⟦ILLUSTRATIVE⟧. For a full worked sheet, see `worked-example-ella-bache.md` (the salon's Signature Facial run, 28/11/2026); `worked-example-icon-footwear.md` is an older reference from another business. Salon rules for prices, scarcity, "free" and proof: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Section 8.
 
 Labels:
-- [CHECK]: a fact to confirm in Shortcuts, the salon's price list (`ella-bache-business` Section 3) or with Rory before publishing.
-- [OWNER]: Rory's decision.
+- [CHECK]: a fact to confirm in Shortcuts, the salon's price list (`ella-bache-business` Section 3) or with the owner before publishing.
+- [OWNER]: the owner's decision.
 - NONE: no real proof or fact exists for this line, so it stays out of the copy.
 
 ---

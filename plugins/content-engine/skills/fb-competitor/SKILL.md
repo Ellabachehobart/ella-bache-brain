@@ -1,6 +1,6 @@
 ---
 name: fb-competitor
-description: "Facebook competitor research for Ella Baché Hobart (Escape, White Sage and others Rory names): their Facebook Pages, posting, offers, events and reviews, Metricool Facebook competitor data when set up, and the Meta Ad Library, compared with the salon's own Facebook baseline. Hooks and formats to adapt, never copy. Use for \"Facebook competitors\", \"what are Escape doing on Facebook\"."
+description: "Facebook competitor research for Ella Baché Hobart (Escape, White Sage and others the owner names): their Facebook Pages, posting, offers, events and reviews, Metricool Facebook competitor data when set up, and the Meta Ad Library, compared with the salon's own Facebook baseline. Hooks and formats to adapt, never copy. Use for \"Facebook competitors\", \"what are Escape doing on Facebook\"."
 allowed-tools:
 - Read
 - Write
@@ -28,13 +28,13 @@ allowed-tools:
 
 ## Phase 1: Targets
 
-1. Default: Escape and White Sage. Ask Rory for each one's exact Facebook Page (name and link) before researching; never assume a Page from a search result.
-2. Add any Rory names. Two to five Pages.
+1. Default: Escape and White Sage. Ask the owner for each one's exact Facebook Page (name and link) before researching; never assume a Page from a search result.
+2. Add any the owner names. Two to five Pages.
 
 ## Phase 2: Collect
 
-1. **Metricool Facebook competitors:** none set up (27/11/2026). If Rory adds them in Metricool, use FBCO02, FBCO13, FBCO06 (followers), FBCO07 (posts), FBCO10 (engagement per 1,000 followers), FBCO08, FBCO05, FBCO09; then FBCP* for their posts. Suggest adding them; adding is Rory's decision.
-2. **Meta Ad Library** (`ads_library_search` on the Meta connector, if available): ads each business is running. The Ad Library is public, but before using the Meta connector, tell Rory what you'll look up and why, and wait for his yes.
+1. **Metricool Facebook competitors:** none set up (27/11/2026). If the owner adds them in Metricool, use FBCO02, FBCO13, FBCO06 (followers), FBCO07 (posts), FBCO10 (engagement per 1,000 followers), FBCO08, FBCO05, FBCO09; then FBCP* for their posts. Suggest adding them; adding is the owner's decision.
+2. **Meta Ad Library** (`ads_library_search` on the Meta connector, if available): ads each business is running. The Ad Library is public, but before using the Meta connector, tell the owner what you'll look up and why, and wait for their yes.
 3. **Their public Facebook Page** (if it loads): posting frequency, formats, offers, events, how they answer comments, recommendation rating. Facebook pages often don't load through fetch: don't work around that and don't scrape. Use what loads and say what didn't.
 4. **Web:** their websites and service menus, current offers, Google review summaries.
 5. Record every figure with its source and date.
@@ -59,12 +59,12 @@ Blank rather than estimate.
 - **Ideas to adapt (never copy):** their pattern (with source), the salon's version (passing claims and bait rules), why it should work on Facebook (`fb-ranking.md`).
 - **Formats to test:** two or three.
 - **Gaps:** what they do on Facebook that the salon doesn't; what the salon owns (Observ skin diagnosis, Ella Baché home care, Tasmanian-born team, acne approach alongside the doctor).
-- **Claims watch (private, for Rory only):** competitor claims that look non-compliant, so the salon doesn't copy them.
+- **Claims watch (private, for the owner only):** competitor claims that look non-compliant, so the salon doesn't copy them.
 
 ## Phase 5: Check and deliver
 
 - [ ] Every number sourced and dated
-- [ ] Pages confirmed by Rory
+- [ ] Pages confirmed by the owner
 - [ ] Adapted ideas original and compliant
 - [ ] Competitors never named in suggested public posts
 

@@ -14,8 +14,8 @@ allowed-tools:
 
 This skill writes channel wording, so it is step 10 of the content method (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`). It never starts from a blank page or an old draft.
 
-1. **Routing.** Answer the three questions in content-method.md Section 2: is it operational; which approved campaign is it part of; what audience job does it do. No approved campaign: stop, say so, and offer to build the campaign (brief, lens, Card A, objections, Cards B to D, content map) for Rory's yes. Any offer is Conversion.
-2. **Piece record.** Fill `${CLAUDE_PLUGIN_ROOT}/skills/content/references/piece-record.md` from the campaign, its cards and its content map. An existing draft, pasted caption or head-office post goes into Card A as research; `starting_text` is always `none`.
+1. **Routing.** Answer the three questions in content-method.md Section 2: is it operational; which approved campaign is it part of; what audience job does it do. No approved campaign: stop, say so, and offer to build the campaign: stage 1 (brief, lens, Card A, objections, Cards B to D, idea map, handover) and stage 2 (clusters), each with the approver's yes (content-method.md Section 1). Any offer is Conversion.
+2. **Piece record.** Fill `${CLAUDE_PLUGIN_ROOT}/skills/content/references/piece-record.md` from the campaign, its approved cluster list (the content map) and the stage 1 codes the piece uses. An existing draft, pasted caption or head-office post goes into Card A as research; `starting_text` is always `none`.
 3. **Method check.** Run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/content/scripts/check_method.py <record>`. BLOCKED means stop and fix the record or the campaign. Write nothing until it says PASS.
 4. **Write from the cards.** Card B says what the opening must say (this skill makes it work on the platform); Card A gives the clients' own words and questions; Card C gives the story, only from a real narrator who agreed; Card D gives the close for Conversion pieces. Answer every objection in `objections_answered`.
 5. **Score with the record.** The scoring script takes `--record <record>`; it refuses without a passing check (gate 0). Deliver the record with the draft, and tick Method ready on the piece in Notion **Pieces**.
@@ -23,7 +23,7 @@ This skill writes channel wording, so it is step 10 of the content method (`${CL
 ## Before you start
 
 1. Read `references/li-partners-and-rules.md` (all), `references/ella-bache-hobart.md` Section 5, `references/li-content-rules.md` Sections 5, 8 and 9.
-2. Not legal advice: flag uncertainty. No ads-account lookups or spend without Rory's yes on the exact check or spend.
+2. Not legal advice: flag uncertainty. No ads-account lookups or spend without the approver's yes on the exact check or spend.
 3. Australian English, no em dashes, no emoji.
 4. **Content method:** Step 0 above (routing, piece record, method check). It runs before this list.
 5. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
@@ -49,8 +49,8 @@ Invite, never require; no like rotas [L6]; spotlights only with the person's app
 
 ## Phase 4: Paid
 
-Health claims and treatment ads are restricted [L16]; vouchers, workplace offers and hiring are the realistic uses. Say what and why, wait for Rory's yes, 18+ audience, no health-data targeting.
+Health claims and treatment ads are restricted [L16]; vouchers, workplace offers and hiring are the realistic uses. Say what and why, wait for the approver's yes, 18+ audience, no health-data targeting.
 
 ## Phase 5: Deliver
 
-The plan or post, disclosure, the checklist in `li-partners-and-rules.md` Section 5, and the decisions for Rory.
+The plan or post, disclosure, the checklist in `li-partners-and-rules.md` Section 5, and the decisions for the owner.

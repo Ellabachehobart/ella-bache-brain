@@ -14,7 +14,7 @@ Metricool network `linkedin`, Page urn:li:organization:143970896. Data available
 | Audience | LIDC01/02 country, LIDA01/02 area, LIDI01/02 industry, LIDF01/02 function, LIDS01/02 seniority, LIDZ01/02 company size |
 | Newsletters (once eligible) | LIST* |
 
-LIEV03 (impressions) is deprecated: use LIEV22. Metricool does not track LinkedIn competitors. Rory's and Katie's personal profiles are not in Metricool; their post analytics are in LinkedIn.
+LIEV03 (impressions) is deprecated: use LIEV22. Metricool does not track LinkedIn competitors. The owners' personal profiles are not in Metricool; their post analytics are in LinkedIn.
 
 ## 2. Starting point (27/11/2026)
 
@@ -23,8 +23,8 @@ LIEV03 (impressions) is deprecated: use LIEV22. Metricool does not track LinkedI
 | Followers | 1 (unchanged 07/10 to 25/11/2026) | LIEV01 |
 | Posts | 0 | LIPO* (no rows 01/01/2025 to 27/11/2026); LIEV27 = 0 |
 | Page impressions | 3 on 06/10/2026 (when created) | LIEV31 |
-| Logo, cover, Overview, button | Unknown | Ask Rory |
-| Admins | Unknown | Ask Rory |
+| Logo, cover, Overview, button | Unknown | Ask the owner |
+| Admins | Unknown | Ask the owner |
 
 ## 3. Milestones LinkedIn names
 
@@ -37,7 +37,7 @@ LIEV03 (impressions) is deprecated: use LIEV22. Metricool does not track LinkedI
 2. **Impressions per post** (LIPO12) and **engagement rate** = (reactions + comments + shares) / impressions x 100. Say which formula is used.
 3. **Comments** (LIPO10): conversation quality matters [L1].
 4. **Clicks** (LIPO09) on gift-voucher, hiring and partnership posts.
-5. **Outcomes:** corporate voucher enquiries, job applications, partnership conversations (ask Rory; note the source).
+5. **Outcomes:** corporate voucher enquiries, job applications, partnership conversations (ask the owner; note the source).
 
 ## 5. Posting times: test windows (no data yet)
 
@@ -51,7 +51,7 @@ After 8 or more posts, compare impressions in the first 48 hours by slot and rep
 
 | By | Target |
 |---|---|
-| 31/12/2026 | Page set up (`li-page`); Rory and Katie decide whether they'll post as themselves; 4 Page posts (1 a week) |
+| 31/12/2026 | Page set up (`li-page`); the owners decide whether they'll post as themselves; 4 Page posts (1 a week) |
 | 31/01/2027 | 8 Page posts; invitations sent to relevant 1st-degree connections; first `li-analyze` |
 | 28/02/2027 | 12 Page posts; 150 followers as the stretch target; first `li-audit` |
 

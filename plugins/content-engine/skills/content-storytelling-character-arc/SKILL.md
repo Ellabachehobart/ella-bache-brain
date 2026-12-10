@@ -1,6 +1,6 @@
 ---
 name: content-storytelling-character-arc
-description: "A thinking lens the content engine applies before and during drafting for Ella Baché Hobart: who the content is told through (the salon, Katie, Rory or a therapist who agrees), which side of that character it shows, where it sits in a longer arc, how the story is shaped, what job it does for the audience (discovery, relationship, sale, loyalty), and whether it should ship. Use whenever planning, briefing, drafting or reviewing posts, series, campaigns, emails or any story-led content."
+description: "A thinking lens the content engine applies before and during drafting for Ella Baché Hobart: who the content is told through (the salon, an owner or a therapist who agrees), which side of that character it shows, where it sits in a longer arc, how the story is shaped, what job it does for the audience (discovery, relationship, sale, loyalty), and whether it should ship. Use whenever planning, briefing, drafting or reviewing posts, series, campaigns, emails or any story-led content."
 ---
 
 # Content Storytelling and Character Arc: a thinking lens
@@ -31,6 +31,8 @@ The frameworks and examples come from studying writer and creator Nik Goodner (@
 **Quick pass (one post, caption or email, inside an approved campaign):** before drafting, answer the six questions in one line each and write them into the piece record (`lens_who` to `lens_ship`). They must agree with the campaign's full pass: the audience job must match the content map. The quick pass is never a substitute for the campaign's full pass.
 
 **Full pass (a calendar, series, campaign or season):** run Questions 1-3 once for the whole plan, then Questions 4-6 for each piece. Do the health check in Question 6 on the plan as a whole.
+
+**At the campaign's stage 1 (research and brainstorm, 5.1.0):** the full pass keeps every answer that fits, not one per question: every narrator, side, arc beat and format that suits the campaign, each coded (`L1-1`, `L4-2` …: question, option). Question 6 doesn't cut ideas at this stage: each burnout or ship-check problem is written as a FLAG beside the option it affects, with a fix. The decision on what ships is made in production. Rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/brainstorm-and-handover.md`.
 
 **Review pass (checking drafts someone else made):** start from Question 6 and work backwards. Is it coherent with the character? Does it do a job? Does it trip any burnout flags?
 
@@ -163,7 +165,7 @@ Use it at two scales:
 - **Piece:** compressed into a reel, carousel, email or caption. The "one day" is the hook, the "because of that" beats are the body, and "ever since then" is the takeaway.
 
 ### Choosing a format (each one shown through an example)
-Choose the format that suits the key leading this piece and the job it has to do (Question 5).
+Choose the format that suits the key leading this piece and the job it has to do (Question 5). At stage 1, list every format that suits, not just one.
 
 | Format | When to reach for it | Example to reason with |
 |---|---|---|
@@ -171,7 +173,7 @@ Choose the format that suits the key leading this piece and the job it has to do
 | **The culture reaction** | Discovery content that shows the character's taste through a shared moment, posted while the moment is still live | Super Bowl ads: crediting Bad Bunny with the best *storytelling* while naming a different ad the best *marketing*, which teaches the audience that the two aren't the same thing; Pepsi's Super Bowl ad borrowing Coca-Cola's polar bear mascot, unpacked layer by layer ("did you catch all these?") and posted fast enough that commenters praised the turnaround; how Mr Rogers would feel about appearing in an ad; the new *Muppet Show* |
 | **The stance carousel** | Pirate or Philosopher key; a bold one-line cover, one idea per slide, building to a turn | "Being one dimensional online is so 2015"; "I hate personal branding"; "You will never own your audience" |
 | **The numbered problems** | Guide or Teacher key; useful and easy to save | "Big ways creators burn their influence": ten problems, one per slide, each anchored by a pop-culture image (George Costanza; Steve Buscemi's "how do you do, fellow kids") |
-| **The framework reveal** | Builds the relationship; hook → problem → reframe → a named tool | Nik's versions ask people to comment a keyword (STORYSCORE, comment "STORY"). **For Ella Baché, never use a comment keyword** (Rory's rule, and Facebook, TikTok and LinkedIn treat it as engagement bait): share the tool in the post, or point to the website or phone |
+| **The framework reveal** | Builds the relationship; hook → problem → reframe → a named tool | Nik's versions ask people to comment a keyword (STORYSCORE, comment "STORY"). **For Ella Baché, never use a comment keyword** (the business's rule, and Facebook, TikTok and LinkedIn treat it as engagement bait): share the tool in the post, or point to the website or phone |
 | **The sustained metaphor** | Any key; one image carries the whole argument | Personality as a piano; a brand as a solar system; Flanderization; "Got Milk?" |
 | **The origin story** | Opening or restarting a chapter | The intro post: past, struggle, mission |
 | **The personal frame** | Gives lighter keys room; humanises the character | A casual story frame (a cooking photo with a joke) showing a side the main feed doesn't |
@@ -212,7 +214,7 @@ Good content is mostly a choice about what *not* to post. Three ideas sit behind
 - **Storytelling needs a tastemaker.** "Storyteller" has become a corporate buzzword. Stories only work when someone curates them: someone with an eye for trends and how they relate to the brand, opinionated, willing to take risks, and respectful of business goals. Know who holds the taste.
 - **Considered risk beats safe trends.** Marketers overuse trends because failing safely looks like bad luck, while failing provocatively looks like your fault. As AI content floods feeds, lived experience and taste are what set a character apart. Safe sameness is the real risk.
 
-### Burnout check (run on every plan; flag each one present)
+### Burnout check (run on every plan; flag each one present; at stage 1 a flag sits beside the idea, it doesn't remove it)
 1. **Always making a comeback.** Announcing a return after every gap. Just get back to posting.
 2. **Ads in the wrong place.** Selling inside short-form story content (see Question 5).
 3. **Ignoring the attention lifecycle.** No plan for dips, so the account panic-posts.
@@ -248,7 +250,7 @@ One per piece:
 - **Ship check** (worth deep work? any burnout flags?):
 
 ## Business settings (Ella Baché Hobart)
-- The salon's narrators and their confirmed chords are recorded in `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Section 6. Until a chord is confirmed there, ask Rory; never assign one.
+- The salon's narrators and their confirmed chords are recorded in `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Section 6. Until a chord is confirmed there, ask the owner; never assign one.
 - Universe candidates and gravity (the brand pillars): same file, Section 6.
 - Where the lens gives way for the salon (comment keywords, pop-culture images): Section 8.
 - The lens's audience job decides which F.I.B.S. cards run, and the channel skill then applies the platform's rules (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`).
@@ -268,5 +270,5 @@ When this lens works with the four F.I.B.S. cards (fibs-offer-research, fibs-hea
 - **Question 4 (shape)** gives Card C the 7-beat spine as the short form of its 14-beat arc, and gives Card B its format choices.
 - **Question 6 (ship)** runs after Card B and Card D, alongside the brand-fatigue rule and "Edit Tomorrow".
 - **Objections:** the online-objection-handling skill's placement map lines up with Question 5's jobs. Use it to decide which silent objections each piece must answer.
-- **Measurement and planning:** backward-design-content frames each plan (outcome, baselines, weakest R) and holds the one four-R scorecard. Lens jobs map to the Rs: Discovery to Reach and Reaction, Branding to Reaction, Conversion to Response and Results, Obsession to Results (repeat purchase).
+- **Measurement and planning:** backward-design-content frames each plan (outcome, all four Rs with bands, baselines and fixes) and holds the one four-R scorecard. Lens jobs map to the Rs: Discovery to Reach and Reaction, Branding to Reaction, Conversion to Response and Results, Obsession to Results (repeat purchase).
 - Robustness: the Nik Goodner examples are dated worked references (November 2026). Re-check accounts and posts before quoting them.

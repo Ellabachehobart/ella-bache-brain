@@ -21,8 +21,8 @@ allowed-tools:
 1. Read `references/tt-account-baseline.md` (field IDs, measures, history) and `references/tt-ranking.md`.
 2. Never guess a number. If a call fails or a field is empty, say it's unavailable.
 3. Australian English, DD/MM/YYYY, no em dashes.
-4. Metricool only. The TikTok ads account is out of scope unless Rory agrees to a specific check first.
-5. **Content method:** results report into the one four-R scorecard in `backward-design-content` Step 7 (Reach, Reaction, Response, Results, by path: booking path and in-salon path). Map this channel's numbers to the four Rs and say which R moved. Results come from GA4, Google profile calls and Shortcuts booking counts, never takings unless Rory asks. See `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`.
+4. Metricool only. The TikTok ads account is out of scope unless the owner agrees to a specific check first.
+5. **Content method:** results report into the one four-R scorecard in `backward-design-content` Step 7 (Reach, Reaction, Response, Results, by path: booking path and in-salon path). Map this channel's numbers to the four Rs and say which R moved. Results come from GA4, Google profile calls and Shortcuts booking counts, never takings unless the owner asks. See `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`.
 6. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
 
 # TT Analyze: TikTok performance from Metricool
@@ -37,7 +37,7 @@ Run in parallel with `getAnalyticsDataByMetrics`:
 
 If there are no videos in the period, say so plainly, report followers and profile views, and point to `tt-strategy` and `tt-profile`. Don't stretch a 1-video period into patterns.
 
-Exclude videos under 3 days old from averages, or mark them. TikTok Studio shows more (search terms, retention curve): ask Rory for screenshots if a question needs them.
+Exclude videos under 3 days old from averages, or mark them. TikTok Studio shows more (search terms, retention curve): ask the owner for screenshots if a question needs them.
 
 ## Phase 2: Calculate
 
@@ -64,7 +64,7 @@ Report medians and averages. Say which engagement formula is used.
 
 ## Phase 4: Compare
 
-With `tt-account-baseline.md` Sections 4 and 6 (targets and alert thresholds). Add the month's row to the history table in Section 7 (propose the edit; Rory approves file changes to the plugin).
+With `tt-account-baseline.md` Sections 4 and 6 (targets and alert thresholds). Add the month's row to the history table in Section 7 (propose the edit; the approver approves file changes to the plugin).
 
 ## Phase 5: Report
 

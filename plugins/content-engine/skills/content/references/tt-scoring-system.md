@@ -76,9 +76,9 @@ The script `scripts/score_tiktok.py` checks what can be checked mechanically in 
 | TG7 | Filming rules | No intimate waxing, underwear, or minors in revealing clothes; no microneedling promotion [T3, T5] |
 | TG8 | Licensed sound | No General Music Library or chart song [T18] |
 | TG9 | Original | No watermark from another app; not a head-office or third-party video as is [T2] |
-| TG10 | No emoji | Rory's standing rule |
+| TG10 | No emoji | The business's standing rule |
 | TG11 | No metric guessing | Numbers come from Metricool or TikTok Studio, never estimated |
-| TG12 | Approval | Nothing posted, scheduled or promoted without Rory's yes on the exact video and caption |
+| TG12 | Approval | Nothing posted, scheduled or promoted without the approver's yes on the exact video and caption |
 
 ## 3. Bands
 
@@ -90,7 +90,7 @@ The script `scripts/score_tiktok.py` checks what can be checked mechanically in 
 | 40 to 59 | D | Rewrite |
 | Under 40 | F | Start again from the hook |
 
-Deliver only at 80 or above, unless Rory asks to see a draft as it stands.
+Deliver only at 80 or above, unless the owner asks to see a draft as it stands.
 
 ## 4. Output format
 

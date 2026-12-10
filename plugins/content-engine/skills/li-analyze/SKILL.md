@@ -21,8 +21,8 @@ allowed-tools:
 1. Read `references/li-account-baseline.md` and `references/li-ranking.md`.
 2. Never guess a number; empty fields are "unavailable".
 3. Australian English, DD/MM/YYYY, no em dashes.
-4. Metricool covers the Page only. For Rory's or Katie's personal posts, ask for LinkedIn's post analytics screenshots.
-5. **Content method:** results report into the one four-R scorecard in `backward-design-content` Step 7 (Reach, Reaction, Response, Results, by path: booking path and in-salon path). Map this channel's numbers to the four Rs and say which R moved. Results come from GA4, Google profile calls and Shortcuts booking counts, never takings unless Rory asks. See `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`.
+4. Metricool covers the Page only. For the owner's or Katie's personal posts, ask for LinkedIn's post analytics screenshots.
+5. **Content method:** results report into the one four-R scorecard in `backward-design-content` Step 7 (Reach, Reaction, Response, Results, by path: booking path and in-salon path). Map this channel's numbers to the four Rs and say which R moved. Results come from GA4, Google profile calls and Shortcuts booking counts, never takings unless the owner asks. See `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md`.
 6. **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
 
 # LI Analyze

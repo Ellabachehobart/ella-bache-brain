@@ -8,7 +8,7 @@ How a video gets onto Facebook changes the limits:
 
 | Route | Who uses it | Reel limits | Source |
 |---|---|---|---|
-| Facebook app or facebook.com | Rory or the team posting by hand | "any length, any aspect ratio"; all videos except Stories and Live are reels | S15 |
+| Facebook app or facebook.com | The owner or the team posting by hand | "any length, any aspect ratio"; all videos except Stories and Live are reels | S15 |
 | Reels Publishing API | Metricool and every other scheduler | 9:16; 1080 x 1920 recommended, minimum 540 x 960; 24 to 60 fps; **3 to 90 seconds**; a reel shared as a Page story max 60 seconds; aspect ratios between 16:9 and 9:16 accepted; 30 API posts per 24 hours | S14 |
 
 **Plugin default:** 9:16, 1080 x 1920, 15 to 60 seconds. That fits both routes. Anything over 90 seconds is posted by hand in the Facebook app, not through Metricool.
@@ -93,7 +93,7 @@ How a video gets onto Facebook changes the limits:
 | Capitals | Minimal; no ALL CAPS words | S12 |
 | Hashtags | 0 to 3 (Meta: "no more than 5"); single words, no punctuation; local and topic only | S11, S12, S28 |
 | Links | None in the text by default | S12 |
-| Emoji | None (Rory's standing rule for social posts) | Salon rule |
+| Emoji | None (the business's standing rule for social posts) | Salon rule |
 | Phone and address | Fine to include; the salon's posts with the phone number and address are common and harmless | D1 |
 | Mentions | Tag a person or Page only with their agreement and only if they're in the post | S22, S32 |
 
@@ -104,13 +104,13 @@ How a video gets onto Facebook changes the limits:
 | Profile picture | 320 x 320 for best quality; cropped to a circle; shows at 176 x 176 (computer) and 196 x 196 (phone) | S16 |
 | Cover photo | Loads fastest as an sRGB JPG, 851 x 315, under 100 KB; at least 400 x 150; 16:9 on computers, 2.4:1 on phones; left-aligned; profile picture overlaps the bottom left by about 40 px on phones | S16 |
 | Logo or text images | PNG may give a better result | S16 |
-| Action button | Set from Page > Options > Add or Edit action button; check the current button with Rory before suggesting a change | S25 |
+| Action button | Set from Page > Options > Add or Edit action button; check the current button with the owner before suggesting a change | S25 |
 
 ## 9. Crossposting from Instagram
 
 Instagram can share each post to the Facebook Page ("Also share on...") or do it automatically through Accounts Centre [S27]. Automatic sharing copies the Instagram caption as it is, with Instagram hashtags and "link in bio".
 
-**Plugin rule:** keep automatic sharing OFF. Publish a Facebook version with Facebook text (Section 7). If Rory prefers to cross-share for speed, use "Also share on..." only for posts whose caption has no Instagram-only wording, and check it on Facebook afterwards.
+**Plugin rule:** keep automatic sharing OFF. Publish a Facebook version with Facebook text (Section 7). If the owner prefers to cross-share for speed, use "Also share on..." only for posts whose caption has no Instagram-only wording, and check it on Facebook afterwards.
 
 ## 10. Format choice for this Page
 

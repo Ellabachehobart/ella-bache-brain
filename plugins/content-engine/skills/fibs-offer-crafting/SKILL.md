@@ -21,6 +21,9 @@ The method stays the same when the facts underneath change. Follow the robustnes
 - If a tool or source fails, use its substitute and record that. The card step still happens.
 - Labels: [CHECK] / [OWNER] / [UNVERIFIED] for facts to confirm; ⟦ILLUSTRATIVE⟧ for invented example detail; real snapshot data carries its source and date.
 
+## Stage 1: keep every option (5.1.0)
+This card runs in stage 1, research and brainstorm (`${CLAUDE_PLUGIN_ROOT}/skills/content/references/brainstorm-and-handover.md`). Every step and field below still runs, in order. What changes: nothing is narrowed to one answer. Keep every usable option the card produces, give each a code (closes `D-O1`, `D-O2` …, calls to action `D-CTA1` …), and write any rule it breaks as a FLAG with a fix beside it instead of dropping it. Flags are cleared in production, before anything goes live.
+
 ## Where this card's inputs come from (5.0.0)
 
 This card runs at the **campaign** layer (content-method.md Section 1), from the campaign record in Notion **Campaigns**: the brief, the lens full pass, the Card A sheet (Research Library, dated) and the ranked objections. It writes its output back to the campaign record so every piece record can cite it. It reads only the hub and the content spoke's own material, never the Growth System or another spoke's reports.
@@ -110,7 +113,7 @@ Gather the strongest real proof under each card heading: **Demonstration, Publis
 "Bold" means a confident, generous, clear offer. It doesn't mean an exaggerated one.
 
 ### 5. Scarcity: "F.O.M.O Moves People"
-Choose only the scarcity lines that are true now, from the card's list: **Low Inventory, Retire Product, Remove Premiums, Raise Price, Opportunity Cost**. Check stock and dates before writing. If none of the first four is true, use **Opportunity Cost** (what waiting really costs them).
+Use the scarcity lines that are true now, from the card's list (at stage 1, list the others too, each with a FLAG saying what would have to be true): **Low Inventory, Retire Product, Remove Premiums, Raise Price, Opportunity Cost**. Check stock and dates before writing. If none of the first four is true, use **Opportunity Cost** (what waiting really costs them).
 
 ### 6. Call To Action: "Tell Them What To Do. Don't Ask"
 **Be Commanding, Be Repetative, Give CLEAR Instructions, Tell them what to expect.**
@@ -125,7 +128,7 @@ Choose only the scarcity lines that are true now, from the card's list: **Low In
 The P.S. must work on its own, for someone who read only the headline and the P.S.
 
 ## Side 2: read the guide before filling it in
-**Always read `references/side-2-field-guide.md` before filling in the sheet.** It explains each line (what it's looking for, where it comes from, good and bad answers). `references/worked-example-ella-bache.md` is the salon's own worked example (Our Signature Experience, first salon run 28/11/2026, draft until Rory's yes): it is the standard to match. `references/worked-example-icon-footwear.md` stays as an older reference from another business (Icon Footwear, cork footbeds); none of its facts apply to the salon.
+**Always read `references/side-2-field-guide.md` before filling in the sheet.** It explains each line (what it's looking for, where it comes from, good and bad answers). `references/worked-example-ella-bache.md` is the salon's own worked example (Our Signature Experience, first salon run 28/11/2026, draft until the approver's yes): it is the standard to match. `references/worked-example-icon-footwear.md` stays as an older reference from another business (Icon Footwear, cork footbeds); none of its facts apply to the salon.
 
 **Channel fit:** a close on a social post is rare (Discovery pieces stop at Card C). When an offer post is needed, the channel skill (`fb-post`, `ig-caption`, `tt-video`, `li-post`) applies its own rules: no bait, no giveaways on LinkedIn, TikTok's disclosure setting.
 
@@ -133,8 +136,8 @@ The P.S. must work on its own, for someone who read only the headline and the P.
 1. Read the Cards A, B and C outputs, and fill in the input table above. List any gaps.
 2. **Check the facts that offers depend on** before writing: the real price (Shortcuts or the confirmed price list), appointment availability, product stock, current sale prices, policies, and any premium that will actually be included.
 3. Write the Transition, Solution and Proof.
-4. Write the offer. If a value or comparison price can't be backed up, drop it.
-5. Choose the scarcity lines that are true. Write the Call To Action and the P.S.
+4. Write **at least 2 versions of the close** (`D-O1`, `D-O2` …), each a different angle, premium or call to action. If a value or comparison price can't be backed up, keep the line with a FLAG (the honesty rule it breaks and the fix); it can't be published until cleared.
+5. Mark which scarcity lines are true now; keep the others only with a FLAG. Write every Call To Action that fits (`D-CTA1` …) and a P.S. for each close.
 6. Run the **offer compliance check** (see Output).
 7. Hand the finished sales message over as a first draft, with the owner's open questions.
 
@@ -177,7 +180,7 @@ Total Value ____  Sale Price ____  Compare ____
 SCARCITY
 ____
 ```
-3. **The close as it reads on the page**: Transition, Solution, Proof, Offer, Scarcity, Call To Action, then the P.S., in the brand voice.
-4. **Offer compliance check**: each price, value, saving, "free", scarcity line, proof item and benefit, with its source and its status (OK / UNVERIFIED / removed).
+3. **Each close as it reads on the page** (at least two, with codes): Transition, Solution, Proof, Offer, Scarcity, Call To Action, then the P.S., in the brand voice. No single close is recommended: all go forward.
+4. **Offer compliance check**: each price, value, saving, "free", scarcity line, proof item and benefit, with its source and its status (OK / UNVERIFIED / FLAG with the fix).
 5. **Questions for the owner**: for each one, the line it fills and why it's needed.
-6. **The full F.I.B.S. message**: Card B's headline set, plus Card C's story, plus this close, as one draft, marked "first draft: edit tomorrow".
+6. **Codes**: every close and call to action with its code and exact words, for the code index in the handover. The full F.I.B.S. message is no longer assembled here: headlines, stories and closes are put together in clusters (stage 2) and made into pieces in production.

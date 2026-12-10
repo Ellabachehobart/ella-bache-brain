@@ -1,6 +1,6 @@
 # Facebook Partner Content, Giveaways and Boosts (Australia)
 
-The Facebook equivalent of `affiliate-compliance.md`. Australian rules from `ella-bache-hobart.md` Section 5 and `affiliate-compliance.md` apply in full; this file adds Meta's Facebook rules. Not legal advice: flag unclear cases for Rory. Source codes refer to `fb-sources.md`.
+The Facebook equivalent of `affiliate-compliance.md`. Australian rules from `ella-bache-hobart.md` Section 5 and `affiliate-compliance.md` apply in full; this file adds Meta's Facebook rules. Not legal advice: flag unclear cases for the owner. Source codes refer to `fb-sources.md`.
 
 ## 1. Branded content on Facebook
 
@@ -31,14 +31,14 @@ The Facebook equivalent of `affiliate-compliance.md`. Australian rules from `ell
 - Entrants must "fully release and hold Meta harmless from liability" and "acknowledge that the promotion is in no way sponsored, endorsed, administered by, or associated with Meta".
 - "Your promotion must not require or incentivize participants to share, repost, tag others, or in any other way publicize your promotion."
 
-**Tasmanian law [S31]:** gaming is permitted "if it is a trade promotion or if the game is completely free to play". A purchase-linked promotion must sell at the usual price, with no extra charge to enter. If people outside Tasmania can enter, other states' rules can apply: limit entry to Tasmanian residents unless Rory has checked.
+**Tasmanian law [S31]:** gaming is permitted "if it is a trade promotion or if the game is completely free to play". A purchase-linked promotion must sell at the usual price, with no extra charge to enter. If people outside Tasmania can enter, other states' rules can apply: limit entry to Tasmanian residents unless the owner has checked.
 
-**The salon's winter raffle (02/07/2026, "With every $25 dollars spent on product or services, enter into our Ella Baché winter raffle")** was its best-reaching Facebook post. A purchase-linked draw is a trade promotion: it needs terms (dates, how winners are drawn and told, prize, eligibility), the Meta release line if run on Facebook, and no "share to enter". Check the next one with Rory before it goes up.
+**The salon's winter raffle (02/07/2026, "With every $25 dollars spent on product or services, enter into our Ella Baché winter raffle")** was its best-reaching Facebook post. A purchase-linked draw is a trade promotion: it needs terms (dates, how winners are drawn and told, prize, eligibility), the Meta release line if run on Facebook, and no "share to enter". Check the next one with the owner before it goes up.
 
 **Allowed entry methods on Facebook:** comment with an answer to a real question ("Tell us your favourite winter skin tip"); a form (with notice and consent for any data collected [S26]); a purchase-linked entry in the salon.
 **Not allowed:** "Like and share to enter", "Tag 3 friends", "Share for a bonus entry".
 
-**Terms checklist:** promoter name and address; who can enter (18+, Tasmanian residents); entry dates and times (Hobart time); how to enter; prize and value; how and when the winner is chosen and told; how unclaimed prizes are handled; privacy line; "This promotion is in no way sponsored, endorsed, administered by, or associated with Meta (Facebook). Entrants release Meta from all liability." Flag for Rory to check.
+**Terms checklist:** promoter name and address; who can enter (18+, Tasmanian residents); entry dates and times (Hobart time); how to enter; prize and value; how and when the winner is chosen and told; how unclaimed prizes are handled; privacy line; "This promotion is in no way sponsored, endorsed, administered by, or associated with Meta (Facebook). Entrants release Meta from all liability." Flag for the owner to check.
 
 ## 3. Boosting a post (paid)
 
@@ -51,7 +51,7 @@ A boost is an ad under Meta's Advertising Standards [S9].
 | No health clickbait | "sensational language with exaggerated or extreme claims, or promises of specific outcomes within a set timeframe without disclaimers" [S9] |
 | No age rule needed | "Non-permanent cosmetic and beauty products such as creams, makeup" [S9] (Ella Baché creams, Youngblood makeup) |
 
-**Process:** nothing is boosted without Rory approving the exact post, budget, audience (including 18+ where needed) and dates. Before looking anything up in the Meta ads account, say what check is wanted and why, and wait for his permission. Paid Meta campaigns (beyond a single boost) belong with the salon's Meta Ads work, not this plugin.
+**Process:** nothing is boosted without the approver approving the exact post, budget, audience (including 18+ where needed) and dates. Before looking anything up in the Meta ads account, say what check is wanted and why, and wait for their permission. Paid Meta campaigns (beyond a single boost) belong with the salon's Meta Ads work, not this plugin.
 
 ## 4. Scheduling rules
 
@@ -65,7 +65,7 @@ A boost is an ad under Meta's Advertising Standards [S9].
 - [ ] "Ad" or "Gifted" in the first line where needed, and branded content tool noted for the poster
 - [ ] Cosmetic-procedure branded content age-gated 18+
 - [ ] No title card in the first 3 seconds of a partner video
-- [ ] Giveaway: no share/tag entry; Meta release line; terms ready for Rory
-- [ ] Boost: 18+ where required; no inferiority wording; Rory's approval of money and audience
+- [ ] Giveaway: no share/tag entry; Meta release line; terms ready for the owner
+- [ ] Boost: 18+ where required; no inferiority wording; the approver's approval of money and audience
 - [ ] Claims checked with the `skin-care-expert` skill
 - [ ] Consent recorded for every person shown or named
