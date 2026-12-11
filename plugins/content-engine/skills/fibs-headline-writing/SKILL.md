@@ -5,7 +5,9 @@ description: "Run Card B of the F.I.B.S. system for Ella Baché Hobart: turn a C
 
 # F.I.B.S. Card B: Headline Writing Formula (v1.11)
 
-This is the second of four F.I.B.S. cards: A Offer Research, B Headline Writing, C Story Telling, D Offer Crafting. Card B turns the research from Card A into the opening of the sales message: the words that decide whether anyone reads the rest. The card's rule is **"You Have 7 Seconds To Grab Their Attention"**.
+This is the second of four F.I.B.S. cards: A Offer Research, B Headline, C Story Design, D The Offer. Card B turns the research from Card A into the opening of the sales message: the words that decide whether anyone reads the rest. The card's rule is **"You Have 7 Seconds To Grab Their Attention"**.
+
+**Running this card (5.3.0):** run it from the printed card map, branch by branch, after reading every answer already given. Four U's as U1 to U4 with what was found; Callout from the lead profile; each option shows which profile and objections it answers. Rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 1a.
 
 ## Source order (what wins)
 1. **The F.I.B.S. card and the owner's own instructions are the method.** Every step, word and field on the card is used. Nothing on the card is dropped or downgraded because an outside source disagrees.

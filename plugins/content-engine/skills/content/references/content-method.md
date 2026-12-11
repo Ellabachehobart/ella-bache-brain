@@ -31,9 +31,9 @@ Content runs in three layers. A layer can only use what the layer above it has. 
 | Foundations (once a quarter) | F | Content statement, the audiences content speaks to, narrators and chords, the ten objections, the research library | Notion page "Content strategy (foundations)"; `method-settings-ella-bache.md` Sections 6 and 9; `fibs-offer-research` | Confirmed foundations (the approver's yes) |
 | Campaign (one post or many) | 1. Plan | Outcome, the audience, the situation, all four Rs (measure, expected band, salon-level baselines for Response and Results, fix if weak, how Results are traced) | `backward-design-content` (full brief) | Campaign brief |
 | | 2. Shape | Narrator and which side of them, arc, shape, audience job per piece, ship and burnout check | `content-storytelling-character-arc` (full pass) | Lens brief |
-| | 3. Research | Client fears, dreams, own words, burning questions, reviews, competitors, cast, empathy map, objection tags | `fibs-offer-research` (Card A), reusing the Research Library sheet if it is under 90 days old and for the same audience | Card A sheet |
+| | 3. Research | Who is our best target audience: client fears, dreams, own words, burning questions, reviews, competitors, cast, empathy map, objection tags, ending in profile pictures P1 to P3 with a lead profile picked | `fibs-offer-research` (Offer Research, Card A), reusing the Research Library sheet if it is under 90 days old and for the same audience | Card A sheet |
 | | 4. Objections | Rank the ten objections for this campaign; decide who can fix each (copy, site-wide, business lever, visibility) | `online-objection-handling` | Ranked list and placement |
-| | 5. Message | Every headline, callout, sub-headline and deck copy option (Card B), stories (Card C, only with a real narrator who agrees), versions of the close (Card D, for every Conversion piece), all kept with codes and flags | `fibs-headline-writing`, `fibs-story-telling`, `fibs-offer-crafting` | Cards B to D |
+| | 5. Message | Every headline, callout, sub-headline and deck copy option (Card B), stories (Story Design, Card C: true with a real narrator who agrees, or imagined and told as imagined), versions of the close (Card D, for every Conversion piece), all kept with codes and flags | `fibs-headline-writing`, `fibs-story-telling`, `fibs-offer-crafting` | Cards B to D |
 | | 6. Idea map | Every possible piece: channel or format, audience job, objections it could answer; as many as the options support | `backward-design-content` Step 4 | Idea map |
 | | 6a. Handover | The full stage 1 working as written, a code index (exact words), the flags list, open questions | `brainstorm-and-handover.md` Section 4 | Handover (campaign page) |
 | | **Approval 1** | **The approver's yes on the handover**, after reading every comment on it | Campaigns database, Status Approved, Approved on | Approved handover |
@@ -49,6 +49,21 @@ Content runs in three layers. A layer can only use what the layer above it has. 
 | | 13. Schedule | Send for review in Metricool | The channel skill | Post in Metricool |
 | | 14. Measure | Four-R scorecard to the owner; what clients said back into Card A | `backward-design-content` Step 7, fed by the analyze skills | Scorecard and lessons |
 
+## 1a. Running the cards (5.3.0)
+
+**Names and order on the campaign page.** The cards are named by what they do, each in its own section, in this order: **Offer Research** (Card A), **Headline** (Card B), **Story Design** (Card C), **The Offer** (Card D), then **Lens revisited**. Reference: the design doc section "Campaign page structure, version 2".
+
+1. **Run each card from its map, branch by branch, in the map's order** (Notion page "F.I.B.S. card maps (from the printed cards)" under Content (spoke): https://app.notion.com/p/42876ddcbf59813fb044edfd78f63e4f). The sheet is only the output. A branch is finished only when it has been filled from its listed sources (or the salon's substitute where a source is blocked), each line marked FOUND (source and date), ASSUMPTION, NOT FOUND (tried) or ASK TEAM. A short summary in place of the map is not a run.
+2. **Human help is part of the method.** Where the answer lives in people's heads (what buyers say at the desk, who buys, how vouchers are handed over), write a question for the team in the plan's "Notes and answers" box. A guess is never left as the answer without a matching question.
+3. **Read every answer before writing any question.** Before each run, read the notes box, comments and team questions and answers; record each answer where it belongs (plan, card sheet, properties such as Target) and reply under it. If an answer exists, use it, even if it is short or general. Ask a follow-up only when the answer truly leaves something needed for the piece unknown, and say exactly what is missing. Where a detail wasn't given (a closing time, say), write around it ("until Thursday 24 December") rather than asking again. Never ask again what is already answered.
+4. **Carry each card's intention, not just its blanks:** Offer Research "70% of a great offer is created before you write a word"; Headline the Four U's tested on every headline, "7 seconds", small words; Story Design "No story works without trouble", "Edit tomorrow"; The Offer "Proof trumps all", "Tell them what to do, don't ask", "50% only read the headline and P.S.", plus the three choices close and the offer of help.
+5. **Offer Research** answers one question: who is our best target audience? It ends with one to three **profile pictures** (P1 to P3), short described people, and the lead profile is picked. Objections are then worked out for the chosen profile(s) against the thing being promoted (`online-objection-handling`), and put to rest in the Headline and The Offer.
+6. **Headline:** the Four U's as U1 Useful, U2 Urgent, U3 Unique, U4 Ultra specific, each with what was found; the Callout (age, sex, restrictions including disabilities, geographic, psychographic) drawn from the lead profile; every option shows which profile and which objections it answers.
+7. **Story Design** starts with "What story can we attach? True or imagined", then who is telling it, scene, characters, arc, checklist. Always try to find a story before skipping. An imagined story ("Imagine you're...", "Picture this...") is told as imagined: never presented as a real client, review, testimonial or result; no named real people, staff or clients; no invented salon facts, prices or products; skin and product claims still go through `skin-care-expert`; light and relatable, never shaming or fear-based. A real person's story still needs their agreement.
+8. **The Offer:** transition, solution, proof, make our offer (specific and brief, blind bullets, reveal price, walk down price, add premiums), scarcity, call to action, P.S. These are techniques to use where they help, not must-haves; genuine prices and true availability still apply.
+9. **Lens questions get plain headings:** L1 Who is telling this story, L2 What makes it unmistakably ours, L3 Where this sits in our season, L4 How the story is built, L5 What job it does for them, L6 Is it worth posting at all. After The Offer, run **Lens revisited** (LR1 to LR6) with everything now known.
+10. **Check the skill sheets against the maps:** every branch on a printed map must appear in the matching card skill (for example The Offer's three choices close and offer of help; Offer Research's Reviews "Google vs." and Red / Yellow / Green). A branch missing from a skill is run from the map and noted for the owner.
+
 ## 2. Routing: three questions, asked in this order before any channel skill opens
 
 1. **Is it operational?** Opening hours, closures, a comment, message or review reply, a booking message. If yes: the operational path (below). Nothing else counts as operational.
@@ -57,7 +72,7 @@ Content runs in three layers. A layer can only use what the layer above it has. 
 
 | Audience job | Typical pieces | Cards | Usually must answer |
 |---|---|---|---|
-| Conversion: asks someone to book or buy | **Every offer** (vouchers, packages, promotions), ads, landing pages, campaign emails | A, B, C if a true story is available, D | Ranked for the campaign (often 1, 9, 7, 3) |
+| Conversion: asks someone to book or buy | **Every offer** (vouchers, packages, promotions), ads, landing pages, campaign emails | A, B, C (a true or imagined story; try before skipping), D | Ranked for the campaign (often 1, 9, 7, 3) |
 | Discovery: attention from new people | Skin education Reels and TikToks, client questions | A, B, C if story-led | 6, 5, 7 |
 | Branding: the relationship | Meet the therapist, client stories, newsletters, LinkedIn | A, B, C | 7, 5 |
 | Obsession: people who already came | Aftercare, rebooking texts, review asks, thank-you messages | A and the objections | 3, 8, 4 |
@@ -134,4 +149,4 @@ In stage 1 these rules are applied as **flags**: the option stays, with the rule
 
 ## 6. Labels used across the method
 
-FOUND / ASSUMPTION / NOT FOUND (research), [TO CONFIRM] / [CHECK] / [OWNER] / [UNVERIFIED] (facts to confirm), [NEEDS TRUE DETAIL] (story placeholders), ⟦ILLUSTRATIVE⟧ (invented example detail, never published), "no baseline: first run", "estimate", "default", "target". All mean the same everywhere in the plugin.
+FOUND / ASSUMPTION / NOT FOUND / ASK TEAM (research), [TO CONFIRM] / [CHECK] / [OWNER] / [UNVERIFIED] (facts to confirm), [NEEDS TRUE DETAIL] (story placeholders), ⟦ILLUSTRATIVE⟧ (invented example detail, never published), "no baseline: first run", "estimate", "default", "target". All mean the same everywhere in the plugin.

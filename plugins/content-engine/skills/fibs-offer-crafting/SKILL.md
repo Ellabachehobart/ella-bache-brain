@@ -5,7 +5,9 @@ description: "Run Card D of the F.I.B.S. system for Ella Baché Hobart: turn the
 
 # F.I.B.S. Card D: Offer Crafting Formula (v1.5)
 
-This is the last of four F.I.B.S. cards: A Offer Research, B Headline Writing, C Story Telling, D Offer Crafting. Card D takes the reader from the story's lesson to a clear yes. The card's map is the **FIBS OFFER CRAFTING MAP**, and its rules are **"Ease Into the Close"**, **"The Solution Must Be New To Them"**, **"Ease of Use and Fast Results Are Critical"**, **"Proof Trumps All"**, **"Bold Offers Win"**, **"F.O.M.O Moves People"**, **"Tell Them What To Do. Don't Ask"** and **"50% Only Read Headline & P.S."**
+This is the last of four F.I.B.S. cards: A Offer Research, B Headline, C Story Design, D The Offer. Card D takes the reader from the story's lesson to a clear yes. The card's map is the **FIBS OFFER CRAFTING MAP**, and its rules are **"Ease Into the Close"**, **"The Solution Must Be New To Them"**, **"Ease of Use and Fast Results Are Critical"**, **"Proof Trumps All"**, **"Bold Offers Win"**, **"F.O.M.O Moves People"**, **"Tell Them What To Do. Don't Ask"** and **"50% Only Read Headline & P.S."**
+
+**Running this card (5.3.0):** run it from the printed card map, branch by branch, after reading every answer already given, including the three choices close and the offer of help. The close's parts are techniques to use where they help, not must-haves. Rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 1a.
 
 ## Source order (what wins)
 1. **The F.I.B.S. card and the owner's own instructions are the method.** Every step, word and field on the card is used. Nothing on the card is dropped or downgraded because an outside source disagrees.

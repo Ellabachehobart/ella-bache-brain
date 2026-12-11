@@ -261,6 +261,9 @@ One per piece:
 - Revisit the key scores and the chord every season; the character is meant to change.
 - This lens shapes the thinking. The calling skill's brand voice, channel and format rules still decide how the final copy reads.
 
+## Lens headings and Lens revisited (5.3.0)
+On a campaign page the six questions get plain headings: **L1** Who is telling this story (Question 1), **L2** What makes it unmistakably ours (Question 2), **L3** Where this sits in our season (Question 3), **L4** How the story is built (Question 4), **L5** What job it does for them (Question 5), **L6** Is it worth posting at all (Question 6). After The Offer (Card D), run **Lens revisited** (LR1 to LR6): answer the six again with everything the cards found, and note what changed. Rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 1a.
+
 ## How the F.I.B.S. cards use this lens
 When this lens works with the four F.I.B.S. cards (fibs-offer-research, fibs-headline-writing, fibs-story-telling, fibs-offer-crafting), it **adds branches and overrides nothing**. The card stays the method, and brand voice and the law still decide how the copy reads.
 - **Question 5 (audience job) is the router.** Conversion pieces run Cards A–D. Discovery and Branding pieces run Cards A–C and stop before the offer.
