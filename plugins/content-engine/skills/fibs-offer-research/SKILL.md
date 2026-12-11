@@ -7,7 +7,9 @@ description: "Run Card A of the F.I.B.S. system for Ella Baché Hobart: research
 
 **Brand voice:** load the `ella-bache-brand-voice` skill (Skill tool) whenever this skill writes, rewrites or judges any wording; it is the salon's only brand voice. Section 3 of `${CLAUDE_PLUGIN_ROOT}/skills/content/references/ella-bache-hobart.md` adds the social-media rules on top (no emoji, no exclamation marks).
 
-This is the first of four F.I.B.S. cards: A Offer Research, B Headline Writing, C Story Telling, D Offer Crafting. Card A comes before any copy is written. The card's rule is **"70% of a Great Offer is Created Before You Write a Word"**. Do not write headlines, stories or offers here. This card collects the raw material the other three cards use.
+This is the first of four F.I.B.S. cards: A Offer Research, B Headline, C Story Design, D The Offer. Card A comes before any copy is written. The card's rule is **"70% of a Great Offer is Created Before You Write a Word"**. Do not write headlines, stories or offers here. This card collects the raw material the other three cards use.
+
+**Running this card (5.3.0):** run it from the printed card map, branch by branch, marking every line FOUND / ASSUMPTION / NOT FOUND / ASK TEAM, with questions for the team in the plan's "Notes and answers" box after reading every answer already given. It ends with profile pictures P1 to P3 and a lead profile. Rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 1a.
 
 v2 (27 Nov 2026) was built at Icon Footwear from a test run on cork-footbed shoes; the source lessons carry over. The source map below was rewritten for Ella Baché Hobart on 27/11/2026; statuses are *as last checked*. Quickly re-test the sources you need at the start of every run, and update a status when it changes.
 

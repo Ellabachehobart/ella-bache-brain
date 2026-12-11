@@ -52,6 +52,7 @@ The business is the hub. Each skill set is a spoke around it. The owner uses the
 - **Facts from one place.** Business facts come only from `ella-bache-business`. Never restate them from memory. If a fact looks out of date, check the live site and flag it.
 - **No invented data.** Numbers come from a connected tool (Shortcuts copy, Xero, Metricool, GA4 and Search Console via GenieSeo, Meta Ads) with the date range stated, or are labelled as estimates.
 - **Skin claims are checked.** Anything about what a treatment or product does goes through `skin-care-expert` (section 14 for Australian law) before it is published.
+- **Generic roles.** In everything Claude creates (pages, tasks, briefs, plans, pieces, skills, rules, scheduled task instructions, reports), name no person as the doer or approver: write "the owner", "the approver", "the manager", "the team", or passive wording ("once the plan is approved"). Notes boxes are "Notes and answers", open to anyone reviewing. Not covered: a person who is the subject or voice of content with their agreement, and factual records of who said what (Feedback, Decisions, changelogs).
 - **Australian English, AUD,** and the brand voice for anything customer-facing.
 
 ## 3. At the end of every task (write back)

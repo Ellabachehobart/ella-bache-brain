@@ -1,11 +1,13 @@
 ---
 name: fibs-story-telling
-description: "Run Card C of the F.I.B.S. system for Ella Baché Hobart: build a true story (Who Am I, Scene, Characters, Story Arc, Checklist) from Cards A and B, told by a real narrator with their agreement, then fill the Story Template. The 7-beat spine compresses it for Reels, TikToks and posts. Use for \"client story\", \"our story\", \"founder story\", \"story-led post\", \"F.I.B.S. story\"."
+description: "Run Card C of the F.I.B.S. system for Ella Baché Hobart: build a story (Who Am I, Scene, Characters, Story Arc, Checklist) from Cards A and B, either true and told by a real narrator with their agreement, or imagined and told as imagined, then fill the Story Template. The 7-beat spine compresses it for Reels, TikToks and posts. Use for \"client story\", \"our story\", \"founder story\", \"story-led post\", \"F.I.B.S. story\"."
 ---
 
 # F.I.B.S. Card C: Story Telling Formula (v1.8)
 
-This is the third of four F.I.B.S. cards: A Offer Research, B Headline Writing, C Story Telling, D Offer Crafting. Card C takes the reader from "they understand me" (the Card B deck copy) to "I want what they found" (the Card D offer). The card's rule is **"No Story Works Without Trouble"**, and its checklist rule is **"RULE: Only Trouble Works"**.
+This is the third of four F.I.B.S. cards: A Offer Research, B Headline, C Story Design, D The Offer. Card C takes the reader from "they understand me" (the Card B deck copy) to "I want what they found" (the Card D offer). The card's rule is **"No Story Works Without Trouble"**, and its checklist rule is **"RULE: Only Trouble Works"**.
+
+**Running this card (5.3.0):** Story Design starts with "What story can we attach? True or imagined". Run it from the printed card map, branch by branch, after reading every answer already given. Rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 1a.
 
 ## Source order (what wins)
 1. **The F.I.B.S. card and the owner's own instructions are the method.** Every step, word and field on the card is used. Nothing on the card is dropped or downgraded because an outside source disagrees.
@@ -32,8 +34,17 @@ This card runs at the **campaign** layer (content-method.md Section 1), from the
 - Someone wants a sales story, founder or origin story, customer story, "about us" story, a story-led email or video script, or a filled F.I.B.S. Story Template.
 - After Cards A and B. If those don't exist, run them first, or ask for at least: the Avatar, their greatest fear and biggest dream, the enemy, and the secret or method (the Card B Hook and Method).
 
-## The non-negotiable rule: the story must be true
-A sales story persuades because the reader believes it happened. So:
+## True or imagined: the story rules
+Story Design asks **"What story can we attach?"** A story can be **true** or **imagined** (an "imagine you're..." scene, a made-up everyday moment, such as lying on a beach, feeling the sunburn and realising the sunscreen stayed at home). Always try to find one before skipping this card.
+
+**An imagined story** (owner, 1/12/2026):
+- Is told as imagined ("Imagine...", "Picture this..."), never presented as a real client, a review, a testimonial or a real result.
+- Names no real people, staff or clients. A real person's story still needs their agreement.
+- Invents no facts about the salon, prices or products. Product and skin claims still go through `skin-care-expert` (a sunscreen claim must match the product's label).
+- Stays light and relatable in the brand voice, never shaming or fear-based.
+- Needs no narrator interview; the rest of the card (scene, characters, arc, checklist, trouble) still applies.
+
+**A true story** persuades because the reader believes it happened. So:
 - **The narrator is a real, authoritative person**, named only with their permission. Don't name specific staff unless the owner chooses who.
 - **Every event, place, date and feeling must be true.** Gather them by interviewing the narrator (questions below). Never invent events to fill the arc.
 - If a beat of the arc didn't happen (there was no "love interest", say), **leave it out or use a true equivalent**. Never make it up.
@@ -171,7 +182,7 @@ Record the narrator's own words. Mark any answer you rephrased.
 
 ## How to work
 1. Read the Cards A and B outputs and fill in the input table above. List any gaps.
-2. Interview the narrator (or ask the owner to). With no answers yet, build the skeleton with [NEEDS TRUE DETAIL] markers. Don't write a finished-sounding story from invented facts.
+2. Decide true or imagined ("What story can we attach?"). For a true story, interview the narrator (or ask the owner to); for an imagined one, follow the imagined-story rules above. For a true story with no answers yet, build the skeleton with [NEEDS TRUE DETAIL] markers. Don't write a finished-sounding story from invented facts.
 3. Fill in the Story Template (Side 2) from the true answers. Build **at least 2 stories or story angles** (`C-S1`, `C-S2` …): a different narrator, scene, profile or villain face each, where the material supports it. Fill a template for each.
 4. Write each story in the brand voice, at a length that suits the channel.
 5. Run the Checklist on each story and fix what can be fixed. Anything still scored "no" stays, with a FLAG and what it needs.
