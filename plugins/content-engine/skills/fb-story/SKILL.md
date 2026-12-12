@@ -53,7 +53,7 @@ This skill writes channel wording, so it is step 10 of the content method (`${CL
 - 3 to 5 cards. Card 1 says what this is. Last card asks for one thing (reply, call, RSVP).
 - Short on-screen text inside the safe zone (X 70 to 1010, Y 150 to 1570).
 - One idea per card. Fast to read.
-- Reply prompts ask for a real question or experience, never a set word.
+- Reply prompts ask for a real question or experience, or a set word only if the approver chooses it (flag it: `conversion-pipeline.md Section 6`).
 
 ## Phase 3: Check
 

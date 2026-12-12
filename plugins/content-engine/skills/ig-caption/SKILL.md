@@ -118,7 +118,7 @@ Select the CTA based on this hierarchy. Optimize for the highest-priority action
 |----------|----------|----------|-------------|
 | 1 | Save | "Save this for your next skincare shop" | Default for educational/tip content |
 | 2 | DM-Send | "Send this to a friend whose skin hates winter" | Relatable/emotional content |
-| 3 | Comment | "Comment [KEYWORD] and we'll send you [the tip]" | Interactive/opinion content |
+| 3 | Comment | "Comment [KEYWORD] and we'll send you [the tip]" | Interactive/opinion content (approver's choice; flag it: `conversion-pipeline.md Section 6`) |
 | 4 | Follow | "Follow us for a skin tip every week" | Only when demonstrating ongoing value |
 
 Rules:

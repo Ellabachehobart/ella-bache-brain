@@ -101,7 +101,7 @@ The final slide determines whether the post gets saved or shared. Choose one:
 | Share CTA | Relatable content | "Send this to someone who needs it" |
 | Part 2 Tease | Series content | "Part 2 tomorrow. Follow so you don't miss it" |
 | Comment CTA | Opinion content | "Which one sounds like your skin? Comment 1, 2 or 3" |
-| DM CTA | Lead generation | "Comment ROUTINE and we'll send you our three-step routine" |
+| DM CTA | Lead generation | "Comment ROUTINE and we'll send you our three-step routine" (approver's choice; flag it: `conversion-pipeline.md Section 6`) |
 
 The CTA must be specific. Never use generic "Link in Bio" as the primary CTA.
 

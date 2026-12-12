@@ -85,7 +85,7 @@ The cards say constraints change how a step is done, never whether. These are th
 
 | Method element | Salon rule | Why |
 |---|---|---|
-| Lens "framework reveal": "comment a keyword to get the guide" | Not used. Replace with "ask your question in the comments", a link, or the phone number | The owner's no comment-keyword rule; Facebook, TikTok and LinkedIn treat it as engagement bait (`fb-ranking.md`, `tt-ranking.md`, `li-ranking.md`) |
+| Lens "framework reveal": "comment a keyword to get the guide" | The approver's choice. Claude flags it and offers "ask your question in the comments", a link, or the phone number instead | Owner rule 12/12/2026: comment keywords are allowed, flagged not banned; Facebook, TikTok and LinkedIn may treat them as engagement bait (`conversion-pipeline.md Section 6`) |
 | Lens culture reactions using pop-culture images | Words only, or the salon's own visuals; never someone else's photos, stills or characters | Copyright; platform originality rules |
 | Card B Main Promise: "Finally, [big promise] in [timeline] ... Guaranteed or [risk reversal]" | The promise is cosmetic and honest ("skin that feels comfortable again", with "helps"). Timelines describe the visit only ("in a 60-minute facial", "a 15-minute skin diagnosis"), never results. "Guaranteed" only for a real written policy (none on file); otherwise use a real low-risk step (the free 15-minute skin diagnosis, a consultation and patch test before SHR/IPL) | TGA and Australian Consumer Law; TikTok doesn't recommend fast or dramatic result claims (`tt-ranking.md` Section 4) |
 | Card B "Secret Codes" | Explain salon jargon in plain words the first time (acid mantle, SHR/IPL, LED) | Plain language rule |

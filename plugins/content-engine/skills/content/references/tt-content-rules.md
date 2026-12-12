@@ -47,7 +47,7 @@ Length: start at 15 to 35 seconds for education and adjust from our own average 
 |---|---|---|
 | "Book the [service] on (03) 6234 2379" | "Follow for part 2" (when there is no part 2) | False incentive to follow is not recommended [T2] |
 | "Send this to the friend with the formal on Friday" | "Like if you agree", "Like for like" | Like-for-like promises are not recommended [T2] |
-| "Questions about your skin? Ask in the comments and a therapist will answer" | "Comment YES and we'll DM you" | Comment-word CTAs read as engagement tricks (T2 wording) and our cross-channel rule bans them |
+| "Questions about your skin? Ask in the comments and a therapist will answer" | "Comment YES and we'll DM you" (unless the approver chooses it) | Comment-word CTAs can read as engagement tricks (T2 wording). Allowed if the approver chooses it; flag it: `conversion-pipeline.md Section 6` |
 | "Part 2: what to do at home" (only if part 2 is filmed) | "This will go viral" | Misleading claims to boost views [T2] |
 | "Watch to the end for the price" (only if the price is at the end and confirmed) | "Duet this" for a sales message | Duets are fine for fun, not as a trick |
 

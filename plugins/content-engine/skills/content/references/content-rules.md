@@ -56,7 +56,7 @@ One per post.
 |---|---|---|
 | 1 | Save | "Save this for your next skincare shop." |
 | 2 | Send | "Send this to a friend whose skin hates winter." |
-| 3 | Specific comment | "Comment SKIN and we'll send you our three-step winter routine." (only if someone will reply to every comment) |
+| 3 | Specific comment | "Comment SKIN and we'll send you our three-step winter routine." (only if someone will reply to every comment; approver's choice, flag it: `conversion-pipeline.md Section 6`) |
 | 4 | Open comment | "What's your biggest skin frustration right now?" |
 | 5 | Book | "Book a skin diagnosis: (03) 6234 2379." |
 | 6 | Follow | "Follow for a skin tip from our therapists every week." |

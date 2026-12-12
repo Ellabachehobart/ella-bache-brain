@@ -30,7 +30,7 @@ Opens a "First facial" chapter: a short series answering a new client's question
 | Breakdown | Teacher | "What actually happens in a 60-minute facial", step by step from Ella Baché's own list |
 | Stance | Pirate | "A facial isn't a nap": one idea per slide, building to the turn (the diagnosis decides what goes in) |
 | Origin, through a client | Storyteller | one client's first Signature on the 7-beat spine, with consent |
-| Framework reveal | | **Not used** with a comment keyword (the business's rule): point to the phone or the page |
+| Framework reveal | | Point to the phone or the page; a comment keyword only if the approver chooses it (flag it: `conversion-pipeline.md Section 6`) |
 
 ## Question 5: What job?
 Social pieces: Discovery (Cards A to C, no hard sell). /facials-hobart row and email: Conversion (Cards A to D). After the visit: Obsession, through aftercare and a rebooking text [CHECK what already happens].

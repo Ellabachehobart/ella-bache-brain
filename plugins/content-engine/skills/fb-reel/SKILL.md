@@ -53,7 +53,7 @@ This skill writes channel wording, so it is step 10 of the content method (`${CL
 
 ## Phase 2: Hooks
 
-Use `fb-hook` rules. Generate 3 variants (spoken line, on-screen text, first frame). Facebook-specific: the hook must state the point, not withhold it (clickbait [S7]); no "Like if...", "Comment YES", "Tag a friend" in speech or on screen (engagement bait in video audio is demoted [S30]).
+Use `fb-hook` rules. Generate 3 variants (spoken line, on-screen text, first frame). Facebook-specific: the hook must state the point, not withhold it (clickbait [S7]); no "Like if..." or "Tag a friend" in speech or on screen (engagement bait in video audio is demoted [S30]). A comment keyword stays only if the approver chooses it (flag it: `conversion-pipeline.md Section 6`).
 
 ## Phase 3: Script
 
@@ -68,7 +68,7 @@ Rules: one person speaking to camera (a therapist who has agreed); short spoken 
 
 ## Phase 4: Facebook post text
 
-Follow `fb-content-rules.md` Section 2: first line states the point; 40 to 120 words; one bait-free CTA; phone number if booking is the goal; 0 to 3 hashtags; no link; no emoji; no "link in bio" or Instagram keyword CTA. If adapting an Instagram reel, rewrite the text, don't paste the caption.
+Follow `fb-content-rules.md` Section 2: first line states the point; 40 to 120 words; one bait-free CTA; phone number if booking is the goal; 0 to 3 hashtags; no link; no emoji; no "link in bio"; a comment keyword only if the approver chooses it (flag it: `conversion-pipeline.md Section 6`). If adapting an Instagram reel, rewrite the text, don't paste the caption.
 
 ## Phase 5: Cover and production notes
 

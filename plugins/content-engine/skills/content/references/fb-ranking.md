@@ -2,7 +2,7 @@
 
 The Facebook equivalent of `algorithm-2026.md`. Source codes refer to `fb-sources.md`. Lines marked **Meta** say what Meta itself publishes. Lines marked **Our reading** are this plugin's interpretation for the salon: useful, but not Meta's words. Never present an "Our reading" line to the owner as a Facebook rule.
 
-Facebook is not Instagram. Instagram rewards saves and sends; Facebook's published systems talk about relationships (who you interact with), time spent, comments worth reading, shares (including private shares), and avoiding posts people scroll past or hide. Several Instagram habits (tag-a-friend, comment-a-keyword, long padded captions, reposting) are penalised on Facebook.
+Facebook is not Instagram. Instagram rewards saves and sends; Facebook's published systems talk about relationships (who you interact with), time spent, comments worth reading, shares (including private shares), and avoiding posts people scroll past or hide. Several Instagram habits (tag-a-friend, comment-a-keyword, long padded captions, reposting) are penalised on Facebook. A comment keyword can still be used if the approver chooses it (flag it: `conversion-pipeline.md Section 6`).
 
 ## 1. Four separate systems
 
@@ -24,7 +24,7 @@ Facebook is not Instagram. Instagram rewards saves and sends; Facebook's publish
 
 **Our reading for the salon:**
 1. Relationship drives reach. People who have reacted to, commented on or messaged the Page are more likely to see the next post. Replying to every comment and message builds this.
-2. Comments that say something beat one-word replies. Ask real questions people can answer from their own experience ("What does your skin do in Hobart's wind?"), not "Comment YES".
+2. Comments that say something beat one-word replies. Ask real questions people can answer from their own experience ("What does your skin do in Hobart's wind?"), not "Like if...". A comment keyword is the approver's call (flag it: `conversion-pipeline.md Section 6`).
 3. A link post is judged partly on what happens after the click. Only link to fast pages with the answer on them (the salon site's treatment page, not a thin or slow page).
 4. Facebook mixes formats in each person's Feed. A steady mix of photo, reel, text and link posts suits it.
 
@@ -57,7 +57,7 @@ Facebook is not Instagram. Instagram rewards saves and sends; Facebook's publish
 
 | Pattern | Meta's words | What it means here | Source |
 |---|---|---|---|
-| Engagement bait | "Posts that explicitly request engagement (such as votes, shares, comments, tags, likes, or other reactions) for purposes other than a specific call to action" | Never: "Tag a friend who...", "Comment YES if...", "Like if...", "Share this to...", "React with a heart if...", "Comment SKIN and we'll send...". Fine: real questions asking for advice or experiences; "Book online", "Call us", "RSVP" | S6, S30 |
+| Engagement bait | "Posts that explicitly request engagement (such as votes, shares, comments, tags, likes, or other reactions) for purposes other than a specific call to action" | Never: "Tag a friend who...", "Like if...", "Share this to...", "React with a heart if...". Approver's choice, flagged: "Comment SKIN and we'll send..." (`conversion-pipeline.md Section 6`). Fine: real questions asking for advice or experiences; "Book online", "Call us", "RSVP" | S6, S30 |
 | Repeat engagement bait | "stricter demotions for Pages that systematically and repeatedly use engagement bait"; also demoted in comments and in video audio | One bad habit can lower the whole Page's reach. Spoken lines in reels count too | S30 |
 | Clickbait links | "withholding information or using sensationalist phrasing (such as 'You won't believe...' or 'You'll never guess...') and the use of punctuation (such as all capital letters and excessive exclamation marks)" | Link posts say plainly what's on the page. No ALL CAPS words, no "!!!" | S7 |
 | Unoriginal content | Accounts that "improperly reuse someone else's videos, photos or text posts repeatedly" get "reduced distribution on everything they share"; "re-uploading posts you weren't involved in creating... adding borders, changing the reel's speed, and inserting captions" is unoriginal | Don't repost Ella Baché head-office videos or images as they are. Re-film or re-photograph in the salon, or put a therapist on screen adding something new. The salon's own Instagram content is fine: "You can share the same content across any of your Pages or profiles" | S12, S13 |

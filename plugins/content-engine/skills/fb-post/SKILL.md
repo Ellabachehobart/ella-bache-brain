@@ -44,7 +44,7 @@ This skill writes channel wording, so it is step 10 of the content method (`${CL
 3. **Visual:** what the photo shows. Is it the salon's own (filmed or photographed in the salon)? Head-office images are deprioritised as unoriginal [S13]: suggest a salon photo instead.
 4. **People:** client consent and therapist agreement for anyone shown or named.
 5. **Goal:** book, message, RSVP, read, or simply useful.
-6. **Adapting from Instagram?** Read the Instagram caption, then rewrite: keep the facts, drop Instagram hashtags, "link in bio", "Save this", comment-keyword CTAs and the 500-character padding.
+6. **Adapting from Instagram?** Read the Instagram caption, then rewrite: keep the facts, drop Instagram hashtags, "link in bio", "Save this" and the 500-character padding; keep a comment keyword only if the approver chooses it (flag it: `conversion-pipeline.md Section 6`).
 
 Ask the owner once for anything missing.
 

@@ -47,6 +47,11 @@ ALLOWED_CAPS = {
 
 LABELS = ["CAPTION", "ON-SCREEN", "ONSCREEN", "SPOKEN", "SCRIPT", "NOTES", "TITLE"]
 
+# Comment keywords ("comment SKIN for..."): flagged, not blocked. The approver decides (owner rule 12/12/2026).
+KEYWORD_PATTERNS = [
+    (r"\b(comment|type|write|reply)\s+(\"|')?((?i:yes|no|me|want)|(?-i:[A-Z]{2,}))(\"|')?\b", "Asks people to comment a set word"),
+]
+
 # Engagement tricks that TikTok makes ineligible for For You [T2]
 TRICK_PATTERNS = [
     (r"\blike\s*(-|for|4)\s*like\b", "'Like for like' promise (not recommended by TikTok)"),
@@ -54,7 +59,6 @@ TRICK_PATTERNS = [
     (r"\b(like|follow)\s+(and|&)\s+(follow|like|share)\b", "'Like and follow' request"),
     (r"\bfollow\s+(to|for\s+a\s+chance\s+to)\s+(win|enter)\b", "Follow to enter (false incentive to follow)"),
     (r"\bfollow\s+(me|us)?\s*(for|4)\s+(more|daily|tips)\b", "'Follow for more' as the call to action"),
-    (r"\b(comment|type|write|reply)\s+(\"|')?((?i:yes|no|me|want)|(?-i:[A-Z]{2,}))(\"|')?\b", "Asks people to comment a set word"),
     (r"\btag\s+(a|your|\d+|someone|three|two|five)\b", "Asks people to tag others"),
     (r"\b(this\s+will|let'?s)\s+(go\s+)?viral\b|\bgo\s+viral\b", "Misleading claim to boost views"),
     (r"\bshare\s+(to|for)\s+(win|enter|a\s+chance)\b", "Share to enter"),
@@ -189,6 +193,8 @@ def check(text: str, photo: bool = False, verified: bool = False) -> dict:
         add("block", d, "Use one real call to action: book, call, ask a question, or send it to someone it helps", "T2")
     if PART2_PATTERN.search(public):
         add("high", "Mentions a part 2", "Only keep this if part 2 is filmed and scheduled; a false promise to follow isn't recommended", "T2")
+    for d in [d for p, d in KEYWORD_PATTERNS if re.search(p, public, re.I)]:
+        add("flag", d + ". Comment-keyword prompt: allowed if the approver chooses it. Flag: TikTok may treat it as engagement bait and show the post to fewer people, and someone must reply to every comment within a day", "Keep it if the approver says yes; otherwise ask a real question or give a plain next step (book, call, message)", "Approver decides (owner rule 12/12/2026); see conversion-pipeline.md Section 6")
 
     # TG4 claims
     claims = [d for p, d in CLAIMS_PATTERNS if re.search(p, public, re.I)]

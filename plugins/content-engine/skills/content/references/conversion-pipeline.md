@@ -65,9 +65,16 @@ like a proper look at your skin, a skin diagnosis is the best place to start.
 
 Never ask for card details in DMs.
 
-## 6. Comment keyword CTAs
+## 6. Comment keyword CTAs ("comment SKIN for...")
 
-Only if someone will reply to every comment within a day. Keep keywords short and English: SKIN, ROUTINE, FORMAL. Reply by DM with the promised tip and an invitation to book. No automation tool is set up; replies are manual and approved by the user.
+Allowed on every channel when the approver chooses it (owner rule, 12/12/2026). The approver decides, and a person can always override. Claude never takes one out on its own: it flags it in the draft, and the approver keeps it or swaps it. The flag says:
+
+- **Facebook, TikTok and LinkedIn:** the platform may treat it as engagement bait and show the post to fewer people (`fb-ranking.md`, `tt-content-rules.md`, `li-ranking.md`). On Facebook, a Page that does it often can lose reach on every post [S30].
+- **Every channel:** use it only if someone will reply to every comment within a day.
+
+When it is used, keep keywords short and English: SKIN, ROUTINE, FORMAL. Reply by DM with the promised tip and an invitation to book. No automation tool is set up; replies are manual and approved by the approver.
+
+The scoring scripts (`score_facebook.py`, `score_tiktok.py`, `score_linkedin.py`) mark a comment keyword as FLAG, not a failed gate. This covers comment keywords only: tag-a-friend, like-if, share-to-enter, follow-to-enter and "comment to agree" stay out.
 
 ## 7. Measuring
 

@@ -82,7 +82,7 @@ Applied by the orchestrator, sub-skills, and the ig-content audit agent.
 **CTA hierarchy (optimize in this order):**
 1. Save CTA: "Save this for your next skincare shop"
 2. DM-Send CTA: "Send this to a friend whose skin hates winter"
-3. Comment CTA: "Comment [KEYWORD] and we'll send you the routine"
+3. Comment CTA: "Comment [KEYWORD] and we'll send you the routine" (approver's choice; flag it: `conversion-pipeline.md Section 6`)
 4. Follow CTA: Only if content explicitly demonstrates ongoing value
 
 #### Format Compliance (15 points)

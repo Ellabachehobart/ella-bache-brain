@@ -1,3 +1,8 @@
+# Comment keywords ("comment SKIN for..."): flagged, not blocked. The approver decides (owner rule 12/12/2026).
+KEYWORD_PATTERNS = [
+    (r"\b(comment|type|write|reply)\s+(\"|')?(?-i:[A-Z]{2,})(\"|')?\b", "Asks people to comment a set word"),
+]
+
 #!/usr/bin/env python3
 """Mechanical checks for LinkedIn post text (Ella Bache Hobart).
 
@@ -29,7 +34,6 @@ ALLOWED_CAPS = {
 
 BAIT_PATTERNS = [
     (r"\bcomment\s+(\"|')?(agree|yes|me|interested|\w+\s+below)\b", "'Comment to agree' style prompt (named engagement bait)"),
-    (r"\b(comment|type|write|reply)\s+(\"|')?(?-i:[A-Z]{2,})(\"|')?\b", "Asks people to comment a set word"),
     (r"(^|[.!?:\n]\s*)(like|react)\s+(this|if)\b", "Asks people to like or react"),
     (r"\b(repost|share)\s+(this|if|to\s+help)\b", "Asks people to repost or share"),
     (r"\blike\s+(and|&)\s+(share|repost)\b", "'Like and share' (chain-letter request)"),
@@ -119,6 +123,8 @@ def check(text: str, with_image: bool = False, document: bool = False) -> dict:
     gates["no_engagement_bait"] = not bait
     for d in bait:
         add("block", d, "Ask a genuine question people can answer from experience, or give a plain next step", "L2, L7")
+    for d in [d for p, d in KEYWORD_PATTERNS if re.search(p, s, re.I)]:
+        add("flag", d + ". Comment-keyword prompt: allowed if the approver chooses it. Flag: LinkedIn may treat it as engagement bait and show the post to fewer people, and someone must reply to every comment within a day", "Keep it if the approver says yes; otherwise ask a real question or give a plain next step (book, call, message)", "Approver decides (owner rule 12/12/2026); see conversion-pipeline.md Section 6")
 
     give = [d for p, d in GIVEAWAY_PATTERNS if re.search(p, s, re.I)]
     gates["no_giveaway"] = not give
