@@ -26,13 +26,13 @@ Meta demotes posts that "explicitly request engagement (such as votes, shares, c
 | Use on Facebook | Never on Facebook (engagement bait) |
 |---|---|
 | "Call us on (03) 6234 2379 to book." | "Like this if you need a facial!" |
-| "Book online under Facials > Skin Diagnosis." | "Comment YES if you want our price list." |
+| "Book online under Facials > Skin Diagnosis." | "Tag someone who needs a facial." |
 | "Send this to someone with a formal coming up." (an invitation, never a condition) | "Tag a friend who needs this!" |
 | "What does your skin do in Hobart's wind? Tell us below and we'll answer." (asks for experience or advice: allowed [S30]) | "Share this post to go in the draw." |
 | "Message us your skin question." | "React with a heart if you love glowing skin." |
-| "RSVP on the event so we know you're coming." | "Comment SKIN and we'll send you the guide." (comment-keyword trick from Instagram) |
+| "RSVP on the event so we know you're coming." | "Vote with a reaction: heart for facials, thumbs up for waxing." |
 
-Instagram's "Save this" works on Facebook as plain advice ("Keep this for your next skincare shop"); Facebook's Feed Recommendations system predicts screenshots and private shares [S2], so content worth keeping is good. Never make anything conditional on engaging.
+Instagram's "Save this" works on Facebook as plain advice ("Keep this for your next skincare shop"); Facebook's Feed Recommendations system predicts screenshots and private shares [S2], so content worth keeping is good. Never make anything conditional on engaging. A comment keyword ("Comment SKIN and we'll send you the guide") is not in the never list: it is the approver's choice, and Claude flags the reach risk (`conversion-pipeline.md Section 6`).
 
 ## 4. Links
 
@@ -120,7 +120,7 @@ Meet [first name].
 |---|---|
 | Photo with no post text | Median reach 74 vs 200 with text on this Page (D1) |
 | Several posts within minutes (photo dumps) | Facebook mixes formats and authors in each Feed [S1]; spread them out or make one album |
-| Instagram caption pasted unchanged | Instagram hashtags, "link in bio" and keyword CTAs don't work or are bait here |
+| Instagram caption pasted unchanged | Instagram hashtags and "link in bio" don't work here; a comment keyword stays only if the approver chooses it (flag it: `conversion-pipeline.md Section 6`) |
 | Engagement bait (Section 3) | Demoted, and Page-level demotion if repeated [S6, S30] |
 | Curiosity-gap link teasers, ALL CAPS, "!!!" | Clickbait [S7] |
 | More than 3 hashtags; unrelated hashtags | [S11, S12] |

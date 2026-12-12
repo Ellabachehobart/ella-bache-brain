@@ -49,7 +49,7 @@ The script `scripts/score_tiktok.py` checks what can be checked mechanically in 
 | Sub-criterion | Points | Full marks when |
 |---|---|---|
 | Searchable first line | 5 | States the topic in words people search, matching the on-screen text |
-| One TikTok-safe CTA | 5 | Book, call, ask a question, send to a friend it helps; no like, follow or comment-word tricks [T2] |
+| One TikTok-safe CTA | 5 | Book, call, ask a question, send to a friend it helps; no like or follow tricks [T2]; a comment keyword the approver chose is flagged, not marked down |
 | Booking details | 2 | Phone number or online category when booking is the goal |
 | Hashtags and style | 3 | 3 to 5 relevant hashtags; no emoji, no em dashes; caption 2,200 characters or less [T13] |
 

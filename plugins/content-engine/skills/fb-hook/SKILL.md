@@ -73,4 +73,4 @@ Recommended: [A/B/C] because [...]
 
 ## Never
 
-"You won't believe...", "You'll never guess...", "Like if...", "Comment YES if...", "Tag someone who...", ALL CAPS words, "!!!", fear or shame about appearance ("Embarrassed by your skin?"), promises.
+"You won't believe...", "You'll never guess...", "Like if...", "Tag someone who...", ALL CAPS words, "!!!", fear or shame about appearance ("Embarrassed by your skin?"), promises.

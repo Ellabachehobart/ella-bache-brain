@@ -59,7 +59,7 @@ Labels:
 - *Bad:* "Only 3 spots left" when the book is open. A countdown that resets. "Offer ends Sunday" when it won't.
 
 ### CALL TO ACTION and P.S. (salon notes)
-- One clear, calm instruction: call (03) 6234 2379, book the free 15-minute skin diagnosis, or book online and look under the named category. No exclamation marks, no emoji, no comment keywords.
+- One clear, calm instruction: call (03) 6234 2379, book the free 15-minute skin diagnosis, or book online and look under the named category. No exclamation marks, no emoji. A comment keyword only if the approver chooses it (flag it: `conversion-pipeline.md Section 6`).
 - "Free" is used only for something that is always free with no catch (the 15-minute skin diagnosis). Anything else needs [CHECK].
 - The P.S. answers the top remaining objection from the objection skill's ranking (often price, or "is this right for my skin").
 

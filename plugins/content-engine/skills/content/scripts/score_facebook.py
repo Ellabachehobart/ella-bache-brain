@@ -24,12 +24,16 @@ ALLOWED_CAPS = {
     "LGBTQ", "PH", "ID", "OK",
 }
 
+# Comment keywords ("comment SKIN for..."): flagged, not blocked. The approver decides (owner rule 12/12/2026).
+KEYWORD_PATTERNS = [
+    (r"\b(comment|type|write|reply)\s+(\"|')?((?i:yes|no|me)|(?-i:[A-Z]{2,}))(\"|')?\b", "Asks people to comment a set word (comment baiting)"),
+    (r"\b(type|drop)\s+(a|an|your|the\s+word|\"|')(\s|\b)[^.!?\n]{0,40}\b(below|comments?)\b", "Asks people to type or drop something in the comments"),
+]
+
 # Engagement bait: asks for engagement as the point of the post [S6, S30]
 BAIT_PATTERNS = [
     (r"(^|[.!?:\n]\s*)(like|react|heart)\s+(this|if)\b", "Asks people to like or react ('Like this if...')"),
     (r"\breact\s+with\b", "Asks people to react with a particular reaction (vote or react baiting)"),
-    (r"\b(comment|type|write|reply)\s+(\"|')?((?i:yes|no|me)|(?-i:[A-Z]{2,}))(\"|')?\b", "Asks people to comment a set word (comment baiting)"),
-    (r"\b(type|drop)\s+(a|an|your|the\s+word|\"|')(\s|\b)[^.!?\n]{0,40}\b(below|comments?)\b", "Asks people to type or drop something in the comments"),
     (r"\btag\s+(a|your|\d+|someone|three|two|five)\b", "Asks people to tag others (tag baiting)"),
     (r"\b(share|repost)\s+(this|with|to\s+(win|enter))\b", "Asks people to share (share baiting)"),
     (r"\blike\s+(and|&)\s+share\b", "'Like and share' (share baiting)"),
@@ -120,6 +124,8 @@ def check(text: str, link_post: bool = False) -> dict:
     gates["no_engagement_bait"] = not bait_hits
     for d in bait_hits:
         add("block", d, "Replace with a specific action (book, call, message, RSVP) or a real question asking for experience or advice", "S6, S30")
+    for d in [d for p, d in KEYWORD_PATTERNS if re.search(p, stripped, re.I)]:
+        add("flag", d + ". Comment-keyword prompt: allowed if the approver chooses it. Flag: Facebook may treat it as engagement bait and show the post to fewer people, and someone must reply to every comment within a day", "Keep it if the approver says yes; otherwise ask a real question or give a plain next step (book, call, message)", "Approver decides (owner rule 12/12/2026); see conversion-pipeline.md Section 6")
 
     claim_hits = [desc for pat, desc in CLAIMS_PATTERNS if re.search(pat, stripped, re.I)]
     if LASER_PATTERN.search(stripped) and not LASER_OK.search(stripped):

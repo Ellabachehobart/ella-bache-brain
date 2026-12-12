@@ -40,7 +40,7 @@ The script `scripts/score_facebook.py` checks the parts that can be checked mech
 
 | Sub-criterion | Points | Full marks when |
 |---|---|---|
-| Facebook-native text | 5 | Written for Facebook; no "link in bio", no Instagram keyword CTA, no pasted Instagram hashtag block |
+| Facebook-native text | 5 | Written for Facebook; no "link in bio", no pasted Instagram hashtag block; a comment keyword the approver chose is flagged, not marked down |
 | One bait-free CTA | 6 | Book, call, message, RSVP, read, or an invitation to share privately; never a demand to like, comment, tag or share [S6] |
 | Booking details | 4 | Phone number, or online category, when booking is the goal |
 | Hashtags and links | 3 | 0 to 3 relevant hashtags; no link in the text unless it's a link post [S11, S12] |

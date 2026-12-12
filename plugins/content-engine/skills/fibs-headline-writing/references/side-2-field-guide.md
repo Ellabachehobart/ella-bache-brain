@@ -49,7 +49,7 @@ B.U.D.A. is the method for the whole sub-headline: **Hook → Method → Action*
 - **Easier Than [old way]**: what they do now that's harder, such as buying products one by one to see what works, or following a routine made for someone else.
 - **(Action) [next step]**: the immediate step to take. Use a verb, and only offer a step the salon really provides.
   - *Good:* "Call (03) 6234 2379 to book your free skin diagnosis." Or, for online booking, say which category to look under, because the widget can't open on a service.
-  - *Bad:* "Learn more." (Vague.) "Book now, spots are limited." (Only if a real, checked limit exists; and pressure is against the brand voice.) "Comment SKIN below." (No comment-keyword prompts.)
+  - *Bad:* "Learn more." (Vague.) "Book now, spots are limited." (Only if a real, checked limit exists; and pressure is against the brand voice.) (A comment keyword such as "Comment SKIN below" is the approver's choice; flag it: `conversion-pipeline.md Section 6`.)
 
 ### DECK COPY
 - **Imagine or Do You ×3**: three questions, each going one layer deeper (Peel the Onion).

@@ -113,4 +113,4 @@ Worked examples (illustrations, not real posts):
 |---|---|---|
 | The owner: "We started giving every new client a free 15-minute skin check. Here's what changed in our bookings [figures the approver confirms]." with a genuine question | About 85 | Real decision, real detail, useful to other small businesses |
 | "5 tips for glowing skin this summer!" with a stock photo and 8 hashtags | Under 40 | Generic, no perspective, hype, hashtag block [L5, L19] |
-| "Comment GLOW to win a facial!" | Blocked by LG3 and LG5 | Bait and a giveaway |
+| "Comment GLOW to win a facial!" | Blocked by LG5; the comment keyword alone is flagged, not blocked | A giveaway (LinkedIn bans them); the keyword is the approver's choice |
