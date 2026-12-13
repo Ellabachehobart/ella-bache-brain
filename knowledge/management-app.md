@@ -37,3 +37,11 @@ Last updated: 11/12/2026, from the owner's decisions in chat (24/11/2026 to 07/1
 - Therapists rate each client's services daily (Happy, Good Enough or Problem) on the day sheet, plus an end-of-day focus self-rating.
 - A cut-down Front desk page, on one shared login, shows online requests, other online bookings, flags, deliveries and stock take, but not today's or tomorrow's bookings (those are in Shortcuts). Its link sits low-key at the bottom of My day.
 - Online requests cards get an "Add as new client" button that creates the client in Shortcuts from the booking details (requested 07/12/2026).
+
+## Topic ideation (decided 14/12/2026)
+- The content method starts with topic ideation, before any campaign brief (content-engine `topic-ideation`).
+- People work on ideas in the app (Marketing > Ideas); Notion holds the one stored copy and backup (Content (spoke) > Topic ideas, Idea research runs). The app reads and writes them with its Notion key; Claude reads and writes them directly. No copy and paste.
+- Three origins kept side by side: Human (someone's own idea), Research found, Bounced (taken sideways from another idea, linked to it). A person's own version of an idea is a Bounced idea too.
+- Research is a bouncing board for people's ideas, not a replacement for them. It runs overnight, and only when someone queues it on the Ideas page: a research run (optional focus; paid checks off unless ticked; at most three waiting), or an explore or bounce of one idea. A cloud scheduled task does the work, so nothing depends on a computer being on.
+- Each idea gets a light uses check: content frameworks (AIDA, Education, Entertainment; the owner will add more as options on the Notion property, which the page reads) and a suggested audience job. Angles only, never wording.
+- Picking is a person's call. A picked idea is what a campaign brief starts from; the page warns before picking a bounced idea with no evidence.

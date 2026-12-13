@@ -28,7 +28,7 @@ posts, analysis, audits, competitor research and calendars, optimised for the
 handles every other channel and moves one idea between channels, starting from
 whichever channel the user starts on (see `references/repurpose-playbook.md`).
 
-**The content method** sits above the channels, in three stages: (1) research and brainstorm with `backward-design-content`, `content-storytelling-character-arc`, `fibs-offer-research` (Card A), `online-objection-handling` and Cards B to D, keeping every option with codes and flags and ending in a full handover (`references/brainstorm-and-handover.md`); (2) cluster the approved options on a Whiteboard with `content-cluster-board`; (3) produce pieces from the approved clusters with the channel skill, check, approve, and measure on one four-R scorecard. `references/content-method.md` is the map (order, how much each piece needs, who owns what); `references/method-settings-ella-bache.md` holds the salon's settings for the method skills.
+**The content method** sits above the channels. It starts with **topic ideation** (`topic-ideation`: human, research-found and bounced ideas on the app's Ideas page and the Notion Topic ideas list; a picked idea is what a brief starts from), then runs in three stages: (1) research and brainstorm with `backward-design-content`, `content-storytelling-character-arc`, `fibs-offer-research` (Card A), `online-objection-handling` and Cards B to D, keeping every option with codes and flags and ending in a full handover (`references/brainstorm-and-handover.md`); (2) cluster the approved options on a Whiteboard with `content-cluster-board`; (3) produce pieces from the approved clusters with the channel skill, check, approve, and measure on one four-R scorecard. `references/content-method.md` is the map (order, how much each piece needs, who owns what); `references/method-settings-ella-bache.md` holds the salon's settings for the method skills.
 
 Set up for Ella Baché Hobart (@ellabachehobart). Every task loads the salon's brand voice,
 the `skin-care-expert` skill and Australian rules first.
@@ -49,6 +49,7 @@ the `skin-care-expert` skill and Australian rules first.
 
 | Command | What it does |
 |---------|-------------|
+| `/content ideas` | Topic ideation: do the queued research runs, explores and bounces, or review the Topic ideas list (`topic-ideation`) |
 | `/content campaign <offer, season, series, launch, brand building, client trust or information>` | Build or open the campaign, stage 1: brief, lens, Card A, objections, Cards B to D and idea map, every option kept with codes and flags, then the full handover and the approver's yes (Approval 1) |
 | `/content clusters <campaign>` | Stage 2: suggest clusters from the approved handover on a one-page Whiteboard, then read the team's changes back into the cluster list (`content-cluster-board`) |
 | `/content piece <campaign> <piece>` | Fill the piece record from an approved campaign and run the method check, then hand to the channel skill |
@@ -99,7 +100,7 @@ the `skin-care-expert` skill and Australian rules first.
 1. Parse the user's command to determine the sub-skill
 2. If no sub-command given, ask which action they need
 3. Route to the appropriate sub-skill:
-   - Method: campaign / brief / season / launch / "what should we make" / "is our content working" -> `backward-design-content`; who buys / client research / buyer research -> `fibs-offer-research`; sales headline / email subject / landing page top -> `fibs-headline-writing`; client story / founder story / "our story" -> `fibs-story-telling`; offer / sales page / close -> `fibs-offer-crafting`; objections / "why isn't it booking" / FAQ / a pasted enquiry about price or trust -> `online-objection-handling`; narrator / character / series / "who should be in our content" -> `content-storytelling-character-arc`; clusters / cluster board / "group the ideas" / read the board back -> `content-cluster-board`. After a method step, carry on to the channel skill for each version.
+   - Method: ideas / topic ideas / ideation / research tonight / explore or bounce an idea / "what should we talk about" -> `topic-ideation`; campaign / brief / season / launch / "what should we make" / "is our content working" -> `backward-design-content`; who buys / client research / buyer research -> `fibs-offer-research`; sales headline / email subject / landing page top -> `fibs-headline-writing`; client story / founder story / "our story" -> `fibs-story-telling`; offer / sales page / close -> `fibs-offer-crafting`; objections / "why isn't it booking" / FAQ / a pasted enquiry about price or trust -> `online-objection-handling`; narrator / character / series / "who should be in our content" -> `content-storytelling-character-arc`; clusters / cluster board / "group the ideas" / read the board back -> `content-cluster-board`. After a method step, carry on to the channel skill for each version.
    - Design / graphic / Canva / "make the image" / carousel slides / Reel cover, for words already approved -> `canva-design`
    - `reel` / `video` -> `ig-reel` (full Reel production)
    - `hook` / `opening` -> `ig-hook` (hook generation and scoring)

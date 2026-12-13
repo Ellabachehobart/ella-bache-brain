@@ -75,6 +75,7 @@ Rules:
 - Use Part 2 to see which tool supplies each measure.
 
 ## Step 0. Set up, define the subject and take a baseline for every R
+0. **Start from a picked idea.** The subject comes from the Topic ideas list (`topic-ideation`): an idea at Status Picked, chosen by the approver. Carry its evidence, sources and avatar into the brief and into Card A as research, labelled with its code (e.g. IDEA-12); link the idea to the campaign and set it to Used. If no idea is picked, ask the owner which idea this campaign is for, or offer to add theirs to the list first. Exploring an idea never replaces Card A.
 1. **Task and existing content.** Open or create the task record (Part 2). Look for earlier work on the same subject, and list **existing or planned content in each home**. Map each piece to the R it serves. New content fills gaps; it doesn't duplicate.
 2. **Define the product set.** List every product that counts as the subject (search the product system by name and check spelling variants). Mark each include or exclude with a reason (for example, an item that shares the range name but is a different category, or an accessory sold alongside it). Ask the owner to confirm the list. All figures use the confirmed list.
 3. **Check what data exists.** For each R and path, list the tool that supplies it and how far its history goes back. Where there is no history or no tool, write "no baseline: first run" rather than skipping it.

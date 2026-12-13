@@ -129,6 +129,8 @@ Page **Content (spoke)** under the Ella Baché Brain. The content spoke reads on
 
 | What | Notion data source | Holds |
 |---|---|---|
+| Topic ideas (14/12/2026) | `collection://43576ddc-bf59-813d-a783-000bd9c7dc38` | Human, Research found and Bounced ideas: evidence, sources, avatar, possible uses, suggested job, lineage. Worked on in the app's Ideas page. `topic-ideation` |
+| Idea research runs (14/12/2026) | `collection://43576ddc-bf59-813e-b2a1-000badfb7112` | Overnight research asked for from the Ideas page: focus, paid checks allowed, status, summary |
 | Content strategy (foundations) | page 42876ddc-bf59-813a-b529-f5b7b9ffa1e9 | Content statement, audiences, narrators and chords, objections, series. DRAFT until the approver confirms each line |
 | Research Library | `collection://42876ddc-bf59-81ba-b959-000bf3782eb8` | Card A sheets, one per topic and audience, with the date researched |
 | Campaigns | `collection://42876ddc-bf59-8155-8847-000bc18a3df2` | Brief, lens, objections, Cards B to D, content map, Status, Approved on; linked to Research and to Decisions. Type (Offer, Season, Series, Launch, Brand building, Client trust, Information; never a size). Four-R fields per R (5.2.0): measure, expected, notes, if weak, actual; Response and Results also baseline, baseline kind, target, actual number; Results traced by. Options: `backward-design-content/references/four-r-brief.md` |

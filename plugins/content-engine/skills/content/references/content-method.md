@@ -28,8 +28,9 @@ Content runs in three layers. A layer can only use what the layer above it has. 
 
 | Layer | Step | What happens | Owner skill | Output |
 |---|---|---|---|---|
+| Topic ideas (before any campaign) | 0. Ideas | Human ideas, research-found ideas and ideas bounced off the research, side by side in the Topic ideas list; overnight research, explores and bounces only when a person queues them; each idea gets its evidence, avatar, possible uses (frameworks) and a suggested job. No wording | `topic-ideation`; the app's Ideas page; Notion Topic ideas | A **picked** idea (the approver's choice) |
 | Foundations (once a quarter) | F | Content statement, the audiences content speaks to, narrators and chords, the ten objections, the research library | Notion page "Content strategy (foundations)"; `method-settings-ella-bache.md` Sections 6 and 9; `fibs-offer-research` | Confirmed foundations (the approver's yes) |
-| Campaign (one post or many) | 1. Plan | Outcome, the audience, the situation, all four Rs (measure, expected band, salon-level baselines for Response and Results, fix if weak, how Results are traced) | `backward-design-content` (full brief) | Campaign brief |
+| Campaign (one post or many) | 1. Plan | Starts from a picked idea (its evidence goes in as research). Outcome, the audience, the situation, all four Rs (measure, expected band, salon-level baselines for Response and Results, fix if weak, how Results are traced) | `backward-design-content` (full brief) | Campaign brief |
 | | 2. Shape | Narrator and which side of them, arc, shape, audience job per piece, ship and burnout check | `content-storytelling-character-arc` (full pass) | Lens brief |
 | | 3. Research | Client fears, dreams, own words, burning questions, reviews, competitors, cast, empathy map, objection tags | `fibs-offer-research` (Card A), reusing the Research Library sheet if it is under 90 days old and for the same audience | Card A sheet |
 | | 4. Objections | Rank the ten objections for this campaign; decide who can fix each (copy, site-wide, business lever, visibility) | `online-objection-handling` | Ranked list and placement |
@@ -81,6 +82,7 @@ An existing piece that isn't working: backward design "Reviewing existing conten
 | Salon facts: hours, team, prices, services, systems | `ella-bache-business` skill (and `ella-bache-hobart.md` Section 2 for content use) | Everyone |
 | Brand voice | `ella-bache-brand-voice` skill (the only brand voice; `ella-bache-hobart.md` Section 3 holds only the social-media rules on top: no emoji, no exclamation marks) | Everyone |
 | Skin facts and claims | `skin-care-expert` skill and `ella-bache-hobart.md` Section 5 | Everyone |
+| Topic ideas: research runs, explores, bounces, possible uses | `topic-ideation` | `backward-design-content` (Step 0), `fibs-offer-research` (as research) |
 | Settings for the method skills (tools, paths, targets, villain rules, salon objections, overrides) | `method-settings-ella-bache.md` | The seven method skills |
 | Campaign brief, four Rs, the one scorecard | `backward-design-content` | Calendars, strategies, analyze skills, `repurpose` |
 | The salon's characters (narrators, keys, universe, arc) | `content-storytelling-character-arc`, with the confirmed chords recorded in `method-settings-ella-bache.md` Section 6 | Strategy and calendar skills, Cards A and C |
