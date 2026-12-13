@@ -130,6 +130,8 @@ Score the carousel using scoring-system.md criteria:
 
 **Minimum passing score: 7.0 weighted average.**
 
+In a piece plan for the management app, give each slide its `role` (the Role column of Phase 3: Cover, Problem or setup, Value, Payoff, Call to action), the code it comes `from`, and its `parts` (`one_idea`, `swipe`); put the six criteria above in `carousel.parts` (`hook`, `flow`, `value`, `cta`, `visual`, `caption`). See `skills/content/references/piece-plan.md`.
+
 If below 7.0, identify the weakest criterion and revise before delivery.
 
 ## Phase 7: Delivery

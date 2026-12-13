@@ -2,7 +2,7 @@
 
 The management app (manage.ellabachehobart.com.au) is where the salon does things. Notion is the readable record; this repo is the master copy of methods and knowledge (CLAUDE.md). This file records the owner's decisions about the app so Claude, Notion and the app agree. It is written knowledge, not a build spec: check the app itself before describing what is live.
 
-Last updated: 11/12/2026, from the owner's decisions in chat (24/11/2026 to 07/12/2026).
+Last updated: 14/12/2026, from the owner's decisions in chat (24/11/2026 to 14/12/2026).
 
 ## Its place in the second brain
 - The app is for doing: day sheets, online requests, texts to clients, social posts and campaigns, stock and deliveries.
@@ -16,6 +16,12 @@ Last updated: 11/12/2026, from the owner's decisions in chat (24/11/2026 to 07/1
 - The existing Social posts page is reused and expanded (piece details, including a design brief). Other platforms may be added, with separate pages for formats such as blog posts. Design need not be in Canva.
 - The paid "Write with Claude" button is switched off once the cut-and-paste route is in place. A "send to Claude" button is parked for later.
 - Team questions are not on the front-desk login yet.
+
+## Post plans: dropdowns and scores (decided 14/12/2026)
+- The plan section on Social posts works for a person, not only when Claude fills it: hook Option and Type, slide Role, the thumbnail's four parts and what each shot films for are dropdowns.
+- Each hook, slide, the whole carousel and the thumbnail can be scored on request: the rubric's parts are shown, rule-based ones are worked out, the rest are answered from a dropdown. The rubrics are the content-engine channel skills'; the format Claude writes is `plugins/content-engine/skills/content/references/piece-plan.md`.
+- The F.I.B.S. method is built in: a post made from a campaign piece shows the codes it comes from, each part names its code, and the score adds a method-fit check.
+- Uploading and posting as is, skipping all planning, stays available as the person's choice. Such posts get the craft score only, marked "not from a campaign".
 
 ## Getting approved posts to Metricool (decided 07/12/2026)
 - Metricool stays on the Starter plan (no API). Approved social posts go to Metricool through Claude's Metricool connection, not the app's own send.

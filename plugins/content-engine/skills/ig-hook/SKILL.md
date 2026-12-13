@@ -114,15 +114,17 @@ Load `references/scoring-system.md` for detailed sub-criteria.
 | Curiosity Gap | 5 pts | Does the hook create an open loop the viewer needs to close? |
 | Pattern Interrupt | 5 pts | Does it break the scroll pattern visually or verbally? |
 | Identity Trigger | 5 pts | Does the viewer think "that's me" or "that's my skin"? |
-| First-3s Clarity | 5 pts | Is the hook's promise clear within 3 seconds? No ambiguity. |
-| Compound Mechanics | 5 pts | Does it layer 2+ hook categories for stronger pull? Single-category hooks cap at 3. |
+| Clear in 3 seconds | 5 pts | Is the hook's promise clear within 3 seconds? No ambiguity. |
+| Two types combined | 5 pts | Does it layer 2+ hook categories for stronger pull? Single-category hooks cap at 3. |
 
 **Scoring rules:**
 - Score each sub-criterion with a whole number (0-5)
-- Single-category hooks can score max 3/5 on Compound Mechanics
-- Compound hooks that cleanly integrate 2+ categories score 4-5 on Compound Mechanics
+- Single-category hooks can score max 3/5 on Two types combined
+- Compound hooks that cleanly integrate 2+ categories score 4-5 on Two types combined
 - Forced or awkward category combinations score lower than clean single-category hooks
 - Reference `references/scoring-system.md` for per-point thresholds within each sub-criterion
+- One rubric (14/12/2026): this table is the same as `scoring-system.md` Hook Strength and the table in `hook-library.md`. The older "Hook type identified" and "First 3 seconds explicit" parts are folded in: every hook is tagged with its type, and the exact opening is part of Clear in 3 seconds
+- Record each hook's answers in the piece plan as `parts` (`curiosity`, `interrupt`, `identity`, `clarity`, `compound`), its type(s) as `category` and `category2`, and the Card B code it delivers as `from` (`skills/content/references/piece-plan.md`)
 
 **Score each hook in a table:**
 
@@ -132,8 +134,8 @@ Load `references/scoring-system.md` for detailed sub-criteria.
 | Curiosity Gap | X/5 | X/5 | X/5 |
 | Pattern Interrupt | X/5 | X/5 | X/5 |
 | Identity Trigger | X/5 | X/5 | X/5 |
-| First-3s Clarity | X/5 | X/5 | X/5 |
-| Compound Mechanics | X/5 | X/5 | X/5 |
+| Clear in 3 seconds | X/5 | X/5 | X/5 |
+| Two types combined | X/5 | X/5 | X/5 |
 | **Total** | **X/25** | **X/25** | **X/25** |
 ```
 
