@@ -57,3 +57,7 @@ A campaign can be one post. Then `campaign_pieces: 1` and `campaign_approved_on:
 ## Worked check
 
 `python3 scripts/check_method.py voucher-post-record.md` prints PASS, or BLOCKED with one line per problem. Run it again after fixing. The scoring scripts run it themselves when given `--record`.
+
+## The piece plan for the management app
+
+Once the record passes, the plan Claude writes onto the Notion piece page for the app (hooks, slides, thumbnail, shots, the codes the piece uses and the rubric answers) follows `piece-plan.md`.

@@ -97,38 +97,31 @@ Every decision in this skill follows this ranking:
 ### Phase 2: Hook Selection
 
 1. **Load** `references/hook-library.md`
-2. **Select the best hook category** for the topic:
+2. **Select the best hook type** for the topic, from the five in `references/hook-library.md` (one rubric and one type list for Instagram since 14/12/2026; `ig-hook` owns them):
 
-   | Category | Best For | Example Pattern |
-   |----------|----------|----------------|
-   | Curiosity Gap | Facts that surprise, myth busts | "Here's what really happens when you..." |
-   | Pattern Interrupt | Contrarian takes, unexpected advice | "What you've heard about X is out of date" |
+   | Type | Best for | Example pattern |
+   |------|----------|----------------|
+   | Correction | Myth busts, common mistakes | "What you've heard about X is out of date" |
    | Identity Trigger | Audience self-recognition | "If your skin feels tight after cleansing..." |
-   | Pain Point | Problem the audience feels daily | "Moisturising every day and still feeling dry?" |
-   | Authority | Science-backed claims, credentials | "After 27 years as a therapist, here's what I tell clients" |
+   | Bold Claim | A strong take backed by science; a therapist's experience (true facts, with her agreement) | "After 27 years as a therapist, here's what I tell clients" |
+   | Curiosity Gap | Facts that surprise | "Here's what really happens when you..." |
+   | Relatable Pain | Problems the audience feels daily | "Moisturising every day and still feeling dry?" |
 
-3. **Generate 3 hook variants**, each from a different category or angle
-4. **Score each hook** on 4 criteria (1-5 scale each, max 20):
-
-   | Criterion | What it measures |
-   |-----------|-----------------|
-   | Curiosity Gap | Does it create an open loop the viewer MUST close? |
-   | Pattern Interrupt | Does it break the scroll pattern in the first frame? |
-   | Identity Trigger | Does the target audience instantly feel "this is for me"? |
-   | First-3s Clarity | Can the viewer understand the hook within 3 seconds? |
+3. **Generate 3 hook variants**, using at least 2 different types (a hook may combine two)
+4. **Score each hook** with the Hook Strength rubric in `ig-hook` (5 parts, 0 to 5 each, out of 25): Curiosity gap, Pattern interrupt, Identity trigger, Clear in 3 seconds, Two types combined (one type scores 3 at most). Record the answers in the piece plan as `parts` (`references/piece-plan.md`).
 
 5. **Select the highest-scoring hook** as primary, note alternatives
 6. **Hook output format**:
    ```
-   Hook A (Score: X/20) [SELECTED]
+   Hook A (Score: X/25) [SELECTED]
    Category: [category]
    Text: "[hook text]"
    Visual: [what the viewer sees in the first frame]
 
-   Hook B (Score: X/20)
+   Hook B (Score: X/25)
    ...
 
-   Hook C (Score: X/20)
+   Hook C (Score: X/25)
    ...
    ```
 
@@ -228,6 +221,8 @@ Thumbnail Concept:
 - Emotion: [expression/energy]
 - Layout: [where text sits, contrast notes]
 ```
+
+In a piece plan for the management app, the four lines go in `thumb` as `text`, `visual`, `emotion` and `layout`, with the Card B code it shortens as `from` (`skills/content/references/piece-plan.md`).
 
 ### Phase 6: Quality Scoring
 

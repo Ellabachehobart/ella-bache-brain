@@ -123,11 +123,13 @@ Matches Hook Strength in `scoring-system.md` (25 points).
 
 | Sub-criterion | Points | What qualifies |
 |---|---|---|
-| Hook type identified | 5 | Uses a category from this library |
-| Curiosity gap present | 5 | The viewer has a question they can only answer by watching |
-| Pattern interrupt | 5 | A visual surprise, unexpected statement or direct address in the first second |
-| First 3 seconds explicit | 5 | Exact opening words, on-screen text and visual are written down |
-| Compound hook used | 5 | Two categories combined on purpose |
+| Curiosity gap | 5 | Opens a question the viewer needs answered (an open loop) |
+| Pattern interrupt | 5 | Breaks the scroll, in what's seen or said, in the first second |
+| Identity trigger | 5 | The viewer thinks "that's me" or "that's my skin" |
+| Clear in 3 seconds | 5 | The promise is clear within 3 seconds, nothing ambiguous; the exact opening words, on-screen text and visual are written down |
+| Two types combined | 5 | Two hook types (Correction, Identity Trigger, Bold Claim, Curiosity Gap, Relatable Pain) combined cleanly. One type scores 3 at most; a forced mix scores lower than a clean single type |
+
+One rubric (14/12/2026): this table, `scoring-system.md` Hook Strength and `ig-hook` Phase 4 are the same. Each hook is tagged with its type (or two types). The management app scores hooks with it (Social posts > Plan > Score), and `references/piece-plan.md` says how Claude records its answers so the app shows the same score.
 
 **Bands:** 0 to 5 no real hook ("Hi everyone, today..."); 6 to 10 weak; 11 to 15 one strong mechanic; 16 to 20 strong and matched to topic; 21 to 25 compound, original, on brand.
 

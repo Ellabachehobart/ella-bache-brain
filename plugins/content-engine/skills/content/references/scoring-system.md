@@ -23,13 +23,17 @@ Applied by the orchestrator, sub-skills, and the ig-content audit agent.
 
 #### Hook Strength (25 points)
 
-| Sub-Criterion | Points | How to Score |
-|--------------|--------|-------------|
-| Hook type identified | 5 | Uses a documented hook category (Correction, Identity Trigger, Bold Claim, Curiosity Gap, Relatable Pain) |
-| Curiosity gap present | 5 | Creates information asymmetry in first 3 seconds |
-| Pattern interrupt | 5 | Breaks scrolling behavior (visual, verbal, or structural) |
-| First 3 seconds explicit | 5 | Exact opening text/action described in writing |
-| Compound hook used | 5 | Combines 2+ hook mechanics (e.g., Correction + Identity Trigger) |
+| Sub-criterion | Points | How to score |
+|---|---|---|
+| Curiosity gap | 5 | Opens a question the viewer needs answered (an open loop) |
+| Pattern interrupt | 5 | Breaks the scroll, in what's seen or said, in the first second |
+| Identity trigger | 5 | The viewer thinks "that's me" or "that's my skin" |
+| Clear in 3 seconds | 5 | The promise is clear within 3 seconds, nothing ambiguous; the exact opening words, on-screen text and visual are written down |
+| Two types combined | 5 | Two hook types (Correction, Identity Trigger, Bold Claim, Curiosity Gap, Relatable Pain) combined cleanly. One type scores 3 at most; a forced mix scores lower than a clean single type |
+
+One rubric (14/12/2026): this table, `scoring-system.md` Hook Strength and `ig-hook` Phase 4 are the same. Each hook is tagged with its type (or two types). The management app scores hooks with it (Social posts > Plan > Score), and `references/piece-plan.md` says how Claude records its answers so the app shows the same score.
+
+`scripts/score_content.py` gives a hook figure from patterns in the text. It is a mechanical estimate; where it differs from this rubric answered by a person or Claude, the rubric stands.
 
 **Scoring guide:**
 - 0-5: No clear hook, generic opening
