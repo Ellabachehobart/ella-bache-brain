@@ -2,6 +2,11 @@
 
 One line per change to the rules or a skill, newest first. Link the Notion Feedback item that prompted it, if there was one.
 
+- 2026-12-14: Friday review 04/12/2026 rebuilt on current main (replaces PR #9, which no longer merged). content-engine 5.4.0: plan approved first, final words second, for every campaign including one-post ones (no combined tick; the 5.2.0 sync had brought the combined yes back); plan carries SKETCH words, wireframe, Notes and answers box, [TO CONFIRM]; re-read every comment before final words (step 9a); check_method.py blocks a combined tick, new test t11. [Feedback](https://app.notion.com/42876ddcbf5981c3a77bea88e1c65bd9)
+- 2026-12-14: CLAUDE.md section 4: skill work is thorough, never a light version called done; official sources read in full with URL and date; list verified, uncertain and not done before reporting (from the 04/12 review). [Feedback](https://app.notion.com/42576ddcbf59815aaf52debeec4e4c7b)
+- 2026-12-14: CLAUDE.md section 2 and the repeat in ella-bache-business: research reads sources in full, not search snippets (from the 04/12 review). [Feedback](https://app.notion.com/42576ddcbf5981ddad01eae2d07b50b9)
+- 2026-12-14: content-marketing-writer: Story or Reel ad row; keep the top ~14% and bottom ~20% clear for Instagram's bars and Book button (from the 04/12 review). [Feedback](https://app.notion.com/41f76ddcbf5981b5829dcab9ac49e3bd)
+- 2026-12-14: ella-bache-brand-voice: package names sell a feeling or occasion, not a list of treatments; no clashes with existing names (from the 04/12 review). [Feedback](https://app.notion.com/41f76ddcbf59814fb81afd2d76a2c6bf)
 - 2026-12-14: Friday review 27/11/2026 rebuilt on current main (replaces PR #4, which no longer merged). content-marketing-writer: carousel ads link the main link and end card to the overview page, each card's Book Now to its own package booking page. [Feedback](https://app.notion.com/41876ddcbf5981b3850be2c4ad827485)
 - 2026-12-14: ella-bache-brand-voice: use only a logo file the owner names; never a logo from a Canva AI design (from the 27/11 review). [Feedback](https://app.notion.com/41876ddcbf598121b5f8cbfc2e9d082b)
 - 2026-12-14: ella-bache-business: never claim competitors lack the Observ machine; our edge is showing the skin check (from the 27/11 review). [Feedback](https://app.notion.com/41e76ddcbf5981f2a8d6c124d6c23110)

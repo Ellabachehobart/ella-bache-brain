@@ -131,6 +131,7 @@ Offer **5 title options** when asked; recommend one.
 | Ad image | Bold, not plain: a big hero photo, a hook line, the price and saving shown, every treatment in the package listed, and a clear Book button |
 | Ad image alternatives | Each alternative template is a genuinely different layout (composition, hierarchy, crop), not the same layout in new colours; avoid the standard photo-on-top plus text-panel ad, which reads as boring |
 | Carousel ad | The main link and the end card go to the overview page (e.g. /hobart_formal_packages); each card's Book Now goes to that package's own booking page |
+| Story or Reel ad (1080 x 1920) | Keep roughly the top 14% and bottom 20% free of important text, price, address, logo or buttons: Instagram puts its profile bar at the top and the reply bar and Book button at the bottom. An empty strip there is correct, not wasted space; never suggest filling it |
 | Update brief | Exactly what to add/fix ("explain X, add Y, link Z"), not "refresh this page" |
 
 **Repurposing:** offer a short social version (hook + 3 points + CTA) and an email subject line from longer pieces when useful.
@@ -255,6 +256,7 @@ Short asks: deliver only what was asked.
 - _Add new writing-craft articles here._
 
 ## Changelog
+- 2026-12-04 - Story or Reel ad row: keep the top ~14% and bottom ~20% clear for Instagram's bars and Book button; don't suggest filling that strip. Feedback: https://app.notion.com/41f76ddcbf5981b5829dcab9ac49e3bd
 - 2026-11-27 - Carousel ad row: main link and end card to the overview page; each card's Book Now to that package's booking page. Feedback: https://app.notion.com/41876ddcbf5981b3850be2c4ad827485
 - 2026-11-27 - Ad image alternatives row: alternatives must be genuinely different layouts, not recoloured copies; avoid the standard photo-on-top plus text-panel ad. Feedback: https://app.notion.com/41e76ddcbf59810a96a5e788f060648e
 - 2026-11-20 - Ad image row added to channel formats: bold, with hero photo, hook, price and saving, every treatment listed, clear Book button. Feedback: https://app.notion.com/41876ddcbf598122abaaf165550110e5

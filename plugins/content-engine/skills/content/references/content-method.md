@@ -17,7 +17,11 @@ Notion home: page **Content (spoke)** in the Ella Baché Brain (`method-settings
 
 ## 1. The order (never skipped, never reordered)
 
-**A campaign can be one post.** "Campaign" means the thinking behind the words (who it's for, what we'll say, which objections it answers), not the size. A one-post campaign is normal and fine: its brief is short and its board is small. It still runs all three stages below; the approver may give the cluster yes and the yes on the exact words together.
+**A campaign can be one post.** "Campaign" means the thinking behind the words (who it's for, what we'll say, which objections it answers), not the size. A one-post campaign is normal and fine: its brief is short and its board is small. It still runs all three stages below, and it gets **every approval in turn: the plan first, then the words, never one combined tick** (owner's rule, 01/12/2026).
+
+- **The plan** is the handover (Approval 1) and the cluster list (Approval 1b). It may carry *suggested* words and a rough image layout (wireframe), both labelled SKETCH, to help people picture the idea; a **Notes and answers** box sits at the top of the campaign page; anything not confirmed in the salon facts is marked [TO CONFIRM], never stated as fact in a sketch.
+- **Before any final words**, re-read the whole plan: every comment (open and resolved), the Notes and answers box and any edits. Reply to each comment, update the plan, then resolve it (step 9a).
+- **The words (Approval 2)** go on the piece page, written from the approved plan, for the approver's yes or changes.
 
 **A campaign runs in three stages (5.1.0).** The steps and cards are unchanged; what changed is that planning keeps every option instead of narrowing to one, and grouping is its own stage:
 1. **Stage 1, research and brainstorm** (steps 1 to 6): every step keeps every usable option, each with a code; rules are flags, not cuts; it ends with the full handover (nothing summarised) and Approval 1. Rules: `brainstorm-and-handover.md`.
@@ -43,6 +47,7 @@ Content runs in three layers. A layer can only use what the layer above it has. 
 | Piece (per post, email, page) | 7. Record | A piece record inherited from the campaign and its cluster (Section 4) | `references/piece-record.md` | Piece record |
 | | 8. Lens quick pass | Six one-line answers, checked against the campaign | `content-storytelling-character-arc` | Six lines in the record |
 | | 9. Method check | `scripts/check_method.py` on the record. Fails = stop | The script | PASS |
+| | 9a. Re-read | Every plan comment (open and resolved), the Notes and answers box and edits; reply, update the plan, resolve | The channel skill | Plan up to date |
 | | 10. Write | The channel version, written **from the cluster's codes**: its Card B options say what the opening must say, the hook skill makes it work on the platform; Card A's own words; its Card D close for Conversion | The channel skill (`ig-*`, `fb-*`, `tt-*`, `li-*`, `repurpose`) | Draft |
 | | 11. Check | Channel score (gate 0 re-runs the method check), claims, card checklists, and every stage 1 flag on the codes used cleared | Channel scoring file and script | Scored draft |
 | | **Approval 2** | **The approver's yes on the exact words** | Pieces database, Status Approved | Approved words |
@@ -53,7 +58,7 @@ Content runs in three layers. A layer can only use what the layer above it has. 
 ## 2. Routing: three questions, asked in this order before any channel skill opens
 
 1. **Is it operational?** Opening hours, closures, a comment, message or review reply, a booking message. If yes: the operational path (below). Nothing else counts as operational.
-2. **Which campaign is it part of?** Clusters approved (Approval 1b): go to the piece layer. Handover approved but not yet clustered: run stage 2 (`content-cluster-board`). Drafted but not approved: finish stage 1 and ask for Approval 1. None: build the campaign first; a single post is a one-post campaign and still runs the three stages. The ongoing series (skin education, client questions, meet the therapist, client stories, Skin Journal) are campaigns too, each with a brief refreshed each quarter, so a single post always has a home.
+2. **Which campaign is it part of?** Clusters approved (Approval 1b): go to the piece layer. Handover approved but not yet clustered: run stage 2 (`content-cluster-board`). Drafted but not approved: finish stage 1 and ask for Approval 1. None: build the campaign first; a single post is a one-post campaign and still runs the three stages, with the plan approved before any final words. The ongoing series (skin education, client questions, meet the therapist, client stories, Skin Journal) are campaigns too, each with a brief refreshed each quarter, so a single post always has a home.
 3. **What job does the piece do?** The job decides the cards, never the length of the piece:
 
 | Audience job | Typical pieces | Cards | Usually must answer |

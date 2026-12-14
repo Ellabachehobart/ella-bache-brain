@@ -82,6 +82,8 @@ Why: promises a result ("clear up"), positions the salon against medical care ("
 **Prefer:** skin diagnosis, barrier, acid mantle, breakout-prone, congested, dehydrated, home-care routine, a plan for your skin, results vary, book a skin diagnosis, SHR/IPL, our therapists, Hobart, Tasmanian.
 **Avoid:** cure, treat (for conditions), clear (as a promise), heal, fix, flawless, anti-ageing miracle, detox, pamper, treat yourself, "medical-grade", laser (the machine is SHR/IPL), shop (say home care).
 
+**Package names** sell a feeling or an occasion (the season, the result, time out), not a literal list of what's inside: "Face & Feet" is too plain. Check a new name doesn't clash with an existing package (Head to Toe is a formal package; Glow & Unwind is the medium facial package). Offer three options with a one-line reason each.
+
 ## 8. Pre-publish checklist
 - Sounds like a therapist in the salon, not a catalogue or an ad?
 - Every claim supported by skin-care-expert or the product's own description (or flagged [UNVERIFIED])?
@@ -95,6 +97,7 @@ This skill is the only brand voice for the salon. The content-engine plugin load
 When the owner edits copy or says something doesn't sound like the salon, log it in Feedback; the Friday review turns it into a rule here. If head office's brand guide arrives, compare it with this file and propose any changes the owner wants in one pull request; the salon's rules stay in charge.
 
 ## Changelog
+- 2026-12-04 - Word bank: package names sell a feeling or occasion, not a list of treatments ("Face & Feet" too plain); no clashes with existing package names. Feedback: https://app.notion.com/41f76ddcbf59814fb81afd2d76a2c6bf
 - 2026-11-27 - Core rule 9 (logo): only a logo file the owner names, never one from a Canva AI design. Feedback: https://app.notion.com/41876ddcbf598121b5f8cbfc2e9d082b
 - 2026-11-27 - Core rule 10 (names): never "Happy feet" as an ad heading or package name. Feedback: https://app.notion.com/41e76ddcbf59819b99cdf9f7f7a31d48
 - 2026-12-11 - Merged the Claude and GitHub copies (owner's choice): the salon decides (20/11) kept from GitHub; no exclamation marks in social posts and ads, no emoji in social posts, captions, on-screen text, comment replies or ads (28/11), and the content-engine note kept from Claude.
