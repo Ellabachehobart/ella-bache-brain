@@ -12,7 +12,7 @@ Rules for filling it:
 
 ```
 piece: <short name of the piece>
-campaign: <campaign name, as in the Campaigns database> | OPERATIONAL
+campaign: <campaign name, as in the Campaigns database> | OPERATIONAL | STANDALONE
 campaign_pieces: <how many pieces in the campaign's approved cluster list (its content map), e.g. 1>
 campaign_approved_on: <DD/MM/YYYY the approver approved the plan> | n/a (operational)
 campaign_link: <Notion URL of the campaign page> | n/a (operational)
@@ -37,14 +37,27 @@ lens_job: <lens Q5: the audience job, matching audience_job>
 lens_ship: <lens Q6: ship check and burnout flags found>
 map_job: <the audience job given to this piece in the approved cluster list (the campaign's content map)> | n/a (operational)
 map_objections: <the objections given to this piece in the approved cluster list> | n/a (operational)
-starting_text: none
-measure: <the four-R measure for this piece>
+starting_text: none | <standalone only: where the existing text came from, e.g. head office post December 2026>
+measure: <the four-R measure for this piece: copied from the campaign's four Rs as a starting point, then changed for this piece if needed>
 baseline: <the baseline, with source, dates and its rung: same thing before / nearest match or format usual / salon or channel usual> | no baseline: first run
 ```
 
 ## Clusters and flags (5.1.0)
 
 `cluster`, `codes_used` and `flags_cleared` link the piece to the approved cluster list and the stage 1 codes. They are checked when present: `flags_cleared` must say `yes` (with how) or `none` before the piece can pass. Fill them for every piece from a campaign planned with 5.1.0 or later.
+
+## Standalone posts (5.6.0)
+
+A post made on its own, by the person's choice, with no campaign behind it (`content-method.md` Section 1). Then:
+- `campaign: STANDALONE`
+- `n/a (standalone)` is allowed on: campaign_pieces, campaign_approved_on, campaign_link, card_a, card_a_researched_on, card_b, card_c, card_d, cluster, codes_used, flags_cleared, map_job, map_objections, objections_answered and the six lens lines.
+- `starting_text` may name the existing text it starts from.
+- Still required: piece, audience, audience_job (Discovery, Branding, Conversion or Obsession), narrator, channels, measure and baseline. The hub still applies (salon facts, brand voice, claims rules) and the approver says yes before it is scheduled or published.
+- If it later turns out to belong to a campaign, fill the record again from that campaign and its cluster.
+
+## The four Rs on a piece (5.6.0)
+
+`measure` and `baseline` start as a copy of the campaign's four Rs (Campaign details) for the R this piece leans on most. They are then edited for this piece (for example a Reach number for one channel). The campaign's results are the sum of its pieces.
 
 ## One-post campaigns
 

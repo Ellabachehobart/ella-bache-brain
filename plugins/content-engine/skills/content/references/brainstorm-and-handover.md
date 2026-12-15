@@ -4,7 +4,7 @@ Read this with `content-method.md` for every campaign. It changes **what each st
 
 The campaign stages (content-method.md Section 1):
 1. **Stage 1, research and brainstorm:** brief, lens, Card A, objections, Cards B to D, idea map. Ends with the **handover** and the approver's yes.
-2. **Stage 2, clustering:** the `content-cluster-board` skill groups the approved options on a Whiteboard; the team reviews and changes the clusters; the approver says yes.
+2. **Stage 2, clustering:** the `content-cluster-board` skill suggests clusters as Cluster records in Notion; the team reviews and changes them on the management app's Clusters page; the approver says yes.
 3. **Stage 3, production:** pieces are made from the approved clusters (piece record, method check, channel skill, scoring, approval of exact words).
 
 ## 1. Keep every option

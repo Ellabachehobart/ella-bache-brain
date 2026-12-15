@@ -9,7 +9,7 @@ description: "Run Card A of the F.I.B.S. system for Ella Baché Hobart: research
 
 This is the first of four F.I.B.S. cards: A Offer Research, B Headline, C Story Design, D The Offer. Card A comes before any copy is written. The card's rule is **"70% of a Great Offer is Created Before You Write a Word"**. Do not write headlines, stories or offers here. This card collects the raw material the other three cards use.
 
-**Running this card (5.5.0):** run it from the printed card map, branch by branch, marking every line FOUND / ASSUMPTION / NOT FOUND / ASK TEAM, with questions for the team in the plan's "Notes and answers" box after reading every answer already given. It ends with profile pictures P1 to P3 and a lead profile. Rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 1a.
+**Running this card (5.5.0):** run it from the printed card map, branch by branch, marking every line FOUND / ASSUMPTION / NOT FOUND / ASK TEAM, with questions for the team in the plan's "Notes and answers" box after reading every answer already given. It starts from the salon's written client avatars (step 7) and ends with profile pictures P1 to P3, all kept, with a lead profile marked. Rules: `${CLAUDE_PLUGIN_ROOT}/skills/content/references/content-method.md` Section 1a.
 
 v2 (27 Nov 2026) was built at Icon Footwear from a test run on cork-footbed shoes; the source lessons carry over. The source map below was rewritten for Ella Baché Hobart on 27/11/2026; statuses are *as last checked*. Quickly re-test the sources you need at the start of every run, and update a status when it changes.
 
@@ -202,9 +202,10 @@ Output: the **Cast File** (format in `references/side-2-field-guide.md`, Cast Fi
 Output: Passive or Seeker, the channel, and what that means for Card B. Seeker copy must answer the question in its first line.
 
 ### 7. Avatar: "You HAVE To Know Your Buyers Biggest Dreams and Greatest Fears"
-Build the avatar from Tier 1 data and the owner's or staff's knowledge, not from the web. Ask the owner directly: "Who is the person who books this most often? Age, work, where from, what's going on with their skin?"
+**Start from the salon's written client avatars (5.6.0).** Open the Notion Knowledge page "Client avatars" (https://app.notion.com/p/43276ddcbf59813ea82bfa8c875bad6e) and pick the avatar or avatars this campaign's subject speaks to (a picked idea usually names one). Use each as written: it is internal reference, kept whole, never softened for advertising rules (those apply only to what gets published). Name the avatar each profile is built on. Where no written avatar fits, say so and build the profile as below, and tell the owner a new avatar may be needed.
+Then add to it from Tier 1 data and the owner's or staff's knowledge, not from the web. Ask the owner directly: "Who is the person who books this most often? Age, work, where from, what's going on with their skin?"
 Any field not backed by data or the owner's answer is marked ASSUMPTION.
-Where the evidence shows more than one kind of person booking this, build **1 to 3 profiles** (`P1` to `P3`), each a full Avatar. All of them carry forward to Cards B to D; one may be marked as the lead, but none is dropped.
+Where the evidence shows more than one kind of person booking this, build **1 to 3 profiles** (`P1` to `P3`), each a full Avatar built on a written client avatar where one fits. All of them carry forward to Cards B to D; one is marked as the lead, but none is dropped (different pieces can speak to different profiles).
 Then **Write Looking at Your Avatars Photo**: describe the photo for each profile, or have the owner choose one.
 
 ### 7b. Empathy Map (supplement to the Avatar)

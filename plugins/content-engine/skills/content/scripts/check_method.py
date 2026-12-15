@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Method check for a content piece record (content-engine 5.1.0).
+"""Method check for a content piece record (content-engine 5.6.0).
 
 Reads a piece record (see references/piece-record.md) and prints PASS, or
 BLOCKED with one line per problem. Exit code 0 = PASS, 1 = BLOCKED, 2 = the
@@ -29,6 +29,10 @@ JOBS = {"discovery", "branding", "conversion", "obsession", "operational"}
 MAY_BE_MISSING = {"card_c", "baseline", "narrator"}
 OPERATIONAL_NA = {"campaign_pieces", "campaign_approved_on", "campaign_link", "card_a",
                   "card_a_researched_on", "card_b", "map_job", "map_objections"}
+STANDALONE_NA = OPERATIONAL_NA | {"card_c", "card_d", "cluster", "codes_used", "flags_cleared",
+                                  "objections_answered", "lens_who", "lens_world", "lens_arc",
+                                  "lens_shape", "lens_job", "lens_ship"}  # 5.6.0
+CAMPAIGN_JOBS = JOBS - {"operational"}
 CARD_A_MAX_DAYS = 90
 MISSING_MARKERS = ("not found", "[to confirm]", "to confirm")
 
@@ -67,6 +71,38 @@ def is_na(value):
     return (value or "").strip().lower().startswith("n/a")
 
 
+def check_standalone(f, job):
+    """A standalone post (5.6.0): no campaign, cards or cluster; the hub fields still apply."""
+    problems = []
+    if job not in CAMPAIGN_JOBS:
+        problems.append("audience_job: a standalone post is Discovery, Branding, Conversion or Obsession "
+                        "(an operational notice uses campaign: OPERATIONAL)")
+    for key in REQUIRED:
+        value = f[key]
+        if key in STANDALONE_NA and (is_na(value) or (key == "card_c" and value.strip().lower().startswith("no story"))):
+            continue
+        if key == "starting_text":
+            if is_missing(value):
+                problems.append("starting_text: write 'none' or name the existing text it starts from")
+            continue
+        if is_missing(value) and key not in MAY_BE_MISSING:
+            problems.append(f"{key}: empty, a placeholder, or NOT FOUND (only card_c, baseline and narrator may be)")
+    if "n/a" in f["narrator"].lower():
+        problems.append("narrator: name who it is told by (the salon, the owner or a therapist who has agreed)")
+    if "[to confirm]" in f["narrator"].lower():
+        problems.append("narrator: still [TO CONFIRM]; the post cannot go to the approver until the narrator has agreed")
+    lj = f["lens_job"].strip().lower()
+    if not is_na(lj) and job in JOBS and job not in lj:
+        problems.append("lens_job: should name the same audience job as audience_job")
+    other_spokes = ("growth system", "growth review", "growth sprint", "quarterly sprint",
+                    "client path stage", "seo report", "search console report", "ad results")
+    for key, value in f.items():
+        hit = next((w for w in other_spokes if w in value.lower()), None)
+        if hit:
+            problems.append(f"{key}: cites '{hit}', another spoke's output. Content reads only the hub")
+    return problems
+
+
 def check_record(text, today=None):
     """Return a list of problems. An empty list means PASS."""
     today = today or date.today()
@@ -85,6 +121,9 @@ def check_record(text, today=None):
     operational = job == "operational" or f["campaign"].strip().upper() == "OPERATIONAL"
     if operational and job != "operational":
         problems.append("campaign is OPERATIONAL but audience_job is not Operational")
+    standalone = f["campaign"].strip().upper() == "STANDALONE"  # 5.6.0: the person's choice, no campaign
+    if standalone:
+        return check_standalone(f, job)
 
     for key in REQUIRED:
         value = f[key]
@@ -172,7 +211,11 @@ def main(argv=None):
         for p in problems:
             print(f"- {p}")
     else:
-        print("PASS: the piece record is complete" + ("" if "operational" in text.lower().split("audience_job:")[1].split("\n")[0] else " and the campaign is approved") + ".")
+        f = parse_record(text)
+        if f.get("campaign", "").strip().upper() == "STANDALONE":
+            print("PASS: the standalone post's record is complete (no campaign; the approver still says yes before it goes out).")
+        else:
+            print("PASS: the piece record is complete" + ("" if "operational" in f.get("audience_job", "").lower() else " and the campaign is approved") + ".")
     return 0 if not problems else 1
 
 
