@@ -17,6 +17,14 @@ Last updated: 14/12/2026, from the owner's decisions in chat (24/11/2026 to 14/1
 - The paid "Write with Claude" button is switched off once the cut-and-paste route is in place. A "send to Claude" button is parked for later.
 - Team questions are not on the front-desk login yet.
 
+## Campaign and piece levels (decided 15/12/2026)
+- Two levels. The **campaign** page does the big thinking and stops before final words: it keeps every profile, headline, story and close (the lead profile and a preferred headline are marked, none dropped), adds an Idea map step after Lens revisited, and Gate 1 approves the whole plan. At Gate 1 the app writes the campaign and its code index to Notion Campaigns.
+- Offer Research starts from the salon's written client avatars (Notion Knowledge page "Client avatars").
+- A campaign can start from one or several picked ideas ("Start campaign" on the Ideas page). Several ideas share a campaign when they speak to the same avatar and lead to the same outcome; otherwise each is its own campaign.
+- **Clustering** is a step in the app (Clusters page), as text, not on a Whiteboard: Claude suggests clusters as Notion Cluster records; the team moves, copies, adds and changes items, with an Outside edge cluster for brainstorming; Approve cluster list is Approval 1b. A spider diagram may come later.
+- The **piece** is where words are written, one at a time, each with its own date, linked to its campaign and cluster. Adding a piece ticks which of the cluster's codes it uses. Each piece copies the campaign's four Rs and can change them. Final words and Gate 2 live on the piece (Social posts page), not on the campaign page; campaigns that already have final words keep them, shown as older format.
+- **Standalone posts** stay: a post made on Social posts with no campaign is the person's choice, still approved before it goes out.
+
 ## Post plans: dropdowns and scores (decided 14/12/2026)
 - The plan section on Social posts works for a person, not only when Claude fills it: hook Option and Type, slide Role, the thumbnail's four parts and what each shot films for are dropdowns.
 - Each hook, slide, the whole carousel and the thumbnail can be scored on request: the rubric's parts are shown, rule-based ones are worked out, the rest are answered from a dropdown. The rubrics are the content-engine channel skills'; the format Claude writes is `plugins/content-engine/skills/content/references/piece-plan.md`.

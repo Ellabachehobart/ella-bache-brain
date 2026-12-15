@@ -157,9 +157,9 @@ When the owner adds a framework in Notion, add a row here in the same pull reque
 
 ## 6. After an idea is picked
 
-A Picked idea is what a campaign brief starts from. When a campaign is started from it (`backward-design-content` Step 0):
-1. The brief's subject is the picked idea; its evidence, sources and avatar are carried into the brief and into Card A as research (labelled with the idea's code, e.g. IDEA-12).
-2. Link the idea to the campaign (Campaign field) and set it to **Used**.
+A Picked idea is what a campaign brief starts from. One campaign can start from **one or several** picked ideas (5.6.0; the app's "Start campaign" takes the ideas ticked together). Several ideas share a campaign when they speak to the same avatar and lead to the same outcome (three research-found angles on crepe skin, say); ideas for different avatars or different offers each become their own campaign. Which way to go is the person's call. When a campaign is started (`backward-design-content` Step 0):
+1. The brief's subject is the picked idea or ideas; each one's evidence, sources and avatar are carried into the brief and into Card A as research (labelled with the idea's code, e.g. IDEA-12).
+2. Link every idea to the campaign (Campaign field) and set each to **Used**.
 3. Card A still runs in full. Exploring an idea is never a substitute for Card A.
 
 ## 7. Checklist before finishing a run

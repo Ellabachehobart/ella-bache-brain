@@ -39,7 +39,7 @@ The business is the hub. Each skill set is a spoke around it. The owner uses the
 | How to write: hooks, headings, PEE structure, channel formats | `skills/content-marketing-writer` (pair with brand voice) |
 | Google Business Profile, reviews, Maps, local listings | `skills/ella-bache-local-seo` |
 | Website rebuild, page plans, Search Console and GA4 reports | `skills/ella-bache-hobart-seo` |
-| Content on every channel: posts, Reels, captions, calendars, emails, the content method (brief, brainstorm, cluster board, F.I.B.S. cards, production) | `plugins/content-engine` (replaced ig-engine 28/11/2026; loads brand voice and skin-care-expert). Content spoke. |
+| Content on every channel: posts, Reels, captions, calendars, emails, the content method (brief, brainstorm, clustering, F.I.B.S. cards, production; standalone posts) | `plugins/content-engine` (replaced ig-engine 28/11/2026; loads brand voice and skin-care-expert). Content spoke. |
 | How the management app works and the decisions behind it | `knowledge/management-app.md` |
 | Growth strategy: monthly growth review, quarterly sprint, trust check on ideas (Abraham + Deiss) | `skills/ella-bache-growth-system` (Notion page: Growth System). Growth spoke: advises and reports to the owner only. |
 | Structured data | `templates/schema/` plus the local SEO skill |

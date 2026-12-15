@@ -16,7 +16,7 @@ allowed-tools:
 
 ## Step 0: plan from approved campaigns (before anything else)
 
-A calendar places **pieces from approved campaigns' content maps** (Notion **Campaigns** and **Pieces**, listed in `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Section 11). It never invents pieces or fills slots from generic pillars or percentages.
+A calendar places **pieces from approved campaigns' content maps** and any standalone posts a person has made (Notion **Campaigns** and **Pieces**, listed in `${CLAUDE_PLUGIN_ROOT}/skills/content/references/method-settings-ella-bache.md` Section 11). It never invents pieces or fills slots from generic pillars or percentages.
 1. List the approved campaigns that run in the period and their content maps (piece, channel, audience job, objections, date).
 2. Place those pieces at this channel's best times. Check the balance of audience jobs across the period (Discovery, Branding, Conversion, Obsession) and the lens's burnout flags; flag gaps to the owner as "a campaign is needed for X", never by adding a stray post.
 3. Operational posts (hours, closures) go in as Operational pieces.
