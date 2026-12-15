@@ -29,7 +29,7 @@ Notion home: page **Content (spoke)** in the Ella Baché Brain (`method-settings
 
 **A campaign runs in three stages (5.1.0).** The steps and cards are unchanged; what changed is that planning keeps every option instead of narrowing to one, and grouping is its own stage:
 1. **Stage 1, research and brainstorm** (steps 1 to 6): every step keeps every usable option, each with a code; rules are flags, not cuts; it ends with the full handover (nothing summarised) and Approval 1. Rules: `brainstorm-and-handover.md`.
-2. **Stage 2, clustering** (step 6b): `content-cluster-board` suggests clusters as text on the management app's Clusters page (Notion **Clusters**); the team moves, adds and changes items there, with an "Outside edge" cluster for brainstorming further possibilities; Approval 1b. (The one-page Whiteboard used up to 5.5.0 is retired: owner's decision 15/12/2026.)
+2. **Stage 2, clustering** (step 6b): `content-cluster-board` suggests clusters as text on the management app's Clusters page (Notion **Clusters**); the team moves, adds and changes items there, with an "Outside edge" cluster for brainstorming further possibilities; Approval 1b (Outside edge is approved only by its own Status). (The one-page Whiteboard used up to 5.5.0 is retired: owner's decision 15/12/2026.)
 3. **Stage 3, production** (steps 7 to 14): pieces are made from the approved clusters.
 
 Content runs in three layers. A layer can only use what the layer above it has. **No channel wording is written until its piece record passes the method check (Section 4).** Stage 1 may still include suggested words to help people picture an idea; those are options, not final words.

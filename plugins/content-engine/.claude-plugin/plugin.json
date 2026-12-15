@@ -1,6 +1,6 @@
 {
   "name": "content-engine",
-  "version": "5.6.0",
+  "version": "5.6.1",
   "description": "Content engine for Ella Baché Hobart: Instagram, Facebook, TikTok, LinkedIn, email, SMS, blog and Google posts. One method in three stages: research and brainstorm (every option kept, with codes and flags), clustering as text on the management app's Clusters page, then production one piece at a time from approved clusters; standalone posts by the person's choice. Uses the salon's brand voice, skin-care-expert and Australian rules, with Metricool data. Based on claude-ig by NicoJunk (MIT).",
   "author": {
     "name": "NicoJunk (adapted for Ella Baché Hobart)"
