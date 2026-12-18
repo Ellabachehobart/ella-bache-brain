@@ -19,6 +19,9 @@ The master copy of these rules is CLAUDE.md in the **Ellabachehobart/ella-bache-
 - **Research reads sources in full:** read the full text of each relevant article, not search snippets; if a fetch fails, try another way; report how many were read in full, with URLs and dates, and where sources disagree.
 - **Generic roles:** in everything Claude creates (pages, tasks, briefs, plans, pieces, skills, rules, scheduled task instructions, reports), name no person as the doer or approver: "the owner", "the approver", "the manager", "the team", or passive wording. Notes boxes are "Notes and answers". Not covered: a person who is the subject or voice of content with their agreement, and factual records of who said what.
 - **No invented data:** numbers come from a connected tool with the date range stated, or are labelled as estimates.
+- **"answer" means reply only:** when a message ends with "answer", reply and change nothing.
+- **Automations:** before building any automation or scheduled task, say up front what it depends on (computer on, Chrome open, someone signed in, a paid plan) and check it can run unattended; don't build first and mention the catch after.
+- **Browsers:** when asking which Chrome browser to use, say which computer each one is, not just "Browser 1 or 2" (section 9).
 - **Skin claims are checked** against skin-care-expert before anything is published.
 - **End:** update the task's Status, Next action and Draft link. Add any decision to **Decisions** (date, why, revisit date). Tick off routines in **Routines** (Last done, Next due). Log any owner correction in **Feedback** (what was wrong, the source, which skill or rule it applies to).
 - **Never edit a skill or rule mid-task.** Changes go through a pull request on GitHub; once merged, the updated skill is re-uploaded to the Claude account.
@@ -56,6 +59,7 @@ Before changing anything in any connected system, decide whether the owner is **
 - Name a therapist in a post only with their agreement; never name former staff as current (owner, Oct 2026).
 - Quote only real reviews, word for word; first name only if the client agreed.
 - No before-and-after photos without written client consent; unedited and representative.
+- **Client avatars are internal** (Notion Knowledge page "Client avatars", part of the hub): keep the owner's wording and the full picture of what each avatar believes and wants, including things that would be claims. Don't soften or rewrite avatars to fit advertising or claims rules; those checks apply only to content written from them (owner, 10 Dec 2026).
 - Never reuse these lines from the 2026 ad drafts: "clear up the acne", "without medication", "healing journey", "prescribe a routine", "never has to escalate to oral medication" (ig-engine reference, Oct 2026).
 
 ## 0A. The salon and head office
@@ -179,6 +183,7 @@ Large existing waxing and hair-removal clientele; growing skin-care focus (pigme
 | Canva | Designs, brand kit (logo) | Create drafts |
 | Google Drive | Ad assets ("Advert - BLEO Facial" folder) | Read and create |
 | Notion | Ella Baché Brain hub; Dashboard Ella Bache | Read and write |
+| Claude in Chrome | Two connected Chrome browsers. Browser 2 is the computer used for the Shortcuts web console on 7 Dec 2026; Browser 1's computer [TO CONFIRM] | When asking which to use, name the computer for each |
 | Rackspace mail (head office) | Salon email | Not connected; Claude drafts, owner sends |
 | GitHub (Ellabachehobart) | ella-bache-brain: master copy of rules, skills, the content method and written knowledge | Branches and pull requests only |
 | Management app (manage.ellabachehobart.com.au) | Where the team does things: day sheets, online requests, texts, social posts and campaigns | Changes need approval; reads its methods from ella-bache-brain |
@@ -216,6 +221,8 @@ Rules every spoke applies (part of the hub, not spokes): ella-bache-brand-voice,
 - YouTube handle; email newsletter platform.
 
 ## Changelog
+- 2026-12-18 - Section 0: client avatars are internal; keep the owner's wording, apply claims rules only to content written from them. Feedback: https://app.notion.com/43276ddcbf5981889982de461ca5ceee
+- 2026-12-18 - Working rules: "answer" means reply only; say what an automation depends on before building it; name the computer when asking which browser (repeats of CLAUDE.md section 2). Section 9: Claude in Chrome row. Feedback: https://app.notion.com/42b76ddcbf5981d89f5fc4a6d0656973, https://app.notion.com/42f76ddcbf5981669c97e6999ead26d6, https://app.notion.com/42f76ddcbf5981159fb2ea2182148287
 - 2026-12-11 - Working rules: generic roles (no person named as doer or approver in anything Claude creates). Feedback: https://app.notion.com/42876ddcbf5981bc800ec9663ce07b42
 - 2026-12-04 - Working rules: research reads sources in full, not snippets (repeat of CLAUDE.md section 2). Feedback: https://app.notion.com/42576ddcbf5981ddad01eae2d07b50b9
 - 2026-11-27 - Section 8: competitors have an Observ machine too; never claim they lack one; our edge is showing the skin check. Feedback: https://app.notion.com/41e76ddcbf5981f2a8d6c124d6c23110
