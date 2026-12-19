@@ -93,11 +93,11 @@ Trigger: "monthly growth review", "run the growth review", or the Routines row i
 | Subscribe | Free skin diagnosis bookings | Shortcuts copy (not connected to chat; ask the owner or mark not measured) |
 | Convert | New clients | Weekly Metrics: sum "✍️ New clients" for pay weeks starting in the month |
 | Excite | % of facials with an Observ check | Not measured yet until recorded in Shortcuts |
-| Excite | First-visit ratings (Happy / Good enough / Problem) | Management app My day ratings (ask the owner or mark not measured) |
+| Excite | First-visit ratings (Perfect / Good / Satisfactory / Needs Improvement / Issue) | Management app My day ratings (ask the owner or mark not measured) |
 | Ascend | Rebooking rate | Weekly Metrics: sum Rebookings ÷ sum Visits for the month's pay weeks |
 | Ascend | Visits | Weekly Metrics: sum "✍️ Visits" |
 | Ascend | % offered home care | Management app My day ticks (ask the owner or mark not measured) |
-| Advocate | Problem ratings; check-in texts and replies; lapsed clients | Management app (ask the owner or mark not measured) |
+| Advocate | Needs Improvement and Issue ratings; check-in texts and replies; lapsed clients | Management app (ask the owner or mark not measured) |
 | Promote | New Google reviews; average rating | OpenSEO business reviews if available, else ask the owner |
 | Promote | Referred new clients | Not measured yet until referral source is recorded |
 
@@ -151,6 +151,7 @@ These are currently "not measured yet": Observ checks recorded in Shortcuts (not
 - Abraham's results claims (e.g. 3–5× retention) are his own and unverified. Never repeat them as fact.
 
 ## Changelog
+- 2026-12-19: v1.3.1. My day client ratings are now five (Perfect, Good, Satisfactory, Needs Improvement, Issue); Excite and Advocate rows updated.
 - 2026-12-11: v1.3. Generic roles: "the owner" replaces a named person as doer and approver. Feedback: https://app.notion.com/42876ddcbf5981bc800ec9663ce07b42
 - 2026-11-30: v1.2. Hub and spoke: this skill is the Growth spoke; advisor check only when Rory asks; sprint initiatives become Tasks as Rory's decisions. Feedback: https://app.notion.com/42876ddcbf59819da2bcceeaff931ed8
 - 2026-11-28: v1.1. Monthly review runs on the 2nd as a scheduled task; weekly rebooking line in the Marketing morning brief.
