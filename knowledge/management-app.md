@@ -57,7 +57,7 @@ Last updated: 14/12/2026, from the owner's decisions in chat (24/11/2026 to 14/1
   - Issue = Things went wrong.
 - Needs Improvement and Issue ask "What happened?" and put the visit on Clients needing attention. Ratings saved before the change show as "Happy (old)" or under their new names (Good enough is now Satisfactory, Problem is now Issue). Built in app PR Ellabachehobart/EBHExternalBooking#131.
 - A cut-down Front desk page, on one shared login, shows online requests, other online bookings, flags, deliveries and stock take, but not today's or tomorrow's bookings (those are in Shortcuts). Its link sits low-key at the bottom of My day.
-- Online requests cards get an "Add as new client" button that creates the client in Shortcuts from the booking details (requested 07/12/2026).
+- Online requests and Front desk cards have an "Add as new client" button (live 19/12/2026, app PR Ellabachehobart/EBHExternalBooking#111). It checks Shortcuts for her mobile and email first and adds nothing if either is already there (use Find instead). Otherwise it creates the client from the booking details: appointment reminders on, marketing off (the online page doesn't ask for consent), and no credit card settings (owner, 19/12/2026). She is then ticked so Approve and book works.
 
 ## Gift certificates sold in the salon (decided 17/12/2026 and 19/12/2026)
 - The payment and the sale go through on the Shortcuts PC as usual. The app's Gift certificates page fills in the salon's Canva certificate, keeps a record, and emails or prints it. It takes no payment and writes nothing to Shortcuts.
