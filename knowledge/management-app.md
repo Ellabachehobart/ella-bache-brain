@@ -59,6 +59,13 @@ Last updated: 14/12/2026, from the owner's decisions in chat (24/11/2026 to 14/1
 - A cut-down Front desk page, on one shared login, shows online requests, other online bookings, flags, deliveries and stock take, but not today's or tomorrow's bookings (those are in Shortcuts). Its link sits low-key at the bottom of My day.
 - Online requests cards get an "Add as new client" button that creates the client in Shortcuts from the booking details (requested 07/12/2026).
 
+## Gift certificates sold in the salon (decided 17/12/2026 and 19/12/2026)
+- The payment and the sale go through on the Shortcuts PC as usual. The app's Gift certificates page fills in the salon's Canva certificate, keeps a record, and emails or prints it. It takes no payment and writes nothing to Shortcuts.
+- Every certificate gets the app's own number (GC-1001, GC-1002 ...). The Shortcuts voucher number can be typed in when it's made or added later. Once it's added, the certificate and the app show both numbers (for example 29384/GC-1001), so a client whose copy has only the GC number can still be found.
+- Redeeming happens in Shortcuts at the counter. The certificate is then marked redeemed on the app's page (anyone on the page; an admin can undo it). A redeemed certificate leaves the "Still to use" list, appears under "Redeemed", and is still found by searching its GC or Shortcuts number or a name.
+- Certificates are never deleted. One made by mistake is cancelled (admins only) and stays listed. A redeemed one can't be cancelled until the redeemed mark is undone.
+- Redeemed and both numbers added in app PR Ellabachehobart/EBHExternalBooking#132.
+
 ## Topic ideation (decided 14/12/2026)
 - The content method starts with topic ideation, before any campaign brief (content-engine `topic-ideation`).
 - People work on ideas in the app (Marketing > Ideas); Notion holds the one stored copy and backup (Content (spoke) > Topic ideas, Idea research runs). The app reads and writes them with its Notion key; Claude reads and writes them directly. No copy and paste.
