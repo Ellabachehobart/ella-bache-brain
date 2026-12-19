@@ -2,6 +2,8 @@
 
 Replaces "find the weakest R". The brief captures context for **all four Rs**, so success is defined before anything is made and the fix for a weak R is chosen in advance. The lists below are the same drop-downs as the Notion **Campaigns** and **Channel versions** fields (`method-settings-ella-bache.md` Section 11). Keep the two in step: add an option here and in Notion together.
 
+**The brief looks forward (5.6.2).** Each R is asked as two questions, what do we expect? (Expected band) and how will we measure it? (Measure), and the Brief itself shows these as drop-downs with the options below, so they are answered in the brief, not filled in on the Notion page afterwards. [Feedback](https://app.notion.com/42b76ddcbf59818a90ddcb239fe99c1f)
+
 ## 1. What the brief records for each R
 
 | Field | Reach | Reaction | Response | Results |

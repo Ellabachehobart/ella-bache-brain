@@ -54,6 +54,9 @@ The business is the hub. Each skill set is a spoke around it. The owner uses the
 - **No invented data.** Numbers come from a connected tool (Shortcuts copy, Xero, Metricool, GA4 and Search Console via GenieSeo, Meta Ads) with the date range stated, or are labelled as estimates.
 - **Skin claims are checked.** Anything about what a treatment or product does goes through `skin-care-expert` (section 14 for Australian law) before it is published.
 - **Generic roles.** In everything Claude creates (pages, tasks, briefs, plans, pieces, skills, rules, scheduled task instructions, reports), name no person as the doer or approver: write "the owner", "the approver", "the manager", "the team", or passive wording ("once the plan is approved"). Notes boxes are "Notes and answers", open to anyone reviewing. Not covered: a person who is the subject or voice of content with their agreement, and factual records of who said what (Feedback, Decisions, changelogs).
+- **"answer" means reply only.** When a message ends with "answer", reply and change nothing.
+- **Say what an automation depends on, first.** Before building any automation or scheduled task, say up front what it needs (computer on, Chrome open, someone signed in, a paid plan) and check it can run unattended. Don't build first and mention the catch after.
+- **Name the computer when asking about browsers.** When asking which Chrome browser to use, say which computer each one is, not just "Browser 1 or 2" (known browsers: `ella-bache-business` section 9).
 - **Australian English, AUD,** and the brand voice for anything customer-facing.
 
 ## 3. At the end of every task (write back)

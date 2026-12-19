@@ -93,6 +93,8 @@ Rules:
 ## Step 1. Read the situation through the four Rs
 For each path, decide which situation it is in, then record **every R**, not just one (5.2.0). The situation decides where the effort goes and how targets are set. One subject can be in different situations on each path.
 
+The brief looks forward (5.6.2): each R asks two questions, **what do we expect?** and **how will we measure it?**, answered from drop-downs in the Brief itself, not only on the Notion page.
+
 For each of Reach, Reaction, Response and Results, record from the drop-down lists in `references/four-r-brief.md` (the same fields as the Notion Campaigns page):
 - **Measure:** how it will be measured.
 - **Baseline and its kind** (Response and Results now; Reach and Reaction per channel later).
