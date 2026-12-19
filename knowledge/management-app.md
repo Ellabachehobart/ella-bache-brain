@@ -46,10 +46,16 @@ Last updated: 14/12/2026, from the owner's decisions in chat (24/11/2026 to 14/1
 
 ## Texting clients
 - A client is texted no more than once in 3 months across all of the app's texting routes (Reconnect, Google review requests, batch texts) without the owner's express approval. Anyone texted recently is flagged with the earlier text and held back from batches until approved. Appointment reminders are outside this rule.
-- Google review requests go to every rated client (not only happy ones, to avoid review gating), at most one per client every 6 months, each waiting for the owner's OK. Clients rated Problem also go on a Clients page listing bad experiences.
+- Google review requests go to every rated client (not only happy ones, to avoid review gating), at most one per client every 6 months, each waiting for the owner's OK. Clients rated Needs Improvement or Issue also go on Clients needing attention, to be followed up.
 
 ## Front desk and day sheets
-- Therapists rate each client's services daily (Happy, Good Enough or Problem) on the day sheet, plus an end-of-day focus self-rating.
+- Therapists rate each client's services daily on the day sheet, plus an end-of-day focus self-rating. Five ratings (decided 19/12/2026, replacing Happy, Good Enough and Problem), with this guide shown on My day:
+  - Perfect = Client was completely happy, so were you.
+  - Good = Client was happy but you knew could improve.
+  - Satisfactory = Good enough client and you would be of this opinion.
+  - Needs Improvement = There are concerns.
+  - Issue = Things went wrong.
+- Needs Improvement and Issue ask "What happened?" and put the visit on Clients needing attention. Ratings saved before the change show as "Happy (old)" or under their new names (Good enough is now Satisfactory, Problem is now Issue). Built in app PR Ellabachehobart/EBHExternalBooking#131.
 - A cut-down Front desk page, on one shared login, shows online requests, other online bookings, flags, deliveries and stock take, but not today's or tomorrow's bookings (those are in Shortcuts). Its link sits low-key at the bottom of My day.
 - Online requests cards get an "Add as new client" button that creates the client in Shortcuts from the booking details (requested 07/12/2026).
 
