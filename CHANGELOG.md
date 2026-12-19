@@ -2,6 +2,7 @@
 
 One line per change to the rules or a skill, newest first. Link the Notion Feedback item that prompted it, if there was one.
 
+- 2026-12-19: knowledge/management-app.md: "Add as new client" on request cards is live; new clients get no credit card settings (owner's decision in chat). Matches app PR Ellabachehobart/EBHExternalBooking#111.
 - 2026-12-19: knowledge/management-app.md: new section on gift certificates sold in the salon (both numbers shown once a Shortcuts number is added; mark redeemed after redeeming in Shortcuts; redeemed ones leave the main list but stay searchable). Owner's decision in chat. Matches app PR Ellabachehobart/EBHExternalBooking#132.
 - 2026-12-19: My day client ratings changed from Happy / Good Enough / Problem to five: Perfect, Good, Satisfactory, Needs Improvement, Issue, with the guide wording; Needs Improvement and Issue go to Clients needing attention (owner's decision in chat). knowledge/management-app.md, ella-bache-growth-system 1.4.1. Matches app PR Ellabachehobart/EBHExternalBooking#131.
 - 2026-12-18: content-engine 5.6.2: the brief looks forward; each R asks what we expect and how we'll measure it, with drop-downs in the Brief itself (backward-design-content Step 1, four-r-brief.md). [Feedback](https://app.notion.com/42b76ddcbf59818a90ddcb239fe99c1f)
