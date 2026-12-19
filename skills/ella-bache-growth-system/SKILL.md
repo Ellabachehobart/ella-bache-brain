@@ -58,7 +58,8 @@ Hub page: **Growth System** (inside Ella Baché Brain), https://app.notion.com/p
 | Monthly Reviews | collection://42676ddc-bf59-8185-84f6-000bbf6d28c3 | One page per month (write) |
 | Journey Metrics | collection://42676ddc-bf59-8159-a38d-000b47977069 | One row per measure per month (write) |
 | Quarterly Sprints | collection://42676ddc-bf59-814a-a6b0-000b6b0481da | One page per 90 days (write when the owner decides) |
-| Growth Ideas | collection://42676ddc-bf59-813f-bed4-000beb391cd7 | Idea parking lot with ICE scores (write) |
+| Growth Ideas | collection://42676ddc-bf59-813f-bed4-000beb391cd7 | Idea parking lot with ICE scores (write). Kind (Seasonal, Event, Promotion, Partnership, Client care, Any time), Best time, and Calendar date (link to the Business Calendar) |
+| Business Calendar (Brain) | collection://43876ddc-bf59-81ef-8c2e-000b0bcb2563 | Dates that affect the salon (read; bring the next quarter's to the sprint) |
 | Weekly Metrics (existing dashboard) | collection://ca7cdf87-9e91-4252-bfe9-bf428dcdb7d9 | Source for visits, new clients, rebookings (read only) |
 | Routines (Brain) | collection://77aec28c-e1d5-4a56-88b7-80cd6eb85f53 | "Monthly growth review" and "Quarterly growth sprint" rows: update Last done / Next due |
 | Tasks (Brain) | collection://e12b80cc-5bcf-42ad-b640-40117bbb0071 | A "Yes" decision or sprint initiative becomes a task |
@@ -93,11 +94,11 @@ Trigger: "monthly growth review", "run the growth review", or the Routines row i
 | Subscribe | Free skin diagnosis bookings | Shortcuts copy (not connected to chat; ask the owner or mark not measured) |
 | Convert | New clients | Weekly Metrics: sum "✍️ New clients" for pay weeks starting in the month |
 | Excite | % of facials with an Observ check | Not measured yet until recorded in Shortcuts |
-| Excite | First-visit ratings (Happy / Good enough / Problem) | Management app My day ratings (ask the owner or mark not measured) |
+| Excite | First-visit ratings (Perfect / Good / Satisfactory / Needs Improvement / Issue) | Management app My day ratings (ask the owner or mark not measured) |
 | Ascend | Rebooking rate | Weekly Metrics: sum Rebookings ÷ sum Visits for the month's pay weeks |
 | Ascend | Visits | Weekly Metrics: sum "✍️ Visits" |
 | Ascend | % offered home care | Management app My day ticks (ask the owner or mark not measured) |
-| Advocate | Problem ratings; check-in texts and replies; lapsed clients | Management app (ask the owner or mark not measured) |
+| Advocate | Needs Improvement and Issue ratings; check-in texts and replies; lapsed clients | Management app (ask the owner or mark not measured) |
 | Promote | New Google reviews; average rating | OpenSEO business reviews if available, else ask the owner |
 | Promote | Referred new clients | Not measured yet until referral source is recorded |
 
@@ -151,6 +152,8 @@ These are currently "not measured yet": Observ checks recorded in Shortcuts (not
 - Abraham's results claims (e.g. 3–5× retention) are his own and unverified. Never repeat them as fact.
 
 ## Changelog
+- 2026-12-19: v1.4.1. My day client ratings are now five (Perfect, Good, Satisfactory, Needs Improvement, Issue); Excite and Advocate rows updated.
+- 2026-12-17: v1.4. Growth Ideas gain Kind, Best time and Calendar date; the Business Calendar (hub) is read at the sprint. Decision: https://app.notion.com/p/43876ddcbf5981628f34c2c441568b28
 - 2026-12-11: v1.3. Generic roles: "the owner" replaces a named person as doer and approver. Feedback: https://app.notion.com/42876ddcbf5981bc800ec9663ce07b42
 - 2026-11-30: v1.2. Hub and spoke: this skill is the Growth spoke; advisor check only when Rory asks; sprint initiatives become Tasks as Rory's decisions. Feedback: https://app.notion.com/42876ddcbf59819da2bcceeaff931ed8
 - 2026-11-28: v1.1. Monthly review runs on the 2nd as a scheduled task; weekly rebooking line in the Marketing morning brief.

@@ -13,7 +13,7 @@ Keep this file short. It is a map and a rulebook, not a journal.
 
 The business is the hub. Each skill set is a spoke around it. The owner uses the spokes and carries insight between them; the spokes never do.
 
-- **The hub** is the business: verified facts (`ella-bache-business`), the rules every spoke obeys (brand voice, `skin-care-expert`, these rules), the owner's decisions (Notion **Decisions**), corrections (**Feedback**) and the work list (**Tasks**, **Projects**, **Routines**, **Areas**). Only the owner changes it, directly or by approving a pull request.
+- **The hub** is the business: verified facts (`ella-bache-business`), the rules every spoke obeys (brand voice, `skin-care-expert`, these rules), the owner's decisions (Notion **Decisions**), the dates that affect the salon (**Business Calendar**), corrections (**Feedback**) and the work list (**Tasks**, **Projects**, **Routines**, **Areas**). Only the owner changes it, directly or by approving a pull request.
 - **The spokes:** Content (content-engine plugin), Growth (`ella-bache-growth-system`), Website and search (`ella-bache-hobart-seo`), Google profile and reviews (`ella-bache-local-seo`), Ads, Operations, Money. Each owns its own material and Notion pages.
 - **Rules between them:**
   1. A spoke reads two things only: the hub and its own material.
@@ -107,7 +107,7 @@ templates/schema/    JSON-LD templates
 | Knowledge | [open](https://www.notion.so/615524e17ae4426f9e1bcc83f1b81e6a) | `collection://9e8dad79-711b-4a66-812c-ff7aa49f4e62` |
 | Decisions | [open](https://www.notion.so/6f8059cbd5f84586b4c25819941ef0e5) | `collection://430a175a-be34-46fd-9529-ed11dc7af403` |
 | Feedback | [open](https://www.notion.so/9e9e3ae43a7943bfb26169371f547631) | `collection://1c2c247b-aaf0-450f-9b1d-a6f23cd6dd2b` |
-| Content Calendar | [open](https://www.notion.so/1036c347514a4a9a81029c3bfb1026a5) | `collection://827804cc-1afa-4c33-88bc-1d18773a18e7` (the salon's own; not shared with Icon Footwear). Content spoke; being replaced by the content spoke's own databases (see the Notion page "Backout record: hub and spoke restructure"). |
+| Business Calendar | [open](https://app.notion.com/p/43876ddcbf5981e6b0e7e789cb59b657) | `collection://43876ddc-bf59-81ef-8c2e-000b0bcb2563` (hub: every date that affects the salon, with Status and **Start planning** as the reminder; every spoke may read it; it never holds posts). Replaces the old Content Calendar, kept under the Notion page "Backout record: hub and spoke restructure" (`collection://827804cc-1afa-4c33-88bc-1d18773a18e7`, read only). |
 
 Pages: Start Here `40e76ddcbf5981489cacda361418086e`; Morning briefings `40e76ddcbf598142b264f71e851cc00e`. Also in the workspace: Dashboard Ella Bache (weekly salon metrics).
 
