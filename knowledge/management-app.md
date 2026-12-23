@@ -2,7 +2,7 @@
 
 The management app (manage.ellabachehobart.com.au) is where the salon does things. Notion is the readable record; this repo is the master copy of methods and knowledge (CLAUDE.md). This file records the owner's decisions about the app so Claude, Notion and the app agree. It is written knowledge, not a build spec: check the app itself before describing what is live.
 
-Last updated: 14/12/2026, from the owner's decisions in chat (24/11/2026 to 14/12/2026).
+Last updated: 23/12/2026, from the owner's decisions in chat (24/11/2026 to 23/12/2026).
 
 ## Its place in the second brain
 - The app is for doing: day sheets, online requests, texts to clients, social posts and campaigns, stock and deliveries.
@@ -45,7 +45,7 @@ Last updated: 14/12/2026, from the owner's decisions in chat (24/11/2026 to 14/1
 - The Social media page splits video and image posts.
 
 ## Texting clients
-- A client is texted no more than once in 3 months across all of the app's texting routes (Reconnect, Google review requests, batch texts) without the owner's express approval. Anyone texted recently is flagged with the earlier text and held back from batches until approved. Appointment reminders are outside this rule.
+- A client is texted no more than once in 3 months across all of the app's texting routes (Reconnect, Google review requests, batch texts) without the owner's express approval. Anyone texted recently is flagged with the earlier text and held back from batches until approved. Appointment reminders are outside this rule, and so are members' login codes and order updates (decided 23/12/2026).
 - Google review requests go to every rated client (not only happy ones, to avoid review gating), at most one per client every 6 months, each waiting for the owner's OK. Clients rated Needs Improvement or Issue also go on Clients needing attention, to be followed up.
 
 ## Front desk and day sheets
@@ -65,6 +65,27 @@ Last updated: 14/12/2026, from the owner's decisions in chat (24/11/2026 to 14/1
 - Redeeming happens in Shortcuts at the counter. The certificate is then marked redeemed on the app's page (anyone on the page; an admin can undo it). A redeemed certificate leaves the "Still to use" list, appears under "Redeemed", and is still found by searching its GC or Shortcuts number or a name.
 - Certificates are never deleted. One made by mistake is cancelled (admins only) and stays listed. A redeemed one can't be cancelled until the redeemed mark is undone.
 - Redeemed and both numbers added in app PR Ellabachehobart/EBHExternalBooking#132.
+
+## Member pages (decided 23/12/2026; in Testing, not open to clients)
+- A private page for clients (book.ellabachehobart.com.au/members). In Testing, only admin logins see it in the app, and invitations only go to listed test mobiles. Switching it On, and adding a Member login link to the website, each need the owner's yes.
+- By a therapist's invitation, on top of online booking, which stays as it is. The invitation goes by email. Login codes and order updates go by text, each in a single text.
+- She sees her visits, buys again what she's had before, and sees therapists' suggestions and offers.
+- The app manages stock for online sales: not available in the app means it can't be bought, and the last one isn't sold online.
+- Collect in store, or post within Tasmania with tiered postage. The card is held, then charged when the item is ticked as Picked.
+- Member sales are not entered in Shortcuts, which stays as it is until further notice. Their figures come from the app. For BAS they're recorded outside the app, as Stripe deposits.
+- Credit goes to the therapist who recommended the product, top-ups for 6 months, otherwise to the business.
+- A therapist can suggest something once the client's visit has started. An admin can add one earlier.
+- Built in app PRs Ellabachehobart/EBHExternalBooking#143, #144 and #146. Decisions: https://app.notion.com/p/43e76ddcbf59817c887bc8f525c64896
+
+## Stamp card (decided 23/12/2026; the online card is in Testing with member pages)
+- Headline: "Collect 10 stamps and receive 50% off your next service or product".
+- Small print: "Maximum $75 off, one item only. One stamp per transaction, minimum $50 spend. Not for gift vouchers, online orders or with other offers. No stamp when reward is used. Expires 4 years from first stamp."
+- $50 exactly earns a stamp. The $75 maximum replaces "not redeemable on facials over $150". Cards already printed are honoured as printed.
+- A client uses the physical card or the online one, never both. The therapist adds online stamps by hand, on My day or Clients > Stamp cards. Nothing is automatic.
+- Stamps and rewards are done on the day of the visit, or up to 2 weeks after. A future booking can't be stamped (owner confirmed, 23/12/2026).
+- The reward is taken off in Shortcuts by hand, then marked as used in the app.
+- App settings, which can be changed: one stamp per client per day (an admin can add a second when there were two transactions); stamps moved from a physical card count their 4 years from the day they're moved; the team can undo on the same day, an admin any time.
+- Built in app PRs Ellabachehobart/EBHExternalBooking#145 and #146.
 
 ## Topic ideation (decided 14/12/2026)
 - The content method starts with topic ideation, before any campaign brief (content-engine `topic-ideation`).

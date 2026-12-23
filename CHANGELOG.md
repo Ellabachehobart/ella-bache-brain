@@ -2,6 +2,7 @@
 
 One line per change to the rules or a skill, newest first. Link the Notion Feedback item that prompted it, if there was one.
 
+- 2026-12-23: knowledge/management-app.md: new sections on member pages and the stamp card; login codes and order updates sit outside the 3-month text rule. ella-bache-business sections 5 and 9: stamp card terms, member pages in Testing. Owner's decisions in chat. Matches app PRs Ellabachehobart/EBHExternalBooking#143 to #146. [Decision](https://app.notion.com/p/43e76ddcbf59817c887bc8f525c64896)
 - 2026-12-19: knowledge/management-app.md: "Add as new client" on request cards is live; new clients get no credit card settings (owner's decision in chat). Matches app PR Ellabachehobart/EBHExternalBooking#111.
 - 2026-12-19: knowledge/management-app.md: new section on gift certificates sold in the salon (both numbers shown once a Shortcuts number is added; mark redeemed after redeeming in Shortcuts; redeemed ones leave the main list but stay searchable). Owner's decision in chat. Matches app PR Ellabachehobart/EBHExternalBooking#132.
 - 2026-12-19: My day client ratings changed from Happy / Good Enough / Problem to five: Perfect, Good, Satisfactory, Needs Improvement, Issue, with the guide wording; Needs Improvement and Issue go to Clients needing attention (owner's decision in chat). knowledge/management-app.md, ella-bache-growth-system 1.4.1. Matches app PR Ellabachehobart/EBHExternalBooking#131.
