@@ -147,6 +147,7 @@ Ella Baché face care (home-care ranges; product knowledge in skin-care-expert s
 - Refunds and exchanges on products: [TO CONFIRM] (faulty goods are handled under the Australian Consumer Law; don't describe store policy as limiting those rights)
 - Gift vouchers bought from the salon: any amount, any service, valid 3 years from purchase, can be shared (section 3). Whether the expiry date is printed on the in-salon vouchers: [TO CONFIRM]
 - Consultation / patch-test requirements: consultation before treatment; patch test before SHR/IPL; ask about prescription acne medication (e.g. isotretinoin), pregnancy and photosensitising drugs before active treatments (skin-care-expert)
+- Stamp card (owner, 23/12/2026): "Collect 10 stamps and receive 50% off your next service or product". "Maximum $75 off, one item only. One stamp per transaction, minimum $50 spend. Not for gift vouchers, online orders or with other offers. No stamp when reward is used. Expires 4 years from first stamp." Cards already printed with the old terms are honoured as printed. The online version is in Testing: don't mention it to clients until the owner says it's live.
 - Age rules for treatments: under-18 consent policy [TO CONFIRM]
 
 ## 6. Payments
@@ -186,7 +187,7 @@ Large existing waxing and hair-removal clientele; growing skin-care focus (pigme
 | Claude in Chrome | Two connected Chrome browsers. Browser 2 is the computer used for the Shortcuts web console on 7 Dec 2026; Browser 1's computer [TO CONFIRM] | When asking which to use, name the computer for each |
 | Rackspace mail (head office) | Salon email | Not connected; Claude drafts, owner sends |
 | GitHub (Ellabachehobart) | ella-bache-brain: master copy of rules, skills, the content method and written knowledge | Branches and pull requests only |
-| Management app (manage.ellabachehobart.com.au) | Where the team does things: day sheets, online requests, texts, social posts and campaigns | Changes need approval; reads its methods from ella-bache-brain |
+| Management app (manage.ellabachehobart.com.au) | Where the team does things: day sheets, online requests, texts, social posts and campaigns; member pages and online stamp cards (in Testing, not open to clients) | Changes need approval; reads its methods from ella-bache-brain |
 
 ## 9a. Hub and spokes
 This skill is part of the hub. Each spoke below reads this skill and the owner's Decisions, keeps its own material, and reports to the owner. Spokes never take each other's output as an input.
@@ -221,6 +222,7 @@ Rules every spoke applies (part of the hub, not spokes): ella-bache-brand-voice,
 - YouTube handle; email newsletter platform.
 
 ## Changelog
+- 2026-12-23 - Section 5: stamp card terms. Section 9: member pages and online stamp cards in Testing. Decision: https://app.notion.com/p/43e76ddcbf59817c887bc8f525c64896
 - 2026-12-18 - Section 0: client avatars are internal; keep the owner's wording, apply claims rules only to content written from them. Feedback: https://app.notion.com/43276ddcbf5981889982de461ca5ceee
 - 2026-12-18 - Working rules: "answer" means reply only; say what an automation depends on before building it; name the computer when asking which browser (repeats of CLAUDE.md section 2). Section 9: Claude in Chrome row. Feedback: https://app.notion.com/42b76ddcbf5981d89f5fc4a6d0656973, https://app.notion.com/42f76ddcbf5981669c97e6999ead26d6, https://app.notion.com/42f76ddcbf5981159fb2ea2182148287
 - 2026-12-11 - Working rules: generic roles (no person named as doer or approver in anything Claude creates). Feedback: https://app.notion.com/42876ddcbf5981bc800ec9663ce07b42
