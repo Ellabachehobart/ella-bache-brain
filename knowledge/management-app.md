@@ -82,7 +82,7 @@ Last updated: 23/12/2026, from the owner's decisions in chat (24/11/2026 to 23/1
 - Small print: "Maximum $75 off, one item only. One stamp per transaction, minimum $50 spend. Not for gift vouchers, online orders or with other offers. No stamp when reward is used. Expires 4 years from first stamp."
 - $50 exactly earns a stamp. The $75 maximum replaces "not redeemable on facials over $150". Cards already printed are honoured as printed.
 - A client uses the physical card or the online one, never both. The therapist adds online stamps by hand, on My day or Clients > Stamp cards. Nothing is automatic.
-- Stamps and rewards are done on the day of the visit, or up to 2 weeks after. A future booking can't be stamped.
+- Stamps and rewards are done on the day of the visit, or up to 2 weeks after. A future booking can't be stamped (owner confirmed, 23/12/2026).
 - The reward is taken off in Shortcuts by hand, then marked as used in the app.
 - App settings, which can be changed: one stamp per client per day (an admin can add a second when there were two transactions); stamps moved from a physical card count their 4 years from the day they're moved; the team can undo on the same day, an admin any time.
 - Built in app PRs Ellabachehobart/EBHExternalBooking#145 and #146.
