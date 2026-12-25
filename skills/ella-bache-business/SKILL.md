@@ -19,6 +19,8 @@ The master copy of these rules is CLAUDE.md in the **Ellabachehobart/ella-bache-
 - **Research reads sources in full:** read the full text of each relevant article, not search snippets; if a fetch fails, try another way; report how many were read in full, with URLs and dates, and where sources disagree.
 - **Generic roles:** in everything Claude creates (pages, tasks, briefs, plans, pieces, skills, rules, scheduled task instructions, reports), name no person as the doer or approver: "the owner", "the approver", "the manager", "the team", or passive wording. Notes boxes are "Notes and answers". Not covered: a person who is the subject or voice of content with their agreement, and factual records of who said what.
 - **No invented data:** numbers come from a connected tool with the date range stated, or are labelled as estimates.
+- **Who changed it:** don't name who made a change, or guess how, until the records show it; say what the records show and what they can't show.
+- **Design mock-ups are layout only:** in website mock-ups (Google Stitch, AI Studio and similar) all content is placeholder; take only the design and structure, fill content from this skill, and don't list placeholder content as errors or ask the owner to confirm it.
 - **"answer" means reply only:** when a message ends with "answer", reply and change nothing.
 - **Automations:** before building any automation or scheduled task, say up front what it depends on (computer on, Chrome open, someone signed in, a paid plan) and check it can run unattended; don't build first and mention the catch after.
 - **Browsers:** when asking which Chrome browser to use, say which computer each one is, not just "Browser 1 or 2" (section 9).
@@ -60,6 +62,8 @@ Before changing anything in any connected system, decide whether the owner is **
 - Quote only real reviews, word for word; first name only if the client agreed.
 - No before-and-after photos without written client consent; unedited and representative.
 - **Client avatars are internal** (Notion Knowledge page "Client avatars", part of the hub): keep the owner's wording and the full picture of what each avatar believes and wants, including things that would be claims. Don't soften or rewrite avatars to fit advertising or claims rules; those checks apply only to content written from them (owner, 10 Dec 2026).
+- **Marketing ideas:** when ideas are asked for, bring a large ideas bank first, not a finished plan or calendar. Facials lead; other services support the salon's name and lead back to skin (owner, 22 Dec 2026).
+- **Marketing spreadsheets:** no "Start here" tab; use a full Findings tab with many findings, not five (owner, 22 Dec 2026).
 - Never reuse these lines from the 2026 ad drafts: "clear up the acne", "without medication", "healing journey", "prescribe a routine", "never has to escalate to oral medication" (ig-engine reference, Oct 2026).
 
 ## 0A. The salon and head office
@@ -143,7 +147,7 @@ Before changing anything in any connected system, decide whether the owner is **
 Ella Baché face care (home-care ranges; product knowledge in skin-care-expert section 11). Each facial is linked to a home-care range. Monthly Ella Baché gift-with-purchase and head-office promotions run through the year [dates from head office]. Online shop: head office's ellabache.com.au, not the salon.
 
 ## 5. Policies
-- Cancellation / late arrival / no-show: [TO CONFIRM]
+- Cancelling or changing a booking: at least 24 hours' notice is needed; cancelling on the day loses the deposit (owner, 10/12/2026). Deposit amount, late arrival and no-show: [TO CONFIRM]
 - Refunds and exchanges on products: [TO CONFIRM] (faulty goods are handled under the Australian Consumer Law; don't describe store policy as limiting those rights)
 - Gift vouchers bought from the salon: any amount, any service, valid 3 years from purchase, can be shared (section 3). Whether the expiry date is printed on the in-salon vouchers: [TO CONFIRM]
 - Consultation / patch-test requirements: consultation before treatment; patch test before SHR/IPL; ask about prescription acne medication (e.g. isotretinoin), pregnancy and photosensitising drugs before active treatments (skin-care-expert)
@@ -210,7 +214,7 @@ Rules every spoke applies (part of the hub, not spokes): ella-bache-brand-voice,
 - Public holiday hours; parking and access tips.
 - Durations for every facial; prices for microdermabrasion, AHA peels, SHR/IPL, waxing, lashes, brows, nails, tan, makeup, Radiance Intensive Eye Treatment.
 - Re-confirm prices for Help Me Hydrate, Defend My Resilience and Our Signature Experience.
-- Cancellation, late arrival and no-show policy; deposits; walk-ins.
+- Late arrival and no-show policy; deposit amount; walk-ins (the cancellation notice was confirmed 10/12/2026, section 5).
 - Gift vouchers: is the expiry date printed on the in-salon vouchers (the ACL requires it shown clearly)?
 - Under-18 consent policy (Young Skin Essentials, breakout-prone teens).
 - Payment methods and buy-now-pay-later.
@@ -222,6 +226,7 @@ Rules every spoke applies (part of the hub, not spokes): ella-bache-brand-voice,
 - YouTube handle; email newsletter platform.
 
 ## Changelog
+- 2026-12-25 - Section 5: cancellation notice (24 hours; on the day loses the deposit); section 10 narrowed. Working rules: design mock-ups are layout only; who changed it only from the records (repeats of CLAUDE.md section 2). Section 0: marketing ideas bank first, facials lead; marketing spreadsheets with no "Start here" tab and a full Findings tab. Feedback: https://app.notion.com/p/43276ddcbf59810c9b6feac9f3f46c15, https://app.notion.com/p/43276ddcbf59819e865ed5f890e41bfd, https://app.notion.com/p/43576ddcbf598149a51edd40b05e2820, https://app.notion.com/p/43d76ddcbf598142b503e8e26b77262f, https://app.notion.com/p/43d76ddcbf5981a3b693df276c2ae6de
 - 2026-12-23 - Section 5: stamp card terms. Section 9: member pages and online stamp cards in Testing. Decision: https://app.notion.com/p/43e76ddcbf59817c887bc8f525c64896
 - 2026-12-18 - Section 0: client avatars are internal; keep the owner's wording, apply claims rules only to content written from them. Feedback: https://app.notion.com/43276ddcbf5981889982de461ca5ceee
 - 2026-12-18 - Working rules: "answer" means reply only; say what an automation depends on before building it; name the computer when asking which browser (repeats of CLAUDE.md section 2). Section 9: Claude in Chrome row. Feedback: https://app.notion.com/42b76ddcbf5981d89f5fc4a6d0656973, https://app.notion.com/42f76ddcbf5981669c97e6999ead26d6, https://app.notion.com/42f76ddcbf5981159fb2ea2182148287
