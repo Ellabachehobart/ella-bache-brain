@@ -2,6 +2,11 @@
 
 One line per change to the rules or a skill, newest first. Link the Notion Feedback item that prompted it, if there was one.
 
+- 2026-12-25: ella-bache-business section 5: cancelling or changing needs at least 24 hours' notice; cancelling on the day loses the deposit (section 10 open question narrowed). [Feedback](https://app.notion.com/p/43276ddcbf59810c9b6feac9f3f46c15)
+- 2026-12-25: CLAUDE.md section 2 and the repeat in ella-bache-business: website design mock-ups are layout only; their content is placeholder, not errors. [Feedback](https://app.notion.com/p/43276ddcbf59819e865ed5f890e41bfd)
+- 2026-12-25: CLAUDE.md section 2 and the repeat in ella-bache-business: don't name who made a change, or guess how, until the records show it. [Feedback](https://app.notion.com/p/43576ddcbf598149a51edd40b05e2820)
+- 2026-12-25: ella-bache-business section 0: marketing ideas start as a large ideas bank, not a finished plan; facials lead, other services lead back to skin. [Feedback](https://app.notion.com/p/43d76ddcbf598142b503e8e26b77262f)
+- 2026-12-25: ella-bache-business section 0: marketing spreadsheets have no "Start here" tab and a full Findings tab. [Feedback](https://app.notion.com/p/43d76ddcbf5981a3b693df276c2ae6de)
 - 2026-12-23: knowledge/management-app.md: new sections on member pages and the stamp card; login codes and order updates sit outside the 3-month text rule. ella-bache-business sections 5 and 9: stamp card terms, member pages in Testing. Owner's decisions in chat. Matches app PRs Ellabachehobart/EBHExternalBooking#143 to #146. [Decision](https://app.notion.com/p/43e76ddcbf59817c887bc8f525c64896)
 - 2026-12-19: knowledge/management-app.md: "Add as new client" on request cards is live; new clients get no credit card settings (owner's decision in chat). Matches app PR Ellabachehobart/EBHExternalBooking#111.
 - 2026-12-19: knowledge/management-app.md: new section on gift certificates sold in the salon (both numbers shown once a Shortcuts number is added; mark redeemed after redeeming in Shortcuts; redeemed ones leave the main list but stay searchable). Owner's decision in chat. Matches app PR Ellabachehobart/EBHExternalBooking#132.
